@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Pulse - December 1, 2026 - Totem LC Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#032165; --blue:#1a3a8f; --gold:#b8860b; --gold-bright:#fcb900;
+    --ink:#16181d; --body:#26292f; --muted:#6b7280; --faint:#9aa0a8;
+    --line:#e4e6ea; --paper:#ffffff; --wash:#f7f8fa;
+    --read:700px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;}
+  body{
+    background:var(--paper); color:var(--body);
+    font-family:'Spectral',Georgia,'Times New Roman',serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .sans{font-family:'Work Sans',Arial,Helvetica,sans-serif;}
+  .top{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);}
+  .nameplate{max-width:1100px;margin:0 auto;padding:14px 24px 10px;text-align:center;height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .nameplate .wordmark{font-family:'Spectral',serif;font-weight:800;font-size:38px;letter-spacing:-0.01em;color:var(--ink);line-height:1;}
+  .nameplate .wordmark b{color:var(--navy);}
+  .nameplate .tagline{font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.34em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .nav{border-top:1px solid var(--line);}
+  .nav ul{max-width:1100px;margin:0 auto;padding:0 24px;list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:26px;}
+  .nav li a{display:block;padding:10px 0;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;}
+  .nav li a:hover{color:var(--navy);border-bottom-color:var(--gold);}
+  .nav li a.live{color:var(--navy);border-bottom-color:var(--navy);}
+  .page-layout{max-width:1000px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--read) 1fr;gap:40px;align-items:start;}
+  .article-head{padding:28px 0 0;text-align:center;}
+  .body{padding-top:0;}
+  h1.headline{text-wrap:balance;}
+  .kicker{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--navy);margin-bottom:14px;}
+  .kicker .dot{color:var(--gold);margin:0 6px;}
+  .kicker .date{color:var(--muted);font-weight:600;}
+  h1.headline{font-family:'Spectral',serif;font-weight:800;font-size:clamp(34px,4.6vw,46px);line-height:1.08;letter-spacing:-0.02em;color:var(--ink);margin:56px 0 0;}
+  .sidebar{position:sticky;top:120px;padding-top:32px;}
+  .toc-title{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .toc{list-style:none;padding:0;margin:0;}
+  .toc li{margin-bottom:6px;}
+  .toc li a{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4;display:block;padding:3px 0;border-left:2px solid transparent;padding-left:10px;transition:color 0.15s, border-color 0.15s;}
+  .toc li a:hover{color:var(--navy);border-left-color:var(--gold);}
+  .toc li a .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3478F6;margin-right:6px;vertical-align:middle;transition:opacity 0.3s,transform 0.3s;}
+  .body{padding:24px 0 8px;}
+  .body p{margin:0 0 18px;color:var(--body);font-size:18px;line-height:1.6;}
+  .body p.lead-first::first-letter{float:left;font-family:'Spectral',serif;font-weight:800;color:var(--navy);font-size:60px;line-height:0.74;padding:8px 10px 0 0;}
+  .sec-v2 h2.section-title{font-family:'Work Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-0.015em;line-height:1.15;margin-bottom:14px;}
+  .sec-v2 .strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px;}
+  .sec-v2 .strip>div{padding:12px 14px 12px 0;font-family:'Work Sans',sans-serif;}
+  .sec-v2 .strip>div+div{padding-left:14px;border-left:1px solid var(--line);}
+  .sec-v2 .strip .k{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+  .sec-v2 .strip .v{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1;}
+  .sec-v2 .strip .d{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:3px;}
+  .sec-v2 .d.down{color:#9b2c2c;} .sec-v2 .d.flat{color:var(--muted);} .sec-v2 .d.up{color:#2d6a4f;}
+  .sec-v2 p.setup{font-size:18px;line-height:1.7;color:var(--body);margin-bottom:18px;}
+  .sec-v2 p.setup b{font-weight:700;color:var(--ink);}
+  .sec-v2 .strip + p.setup{font-style:italic;}
+  .sec-v2 .strip + p.setup b{font-style:italic;}
+  .sec-v2 .lines{display:flex;flex-direction:column;gap:14px;margin:0 0 20px;}
+  .sec-v2 .line{font-size:17px;line-height:1.6;color:var(--body);position:relative;padding-left:22px;}
+  .sec-v2 .line::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .line .lb{font-weight:700;color:var(--ink);}
+  .sec-v2 .line .num{font-family:'Work Sans',sans-serif;font-weight:700;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;}
+  .sec-v2 .line .d{font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-left:2px;}
+  .sec-v2 .line .why{display:block;font-weight:400;color:var(--body);}
+  .sec-v2 .bottom{display:flex;gap:12px;align-items:baseline;border-left:3px solid var(--gold);padding-left:14px;margin:6px 0 16px;}
+  .sec-v2 .bottom .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .sec-v2 .bottom p{margin:0;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-direction:column;gap:18px;}
+  .sec-v2 .opens li{padding-left:22px;position:relative;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens li::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .opens li b{font-weight:700;color:var(--ink);}
+  .sec-v2 .opens li:target{background:var(--wash);box-shadow:0 0 0 10px var(--wash);border-radius:2px;}
+  .sec-v2 .opens a.more{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);text-decoration:none;white-space:nowrap;margin-left:6px;}
+  .sec-v2 .opens a.more:hover{border-bottom:2px solid var(--gold);}
+  .sec-v2 .src{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--muted);letter-spacing:0.02em;margin-bottom:4px;}
+  .sec-v2 .src b{font-weight:600;color:var(--muted);}
+  @media (max-width:520px){.sec-v2 .strip{grid-template-columns:1fr;} .sec-v2 .strip>div+div{padding-left:0;border-left:none;border-top:1px solid var(--line);}}
+  .disclaimer{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p.asof{color:var(--muted);margin-bottom:0;}
+  footer.site{border-top:1px solid var(--line);margin-top:40px;background:var(--wash);}
+  footer.site .inner{max-width:1100px;margin:0 auto;padding:24px 24px;text-align:center;font-family:'Work Sans',sans-serif;}
+  footer.site .fm{font-family:'Spectral',serif;font-weight:800;font-size:18px;color:var(--ink);}
+  footer.site .fm b{color:var(--navy);}
+  footer.site .legal{font-size:11px;color:var(--faint);line-height:1.6;max-width:600px;margin:4px auto 0;}
+  .subscribe{text-align:center;padding:44px 0 36px;border-top:1px solid var(--line);margin-top:24px;}
+  .subscribe h2{font-family:'Spectral',serif;font-size:26px;font-weight:800;color:var(--ink);margin-bottom:6px;}
+  .subscribe p{font-family:'Work Sans',sans-serif;font-size:14px;color:var(--muted);margin-bottom:20px;max-width:440px;margin-left:auto;margin-right:auto;}
+  .subscribe-form{display:flex;gap:0;justify-content:center;max-width:400px;margin:0 auto;}
+  .subscribe-form input{flex:1;padding:12px 16px;border:1px solid var(--line);border-right:none;border-radius:2px 0 0 2px;font-family:'Work Sans',sans-serif;font-size:14px;outline:none;color:var(--ink);}
+  .subscribe-form input:focus{border-color:var(--navy);}
+  .subscribe-form button{padding:12px 24px;background:var(--navy);color:#fff;border:none;border-radius:0 2px 2px 0;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;}
+  .subscribe-form button:hover{background:#04204f;}
+  .modal-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:999;align-items:center;justify-content:center;}
+  .modal-overlay.active{display:flex;}
+  .modal{background:var(--paper);border-radius:4px;padding:48px 40px;max-width:440px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.18);position:relative;}
+  .modal-close{position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;color:var(--muted);cursor:pointer;font-family:'Work Sans',sans-serif;}
+  .modal-close:hover{color:var(--ink);}
+  .modal-icon{width:56px;height:56px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Spectral',serif;font-weight:800;font-size:26px;color:var(--gold-bright);}
+  .modal h3{font-family:'Spectral',serif;font-weight:800;font-size:22px;color:var(--ink);margin-bottom:12px;}
+  .modal p{font-family:'Spectral',serif;font-size:16px;line-height:1.6;color:var(--body);margin-bottom:8px;}
+  .modal .signoff{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);margin-top:20px;}
+  @media(max-width:860px){.page-layout{grid-template-columns:1fr;max-width:var(--read);}.sidebar{display:none;}h1.headline{font-size:24px;}}
+</style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="nameplate">
+      <div class="wordmark">Market <b>Pulse</b></div>
+      <div class="tagline">Your Friend in the News</div>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="market_pulse_december1_2026.html" class="live">Market Pulse</a></li>
+        <li><a href="totem_challenge_issue_20.html">The Challenge</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      <li><a href="email_copy.html">Email Copy</a></li>
+      <li><a href="emergency_po.html">Emergency PO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <main>
+      <div class="article-head">
+        <div class="kicker">Market Pulse <span class="dot">&bull;</span> <span class="date">Tuesday, December 1, 2026</span></div>
+        <h1 class="headline">Lock at 4.80% Before December 9. November's Worst Month Ends Green.</h1>
+      </div>
+
+      <div class="body">
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="quick-read">The Quick Read</h2>
+        <p class="setup lead-first">November 2026 was the <b>S&amp;P 500's worst month since 2008</b> - down 3.11% for the period - but it ended on a constructive note: the index closed November 30 at <b>7,344.73</b> (+0.65%), the Nasdaq at <b>24,479.21</b> (+1.45%) led by Alphabet's 7% single-session surge, and the Dow at <b>50,823.73</b> (+0.10%). The mechanism: AI earnings momentum from Alphabet's cloud-and-AI beat closed the month in risk-on territory even as the cumulative weight of three rate hikes, 5.0% card delinquencies, and an October goods trade deficit of $149.5 billion sat beneath the surface. The November session closed the books on the worst monthly return since 2008 with a rally - that combination is the market's signal entering December.</p>
+        <p class="setup">Today decides two data points before Friday settles everything: JOLTS (October job openings) and ISM Manufacturing PMI both release at <b>10:00 AM ET</b>. With the December 25bp hike confirmed at approximately <b>97%</b> on CME FedWatch and FOMC blackout in effect through December 9, JOLTS is the week's first labor-market read before Friday's November nonfarm payrolls at 8:30 AM ET. CD savers have <b>8 days</b> at 4.80% APY (Eagle Bank, 1-year CD) before December 9 resolves the rate path. The expected post-December 9 environment: approximately 5.05-5.10% on 1-year CDs.</p>
+        <p class="setup">Bitcoin closed November down approximately 25% - its worst month since June 2022 - but recovered to <b>$60,596</b> at 8:11 AM UTC Tuesday (+1.55%) as equities stabilized. Ripple unlocked <b>1 billion XRP</b> from escrow at midnight December 1 on the monthly schedule. CLARITY Act remains pending a Senate floor vote with no confirmed action this Congress; next vehicle is January 2027. Gold opens near <b>$3,629/oz</b> - down approximately 6.4% in November - as the 10-year yield near 4.95% and dollar strength maintain rate pressure on the monetary metal. <b>Curated from</b> CME FedWatch &middot; Bloomberg &middot; Coinbase &middot; Business Recorder &middot; AAA &middot; Census Bureau</p>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="tuesday-opens">How Tuesday Opens</h2>
+        <ul class="opens">
+          <li id="open-1"><b>Lock at 4.80% APY now or wait 8 days for more after December 9.</b> Eagle Bank leads 1-year CDs at 4.80% APY as of December 1. With December 25bp confirmed at approximately 97% and FOMC blackout running 8 more days, the post-December 9 environment is estimated at approximately 5.05-5.10%. Break-even on waiting: roughly 10-14 days. JOLTS today and jobs Friday do not change the December base case. <a class="more" href="#savings">Savings &amp; CD Rates &rarr;</a></li>
+          <li id="open-2"><b>What JOLTS at 10:00 AM ET opens for rate-sensitive accounts before Friday.</b> October JOLTS job openings arrive at 10:00 AM ET Tuesday - the week's first labor-market data before Friday's November nonfarm payrolls at 8:30 AM ET. A reading above 7.5 million openings reinforces the tight labor market reading and lifts the 10-year yield. A reading below 7 million gives the first soft-landing signal of the month and eases yield pressure before jobs Friday. <a class="more" href="#events">The Week Ahead &rarr;</a></li>
+          <li id="open-3"><b>Why November's worst month since 2008 ended with the Nasdaq up 1.45%.</b> Alphabet's 7% single-session surge - driven by its cloud-and-AI quarter - closed November's books with a risk-on session. The S&amp;P still fell 3.11% for the month and the Nasdaq 3.77%. The divergence between month-end optimism and the worst monthly return since 2008 is the starting point for December. <a class="more" href="#stocks">Stock Market &rarr;</a></li>
+          <li id="open-4"><b>The Bitcoin floor to know before December 9 resets the crypto picture.</b> Bitcoin fell approximately 25% in November - the largest monthly decline since June 2022 - with ETF outflows totaling approximately $3.44 billion for the month. BTC recovered to $60,596 Tuesday morning. Whether the institutional bid that held through October's correction returns in December is the crypto question before December 9. <a class="more" href="#crypto">Crypto &rarr;</a></li>
+          <li id="open-5"><b>What Brent's January contract expiring December 2 changes for energy pricing this week.</b> The Brent crude January 2027 contract expires Tuesday, December 2. The front-month is rolling to February at approximately $91.62 - well below the January contract's $95-96 near-term premium. OPEC+'s delayed Q1 2027 decision adds to the pricing gap between contracts. WTI holds near $83.40 on the same dynamics. <a class="more" href="#energy">Energy &amp; Gas Prices &rarr;</a></li>
+        </ul>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="stocks">Stock Market</h2>
+        <div class="strip">
+          <div><div class="k">S&amp;P 500</div><div class="v">7,344.73</div><div class="d up">&#9650; +0.65% Mon close &middot; Nov &minus;3.11%</div></div>
+          <div><div class="k">Nasdaq</div><div class="v">24,479.21</div><div class="d up">&#9650; +1.45% Mon close &middot; Nov &minus;3.77%</div></div>
+          <div><div class="k">Dow</div><div class="v">50,823.73</div><div class="d up">&#9650; +0.10% Mon close &middot; above 50K</div></div>
+        </div>
+        <p class="setup">Monday's session closed November on a <b>risk-on note</b> even as the month recorded the S&amp;P's worst return since 2008. Alphabet's 7% single-session surge drove the Nasdaq to a 1.45% close - the strongest of the three indexes for the day. S&amp;P closed at <b>7,344.73</b>, Nasdaq at <b>24,479.21</b>, Dow at <b>50,823.73</b>. November totals: S&amp;P &minus;3.11%, Nasdaq &minus;3.77%, Dow &minus;1.8%. December opens with FOMC blackout and the last major data week before December 9.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">S&amp;P 500 (Monday November 30 close &mdash; multiple sources):</span> <span class="num">7,344.73</span> <span class="d up">&#9650; +0.65% (+47.24 pts) &middot; Nov &minus;3.11% (worst since 2008)</span><span class="why">The S&amp;P's 0.65% Monday close was the month's last-day recovery, powered by Alphabet's AI-cloud earnings surge. November's 3.11% decline - the worst monthly performance since 2008 - reflects the cumulative weight of three rate hikes, card-delinquency stress at 5.0%, and China-linked industrial demand softness. At 7,344.73, the S&amp;P is 6.1% below its October 6 record. December 1 opens with no Fed communication available (blackout) and JOLTS at 10:00 AM ET as the first hard catalyst.</span></div>
+          <div class="line"><span class="lb">Nasdaq Composite (Monday November 30 close):</span> <span class="num">24,479.21</span> <span class="d up">&#9650; +1.45% (+349.71 pts) &middot; Alphabet +7% led &middot; Nov &minus;3.77%</span><span class="why">Alphabet's 7% single-session surge - on its cloud and AI services beat - was the day's catalyst. The Nasdaq's 1.45% close extended the prior week's best-since-April rally into month-end. At 24,479.21, the Nasdaq remains 7.4% below its October record. The AI earnings theme that closed November is the same signal to watch in December as large-cap technology earnings continue to arrive through the month.</span></div>
+          <div class="line"><span class="lb">Dow Jones Industrial Average (Monday November 30 close):</span> <span class="num">50,823.73</span> <span class="d up">&#9650; +0.10% (+48.79 pts) &middot; second consecutive close above 50,000 &middot; Nov &minus;1.8%</span><span class="why">The Dow's modest 0.10% Monday close reflects the month-end dynamic: the index held its second consecutive close above 50,000 as industrial and value names did not share the same AI-earnings catalyst as technology. November's 1.8% decline was the smallest of the three indexes - value and consumer holdings absorbed the month's rate-and-macro headwinds less severely than growth. At 50,823, the Dow needs less than 0.5% more to close at a fresh all-time high.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>S&amp;P 7,344.73, Nasdaq 24,479.21, Dow 50,823.73 - all closed Monday's session in the green even as November recorded the S&amp;P's worst month since 2008. Alphabet's 7% surge closed the books on November. December 1 opens in FOMC blackout with JOLTS at 10:00 AM ET and Friday's jobs report as the week's two hard catalysts before December 9.</p></div>
+        <div class="src"><b>Curated from</b> NBC Palm Springs &middot; StockMarketWatch &middot; STL News &middot; Avalone Capital Research &middot; Bloomberg &middot; CNBC</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="rates">Interest Rates</h2>
+        <div class="strip">
+          <div><div class="k">Fed funds</div><div class="v">3.75&ndash;4.00%</div><div class="d flat">Held Sep 16 &middot; Dec 25bp ~97%</div></div>
+          <div><div class="k">2-year</div><div class="v">~4.70%</div><div class="d flat">FOMC blackout Day 2 of 9</div></div>
+          <div><div class="k">10-year</div><div class="v">~4.95%</div><div class="d up">&#9650; from ~4.94% Mon &middot; above 4.90%</div></div>
+        </div>
+        <p class="setup">FOMC blackout is in its <b>second of nine days</b> with no Fed communication before December 9. December 25bp holds at approximately <b>97%</b> on CME FedWatch - unchanged through November's equity selloff. The 10-year yield holds near <b>4.95%</b> as haven demand from November's equity decline unwinds and dollar strength persists. The 2-year at approximately <b>4.70%</b> is fully pricing the December move. JOLTS today and jobs Friday are the last domestic data before December 9 locks the rate path.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Fed policy rate:</span> <span class="num">3.75&ndash;4.00%</span> <span class="d flat">held at November 2026 session &middot; December 25bp at ~97%</span><span class="why">The Fed raised 25bp on September 16, moving the target to 3.75-4.00%. The November FOMC meeting held steady. December 25bp is the near-certain base case at approximately 97%. A December hike moves the target to 4.00-4.25%. FOMC blackout means no Fed communication before the December 9 decision at 2:00 PM ET and press conference at 2:30 PM ET with the updated dot plot. CD savers should treat December 25bp as confirmed: the question is locking 4.80% now versus waiting 8 days for approximately 5.05-5.10%.</span></div>
+          <div class="line"><span class="lb">10-year Treasury yield (Tuesday December 1 morning):</span> <span class="num">approximately 4.95%</span> <span class="d up">&#9650; from 4.94% Monday &middot; above 4.90% threshold</span><span class="why">The 10-year at approximately 4.95% enters Tuesday with the haven-demand unwind complete - equity recovery through the last week of November removed the downward pressure the 10-year had absorbed. At 4.95%, the yield is a headwind for Thursday December 3's Freddie Mac PMMS survey window (opened Thursday November 27) and a floor-reinforcer for the December CD rate environment. JOLTS at 10:00 AM ET is the first potential yield catalyst of the week; a hot openings number pushes toward 5.00%, a soft number gives relief.</span></div>
+          <div class="line"><span class="lb">2-year Treasury yield (Tuesday December 1 morning):</span> <span class="num">approximately 4.70%</span> <span class="d flat">fully pricing December 25bp &middot; FOMC blackout Day 2</span><span class="why">The 2-year at approximately 4.70% is fully pricing the December 25bp hike. With FOMC blackout in effect through December 9, the 2-year has no domestic policy signal to reprice until the decision itself. JOLTS and Friday's jobs report will move the 2-year around the December base case but are not expected to change it - at 97% for 25bp, only a catastrophic miss on jobs would shift the probability materially.</span></div>
+          <div class="line"><span class="lb">December 2026 FOMC probabilities (CME FedWatch, as of November 30):</span> <span class="num">25bp ~97% &middot; hold ~3%</span> <span class="d flat">50bp at 0% &middot; blackout Day 2</span><span class="why">December 25bp at approximately 97% has been stable through November's equity correction, Alphabet's rally, and the full month's data flow. FOMC blackout Day 2 of 9 runs through December 9. Upcoming data: JOLTS today at 10:00 AM ET, ADP Wednesday December 2, Claims and PMMS Thursday December 3, jobs Friday December 4. December 9: decision at 2:00 PM ET and press conference at 2:30 PM ET with dot plot update.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>10-year at 4.95%, 2-year at 4.70%. December 25bp at 97%; hold at 3%. FOMC blackout Day 2 of 9. JOLTS today at 10:00 AM ET is the week's first domestic rate catalyst; jobs Friday December 4 at 8:30 AM ET is the last major data before December 9 locks the path.</p></div>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; U.S. Treasury &middot; Federal Reserve &middot; KuCoin &middot; CNBC &middot; Trading Economics</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="savings">Savings &amp; CD Rates</h2>
+        <div class="strip">
+          <div><div class="k">Top 1-yr CD</div><div class="v">4.80%</div><div class="d up">&#9650; Eagle Bank &middot; $1,000 min &middot; 8 days to Dec 9</div></div>
+          <div><div class="k">Top HYSA</div><div class="v">4.27%</div><div class="d flat">Peak Bank &middot; liquid &middot; no minimum</div></div>
+          <div><div class="k">Nat&rsquo;l avg 1-yr CD</div><div class="v">~1.94%</div><div class="d flat">FDIC &middot; 286bps below best available</div></div>
+        </div>
+        <p class="setup">Best 1-year CDs enter December at <b>4.80% APY</b> (Eagle Bank, $1,000 minimum) - down from 4.90% in late November as the December 9 hike approaches and banks begin repricing expectations into their offers. With December 25bp confirmed at approximately 97%, the post-December 9 1-year CD environment is estimated at approximately <b>5.05-5.10%</b>. The wait-or-lock math: 8 days at 4.80% now versus approximately 5.05-5.10% after December 9. Break-even on the wait: approximately 10-14 days at the incremental difference.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Best 1-year CD (CNBC Select December 2026 &mdash; Eagle Bank):</span> <span class="num">4.80% APY</span> <span class="d up">&#9650; $1,000 minimum &middot; 8 days to December 9 decision</span><span class="why">Eagle Bank leads 1-year CDs at 4.80% APY entering December, with USAlliance at 4.75% and Charles Schwab Bank at 4.90% (some sources still showing the November 30 rate). Three scenarios for December 9 at 97% for 25bp: (1) Lock 4.80% now - secure the known rate, bypass 8 days of uncertainty. (2) Wait for December 9 - capture approximately 5.05-5.10%, break-even in roughly 10-14 days. (3) HYSA bridge at 4.27% for 8 days - the carrying cost of the wait on $25,000 is approximately $45. At 97% for 25bp, scenario 2 is the higher expected-value call; scenario 1 is the certainty call. JOLTS today and jobs Friday do not move the December base case.</span></div>
+          <div class="line"><span class="lb">Top high-yield savings account (Peak Bank Envision, December 2026):</span> <span class="num">4.27% APY</span> <span class="d flat">no minimum &middot; liquid &middot; optimal 8-day holding vehicle</span><span class="why">Peak Bank Envision at 4.27% APY leads HYSAs entering December. The 53bp spread between HYSA (4.27%) and locking 4.80% costs approximately $133 per year on $25,000 - the carrying cost the December 25bp must offset. At 97% for 25bp, the HYSA holder has an approximately 97% probability of an automatic rate lift on December 9. The HYSA versus 1-year CD decision remains: use the HYSA as the bridge vehicle for 8 days if waiting is the choice, then lock post-hike.</span></div>
+          <div class="line"><span class="lb">National average 1-year CD (FDIC, most recent November 2026):</span> <span class="num">~1.94% APY</span> <span class="d flat">~286bps below best available</span><span class="why">The 286-basis-point gap between the national average and best available 1-year CD costs approximately $715 per year on $25,000. After December 9 at an approximately 5.05% best available, that gap grows to approximately $778. The national-average saver who moves to 4.80% today captures $715 per year immediately; waiting 8 days for 5.05-5.10% adds approximately $63 more annually. The move from national average to any competitive online CD is the larger gain by an order of magnitude.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Best 1-year CD at 4.80% (Eagle Bank) with FOMC blackout Day 2 of 8 remaining days. Lock 4.80% now or wait 8 days for approximately 5.05-5.10% post-December 9. Break-even on the wait: roughly 10-14 days. JOLTS today and jobs Friday do not change the December base case. Decide by December 8 at the latest.</p></div>
+        <div class="src"><b>Curated from</b> CNBC Select &middot; SmartAsset &middot; Forbes Advisor &middot; Bankrate &middot; NerdWallet &middot; CME FedWatch</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="energy">Energy &amp; Gas Prices</h2>
+        <div class="strip">
+          <div><div class="k">Brent</div><div class="v">~$91.62</div><div class="d up">&#9650; +1.3% &middot; Feb contract &middot; Jan expires Dec 2</div></div>
+          <div><div class="k">WTI</div><div class="v">~$83.40</div><div class="d up">&#9650; +1.21% &middot; Dec 1 morning</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.5065</div><div class="d down">&#9660; Nov 30 &middot; lowest since March</div></div>
+        </div>
+        <p class="setup">The Brent January 2027 contract expires <b>Tuesday, December 2</b>, and the front-month is rolling to the February contract at approximately <b>$91.62</b> (+1.3%) - well below the January contract's $95-96 near-term premium. WTI holds near <b>$83.40</b> (+1.21%) on Middle East tensions and the OPEC+ delay. Gas holds at <b>$3.5065/gallon</b> (AAA, November 30) - the lowest national average since March - continuing the month's sharp descent from $4.10 on November 1.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Brent crude (Tuesday December 1 morning &mdash; Arbiterz / Investify):</span> <span class="num">~$91.62/barrel</span> <span class="d up">&#9650; +1.3% &middot; February 2027 front-month contract &middot; Jan contract expires Dec 2</span><span class="why">The Brent January 2027 contract expires Tuesday, December 2, and the front-month has rolled to the February 2027 contract at approximately $91.62. The contract rollover explains the apparent price drop from the $95-96 range in the November 30 article: the January premium (driven by near-term OPEC+ uncertainty) is not yet priced into the February contract. OPEC+'s delayed Q1 2027 production decision - rescheduled with no confirmed new date - is the unresolved variable for the February contract's direction. The FXEmpire notes Brent settled near the $91 level as traders switched contracts.</span></div>
+          <div class="line"><span class="lb">WTI crude (Tuesday December 1 morning &mdash; Arbiterz / FXStreet):</span> <span class="num">~$83.40/barrel</span> <span class="d up">&#9650; +1.21% from prior &middot; Middle East tensions holding premium</span><span class="why">WTI at $83.40 Tuesday morning is recovering from November's correction cycle, which pulled crude from October's $110+ handle to the mid-$80s through the month. The recovery is mild: Middle East supply-disruption premium persists alongside the OPEC+ decision uncertainty. At $83.40 WTI, US refiner margins remain healthy. The pump-window transmission lag (3-4 weeks) means Tuesday's crude does not reach the retail pump until mid-to-late December.</span></div>
+          <div class="line"><span class="lb">National gas average (AAA, November 30, 2026):</span> <span class="num">$3.5065/gallon</span> <span class="d down">&#9660; from $3.5174 Nov 29 &middot; lowest since March &middot; &minus;$0.60 from Nov 1</span><span class="why">Gas at $3.5065 is the lowest national average since March 2026 and continues the month's sharp 60-cent descent from November 1's reading. The 3-4 week transmission lag means today's pump price reflects crude from mid-November - still above $90 Brent. November's energy story is the pump already reflects prices 60 cents lower than a month ago; the December pump story will be shaped by this week's $83-91 crude range, arriving at retail in late December to early January. A 15-gallon December fill costs $8.98 less than a November 1 fill.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Brent front-month rolls to February at $91.62 (+1.3%) as the January contract expires December 2 - the contract rollover explains the apparent price move from November levels. WTI at $83.40 (+1.21%). Gas at $3.5065 is the lowest since March - 60 cents below November 1. OPEC+ rescheduled decision date remains unannounced.</p></div>
+        <div class="src"><b>Curated from</b> AAA &middot; Arbiterz &middot; Investify &middot; FXStreet &middot; FXEmpire &middot; Reuters &middot; OPEC</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="commodities">Commodities</h2>
+        <div class="strip">
+          <div><div class="k">Gold</div><div class="v">~$3,629</div><div class="d down">&#9660; Nov &minus;6.4% &middot; Dec 1 morning</div></div>
+          <div><div class="k">Silver</div><div class="v">~$44</div><div class="d flat">stable &middot; near Nov 30 close</div></div>
+          <div><div class="k">Copper</div><div class="v">~$5.60</div><div class="d flat">steady &middot; China industrial watch</div></div>
+        </div>
+        <p class="setup">Gold opens December near <b>$3,629/oz</b> (Business Recorder, 4:24 AM GMT December 1) - down approximately 6.4% for November as dollar strength and rate expectations at 4.95% maintained ceiling pressure on the monetary metal. Silver holds near <b>$44/oz</b> from the November 30 recovery close. Copper near <b>$5.60/lb</b> is steady, tracking the equity recovery pattern into December with the China industrial demand story unchanged. All three metals face the same December 9 catalyst: a rate decision at 97% for 25bp and a dot plot update that sets the 2027 rate path.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Gold (Tuesday December 1 morning &mdash; Business Recorder / Trading Economics):</span> <span class="num">approximately $3,629/oz</span> <span class="d down">&#9660; from ~$3,666 Nov 30 &middot; Nov &minus;6.4%</span><span class="why">Gold at $3,629 on Tuesday morning (Business Recorder: $3,628.79 at 0424 GMT December 1) reflects continued pressure from the 10-year at 4.95% and the dollar's November strength. November's 6.4% decline was the metal's worst month in this rate cycle, marking a sharp reversal from September's $4,575 high. The key threshold: above $3,700 requires either a yield break below 4.70% or a de-escalation signal in the Middle East. Below $3,500 requires full December CPI confirmation of the rate path. December 9's dot plot update - showing the committee's 2027 view - is the next hard catalyst for gold's direction.</span></div>
+          <div class="line"><span class="lb">Silver (Tuesday December 1 morning &mdash; JM Bullion / Kitco):</span> <span class="num">approximately $44/oz</span> <span class="d flat">steady &middot; near November 30 close of ~$44.37</span><span class="why">Silver near $44 holds from November 30's $44.37 recovery close. The industrial-demand component - solar panel manufacturing, electronics - provides the floor the monetary metal lacks on days when dollar strength and rate expectations weigh. November's recovery arc for silver (from roughly $38 at the November low to $44 at month-end) mirrors the equity recovery pattern. The December 9 rate decision and dot plot update affect both the monetary and industrial components of silver's pricing.</span></div>
+          <div class="line"><span class="lb">Copper (Tuesday December 1 morning &mdash; LME / Trading Economics):</span> <span class="num">approximately $5.60/lb (~$12,340/tonne)</span> <span class="d flat">steady &middot; recovering from November lows</span><span class="why">Copper holds near $5.60/lb as the AI data-center construction, grid investment, and EV infrastructure demand that drove October's near-record levels remain structurally intact. China's November industrial data has not signaled a demand reversal; the December 10 WASDE and December 4 jobs report will not directly affect copper. The copper-at-$5.60 versus gold-down pattern persists: infrastructure real-asset demand is holding while the monetary metal faces rate pressure. The key copper catalyst is a China industrial demand update, not domestic rate policy.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gold near $3,629 on December 1 morning - down 6.4% in November as the 10-year at 4.95% and dollar strength maintained the ceiling. Silver near $44 holds from November 30's recovery. Copper at $5.60 is steady on AI-infrastructure demand. December 9 dot plot update is the next hard catalyst for gold and silver direction; copper watches China industrial demand separately.</p></div>
+        <div class="src"><b>Curated from</b> Business Recorder &middot; Trading Economics &middot; FXBrokerTrust &middot; JM Bullion &middot; Kitco &middot; LME &middot; FXStreet</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crops">Crop Weather</h2>
+        <div class="strip">
+          <div><div class="k">Corn harvest</div><div class="v">~96%+</div><div class="d flat">USDA Nov 30 update &middot; near complete</div></div>
+          <div><div class="k">Winter wheat G/E</div><div class="v">~44%</div><div class="d up">&#9650; improving &middot; +4pts from first rating</div></div>
+          <div><div class="k">Dec corn futures</div><div class="v">~$4.44/bu</div><div class="d flat">CME &middot; stable &middot; Dec 10 WASDE final catalyst</div></div>
+        </div>
+        <p class="setup">The USDA Crop Progress update released Monday, November 30 at 3:00 PM ET covered the week ending November 29 - the first post-Thanksgiving harvest update. National corn harvest was at <b>94%</b> in the prior reading (week ending November 22); Monday's update was expected to show final-cleanup numbers at approximately <b>96%+</b> as harvest winds down toward completion. The weather focus shifts from harvest to <b>winter wheat establishment</b> as the 2027 wheat crop's first G/E ratings improve from early November's 40% to approximately 44%. December corn futures near <b>$4.44/bu</b> hold steady with the December 10 WASDE as the season's final yield catalyst.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">National corn harvest (USDA Crop Progress, week ending November 29, released November 30 &mdash; USDA NASS):</span> <span class="num">approximately 96%+</span> <span class="d flat">near completion &middot; 2pts behind 5-yr avg at 94% in prior reading</span><span class="why">National corn harvest approached completion with Monday's post-Thanksgiving update. At 94% in the November 22 reading and favorable conditions through Thanksgiving week, the November 29 update brought national corn within 1-2 points of the 97-98% range typical of late-November harvest completion. Iowa was at 92% in the November 22 reading; conditions through the holiday week were favorable for final-cleanup activity. The December 10 WASDE sets the season's final yield estimates regardless of remaining unharvested acres - which are now statistically insignificant.</span></div>
+          <div class="line"><span class="lb">Winter wheat G/E rating (USDA, early-mid November 2026):</span> <span class="num">approximately 44% good-to-excellent</span> <span class="d up">&#9650; from initial ~40% &middot; first crop of 2027 season</span><span class="why">Winter wheat's 2027-crop ratings have improved from early November's first reading near 40% to approximately 44%. The initial low reading reflected dry conditions during establishment; subsequent rainfall improved the Kansas and Oklahoma winter-wheat belts. At 44%, winter wheat G/E is below the ideal 50-55% range but above the stress threshold that would indicate a yield concern. USDA Crop Progress will continue to track winter wheat through the dormancy season; next meaningful catalyst is the spring green-up in March 2027.</span></div>
+          <div class="line"><span class="lb">December corn futures (CME, week ending November 27, 2026):</span> <span class="num">approximately $4.44/bushel</span> <span class="d flat">stable &middot; harvest completion removes weather risk &middot; December 10 WASDE final season catalyst</span><span class="why">December corn near $4.44/bu reflects a harvest that is effectively complete at the national level with no late-season weather risk. The December 10 WASDE is the season's final supply-and-demand update - it will set the final yield estimates for 2026 corn and soybeans. Analysts expect modest revisions from November's WASDE baseline. The corn market's December focus is primarily the WASDE on December 10 and the direction of export demand, not domestic harvest weather.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Corn harvest near completion at approximately 96%+ nationally following Monday's post-Thanksgiving Crop Progress update. Winter wheat G/E improving to approximately 44% from early-November's first reading. December corn futures at $4.44/bu stable with December 10 WASDE as the season's final yield catalyst. Weather focus shifts to winter wheat establishment through the dormancy period.</p></div>
+        <div class="src"><b>Curated from</b> USDA NASS &middot; DTN Progressive Farmer &middot; Brownfield Ag News &middot; Iowa Capital Dispatch &middot; CME &middot; Farm Progress</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="realestate">Real Estate</h2>
+        <div class="strip">
+          <div><div class="k">30-yr (Freddie Mac)</div><div class="v">7.21%</div><div class="d flat">Published Nov 25 &middot; next Thu Dec 3</div></div>
+          <div><div class="k">10-year</div><div class="v">~4.95%</div><div class="d up">&#9650; mild headwind for Dec 3 survey</div></div>
+          <div><div class="k">Canada tariff</div><div class="v">Day 112</div><div class="d flat">34.75% combined &middot; no relief timeline</div></div>
+        </div>
+        <p class="setup">Freddie Mac published the PMMS on November 25 at <b>7.21%</b> - the most recent confirmed 30-year rate. The <b>10-year at 4.95%</b> is a mild headwind for the December 3 PMMS survey window that opened Thursday, November 27: flat to slightly above 7.21% is the base case if the yield holds near current levels. Canada lumber tariff is <b>Day 112 at 34.75% combined</b> (antidumping 24.75% + Section 232 10%) with no legislative relief timeline before the new Congress convenes January 3, 2027.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">30-year fixed (Freddie Mac PMMS, published November 25, 2026 &mdash; Freddie Mac / GlobeNewsWire):</span> <span class="num">7.21%</span> <span class="d flat">from 7.28% (Nov 19) &middot; 15-yr 6.54% &middot; first improvement in 3 weeks &middot; next PMMS Thursday December 3</span><span class="why">The 7.21% PMMS - published Tuesday a day early for Thanksgiving - was the first weekly improvement in three weeks. The December 3 survey window opened Thursday, November 27; the 10-year at 4.94-4.95% through Monday and Tuesday points to flat to 7.25-7.30% for Thursday's reading. At 7.21% today, a $400,000 mortgage carries a monthly payment of approximately $2,758 for principal and interest. The October rate floor was approximately 7.00%; a return to that level requires the 10-year to fall to approximately 4.75-4.80%.</span></div>
+          <div class="line"><span class="lb">New Home Sales (October 2026, Census Bureau / HUD, released November 25):</span> <span class="num">701,000 SAAR</span> <span class="d up">&#9650; +14.2% from September&rsquo;s revised 614K &middot; median price &minus;3.2% YoY</span><span class="why">October's strong 701,000 SAAR confirmed builder price-cut strategy is working: the median new home price fell 3.2% YoY to $391,300 as builders prioritized volume over margin. The October beat - against 7.28% mortgage rates and both tariff layers active - suggests the housing market floor is firmer than the rate headlines imply. November data with 7.21-7.28% rates and builder price cuts still active will provide the next demand confirmation.</span></div>
+          <div class="line"><span class="lb">Canada softwood lumber tariff (Day 112, Tuesday December 1 &mdash; NAHB / Commerce Dept.):</span> <span class="num">34.75% combined</span> <span class="d flat">antidumping 24.75% + Section 232 10% &middot; no relief before Jan 3, 2027</span><span class="why">Commerce's mid-October revision holds at 34.75% combined. No relief timeline before the new Congress convenes January 3, 2027. The 34.75% rate adds approximately $7,500-$12,000 to the cost of a new single-family home at current lumber intensities. Combined with 7.21% mortgage rates, the 34.75% tariff is the housing market's two-headed headwind entering December. Builder price cuts on the existing inventory are absorbing some of this cost; new construction pipeline costs are not yet fully reflected in median price readings.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Mortgage rate at 7.21% (November 25 PMMS). The 10-year at 4.95% points to flat to 7.25-7.30% for Thursday December 3's PMMS. New Home Sales at 701K in October confirmed the housing floor. Canada lumber tariff at 34.75% adds $7,500-$12,000 to new home costs with no relief before January 3, 2027.</p></div>
+        <div class="src"><b>Curated from</b> Freddie Mac &middot; GlobeNewsWire &middot; Census Bureau &middot; NAHB &middot; U.S. Treasury &middot; ScrapMonster &middot; Mortgage News Daily</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="household">Household Finance</h2>
+        <div class="strip">
+          <div><div class="k">Claims (Nov 21)</div><div class="v">189K</div><div class="d flat">year&rsquo;s low &middot; next Dec 3 at 8:30 AM ET</div></div>
+          <div><div class="k">Card delinquency 90+</div><div class="v">5.0%</div><div class="d up">&#9650; from 4.7% Q2 &middot; NY Fed Q3 &middot; highest since 2019</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.5065</div><div class="d down">&#9660; Nov 30 &middot; lowest since March</div></div>
+        </div>
+        <p class="setup">Initial Claims at <b>189K</b> (week ending November 21) matched the year's low; the next reading - covering the week ending November 28 - releases <b>Thursday, December 3 at 8:30 AM ET</b>. Card delinquency at <b>5.0%</b> (NY Fed Q3 2026, highest since 2019) is the household stress measure beneath strong headline employment. Gas at <b>$3.5065/gallon</b> (AAA, November 30) is the lowest since March - the household budget's one clear relief line entering December with <b>December 25bp</b> at approximately 97% adding another layer to the 22.15% average card APR.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Initial Jobless Claims (week ending November 21 &mdash; BLS, released November 25 at 8:30 AM ET):</span> <span class="num">189K</span> <span class="d flat">matched year&rsquo;s low &middot; 4-week avg 196K &middot; next reading Dec 3 at 8:30 AM ET</span><span class="why">Claims at 189K matched the year's four-month low - the tight labor market remains intact entering December. The November 28 week's reading releases Thursday December 3 at 8:30 AM ET, one day before November nonfarm payrolls on December 4. The Claims + payrolls one-two on December 3-4 gives the last full labor-market picture before December 9. Combined with the NY Fed's Q3 delinquency data, the picture is consistent: strong headline employment coexisting with consumer stress in the bottom income quintiles. Claims at 189K does not change the December 25bp base case.</span></div>
+          <div class="line"><span class="lb">NY Fed Q3 2026 household debt delinquency (released November 10 &mdash; NY Fed):</span> <span class="num">5.0% delinquency rate &middot; credit card balances $1.285T</span> <span class="d up">&#9650; from 4.7% Q2 &middot; highest since 2019 &middot; first full post-September-hike quarter</span><span class="why">The NY Fed's Q3 2026 reading covers the first full quarter after the September 16 hike moved rates to 3.75-4.00%. The 0.3-point increase from Q2's 4.7% represents the initial transmission to household balance sheets. December's hike adds another 25bp to the 22.15% average card APR. Q4 2026 NY Fed data, due in February 2027, will show the cumulative December 9 impact. The gap between Claims at 189K (headline strength) and 5.0% delinquency (balance-sheet stress) is the K-shaped household picture the December 9 decision adds to.</span></div>
+          <div class="line"><span class="lb">Gas prices (AAA, November 30, 2026):</span> <span class="num">$3.5065/gallon</span> <span class="d down">&#9660; from $4.126 on November 1 &middot; lowest since March &middot; &minus;$0.62 in one month</span><span class="why">Gas's 62-cent monthly decline from November 1's $4.126 to November 30's $3.5065 is the household budget's clearest improvement line in months. At $3.5065, a 15-gallon fill costs $9.29 less than four weeks ago. Today's crude ($83-91 range) will reach the retail pump in mid-to-late December on the 3-4 week transmission lag - the December pump window should hold near current levels or decline slightly as the November crude correction works through. At $3.5065, gas is at the lowest since March and absorbs less household income than any point since spring.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Claims at 189K matched year's low; next Thursday December 3 at 8:30 AM ET. Card delinquency at 5.0% (NY Fed Q3, highest since 2019) is the K-shaped stress signal. Gas at $3.5065 is the lowest since March - the household budget's clearest monthly improvement. December 25bp at 97% adds another layer to the 22.15% average card APR on December 9.</p></div>
+        <div class="src"><b>Curated from</b> BLS &middot; NY Fed &middot; Census Bureau &middot; AAA &middot; CardRates &middot; CNBC &middot; Reuters</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crypto">Crypto</h2>
+        <div class="strip">
+          <div><div class="k">Bitcoin</div><div class="v">~$60,596</div><div class="d up">&#9650; +1.55% &middot; Nov &minus;25% (worst since Jun 2022)</div></div>
+          <div><div class="k">Ethereum</div><div class="v">~$1,660</div><div class="d flat">stable &middot; above $1,500 support &middot; below all major EMAs</div></div>
+          <div><div class="k">XRP</div><div class="v">~$0.945</div><div class="d flat">stable &middot; 1B escrow unlock midnight Dec 1</div></div>
+        </div>
+        <p class="setup">Bitcoin opens December at approximately <b>$60,596</b> (8:11 AM UTC December 1, +1.55%) - recovering from November's 25% decline, the asset's worst month since June 2022. Bitcoin ETF outflows totaled approximately <b>$3.44 billion</b> for November, the worst institutional outflow month since products launched. Ripple executed its monthly <b>1-billion-XRP escrow unlock</b> at midnight December 1 on the standard schedule. Ethereum holds near <b>$1,660</b> above the $1,500 support level. CLARITY Act remains pending a Senate floor vote; next legislative vehicle is the January 2027 Congress.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Bitcoin (Tuesday December 1 morning &mdash; Bitcoin.com / CoinDesk):</span> <span class="num">approximately $60,596</span> <span class="d up">&#9650; +1.55% at 8:11 AM UTC &middot; recovering from ~$59,500 Nov close &middot; Nov &minus;25%</span><span class="why">Bitcoin's approximately 1.55% recovery to $60,596 at 8:11 AM UTC Tuesday follows Monday's equity recovery - S&amp;P +0.65%, Nasdaq +1.45% - but November's 25% decline and $3.44 billion in ETF outflows represent a structural shift in institutional sentiment not yet reversed. IBIT (BlackRock) logged $389 million in single-day outflows on November 27 alone. At $60,596, Bitcoin remains $20,404 (25.3%) below October's high near $81,000. December 9's rate decision is not automatically a Bitcoin catalyst; the institutional outflow dynamic is the independent variable. Whether December 9's dot plot signals an end to the hiking cycle is the cleaner read for crypto than the hike itself.</span></div>
+          <div class="line"><span class="lb">Ethereum (Tuesday December 1 morning &mdash; FXStreet / Fortune):</span> <span class="num">approximately $1,660</span> <span class="d flat">stable &middot; above $1,500 support &middot; below all major EMAs &middot; Nov ETF outflows mirrored BTC</span><span class="why">Ethereum near $1,660 holds above the $1,500 support zone. FXStreet notes ETH is trading below all major Exponential Moving Averages - a bearish technical posture entering December. Ethereum ETF flows mirrored Bitcoin's November outflow pattern. The CLARITY Act's January 2027 legislative vehicle is the next regulatory catalyst for Ethereum's commodity/security legal status - House passage (294-134, July 2025) remains the last major legislative milestone; Senate cloture failed 49-50 in September. FETH (Fidelity's ETH staking amendment) remains pending at the SEC.</span></div>
+          <div class="line"><span class="lb">XRP (Tuesday December 1 morning &mdash; CoinGlass / FinFly / MarketAlleys):</span> <span class="num">approximately $0.945</span> <span class="d flat">stable &middot; 1-billion-XRP escrow unlock at midnight Dec 1 &middot; Nov &minus;24.6%</span><span class="why">XRP near $0.945 holds from Monday's close. Ripple executed its monthly 1-billion-XRP escrow unlock at 12:00 AM UTC December 1 - the standard monthly release with no immediate relock observed as of the December 1 open. November: XRP fell 24.6%, mirroring BTC and ETH. XRP ETF inflows remain collapsed to approximately $2 million per week from approximately $200 million per week at launch. CLARITY Act status (January 2027 Congress as next vehicle, Senate cloture failed 49-50 in September) is not a near-term catalyst. Ripple's escrow unlock does not change the institutional demand picture.</span></div>
+          <div class="line"><span class="lb">CLARITY Act status (Tuesday December 1 &mdash; Polymarket / Legislative tracking):</span> <span class="num">pending Senate floor vote &middot; next vehicle Jan 2027 Congress</span> <span class="d flat">House passed 294-134 Jul 2025 &middot; Senate cloture failed 49-50 Sep 2026</span><span class="why">The CLARITY Act - digital asset market structure legislation defining Bitcoin as a commodity and Ethereum's legal status - passed the House 294-134 in July 2025 and cleared the Senate Banking Committee. The Senate floor cloture vote in September 2026 failed 49-50, 11 votes short of the 60 needed to advance. No confirmed Senate floor action has occurred since. The January 2027 Congress with the new Senate composition is the next vehicle. CLARITY passage on a cloture revote would require movement of approximately 11 senators from their September positions.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Bitcoin at $60,596 (+1.55% Dec 1 morning) but November's 25% decline and $3.44 billion in ETF outflows have not reversed structurally. XRP escrow unlock at midnight December 1; CLARITY Act's next vehicle is January 2027 Congress. ETH above $1,500 support but below all major EMAs. December 9 dot plot update - not the hike itself - is the cleaner crypto catalyst to watch.</p></div>
+        <div class="src"><b>Curated from</b> Bitcoin.com &middot; CoinDesk &middot; FXStreet &middot; Fortune &middot; Farside Investors &middot; CoinGlass &middot; FinFly.news &middot; MarketAlleys &middot; CryptoTicker</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="world">Around the World</h2>
+        <div class="strip">
+          <div><div class="k">Nikkei 225</div><div class="v">~60,400</div><div class="d up">&#9650; +0.5% &middot; second close above 60,000</div></div>
+          <div><div class="k">Hang Seng</div><div class="v">~22,750</div><div class="d down">&#9660; &minus;0.6% &middot; weaker than Tokyo</div></div>
+          <div><div class="k">USD/JPY</div><div class="v">~159.66</div><div class="d up">&#9650; near 160 MOF threshold</div></div>
+        </div>
+        <p class="setup">The Nikkei 225 holds its December 1 session near <b>60,400</b> (+0.5%) for its second consecutive close above 60,000 - confirming the AI supply-chain recovery is not a one-day event. <b>Ibiden surged</b> in the December 1 session on AI substrate demand, continuing the chip supply-chain theme. The Hang Seng eases to approximately <b>22,750</b> (&minus;0.6%) as Hong Kong's financial and tech names give back some of Monday's recovery. USD/JPY holds near <b>159.66</b> - approaching the 160 Ministry of Finance intervention threshold as the 10-year at 4.95% adds dollar-side pressure.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Japan / Nikkei 225 (Tuesday December 1 session &mdash; Business Recorder / BusinessUpturn):</span> <span class="num">approximately 60,400</span> <span class="d up">&#9650; +0.46&ndash;0.61% &middot; second session above 60,000 &middot; Ibiden leads AI substrate trade</span><span class="why">The Nikkei's second consecutive session above 60,000 - confirmed at approximately 60,355-60,454 across sources - is the AI hardware recovery's most visible international signal. Ibiden's surge in the December 1 session adds the substrate-supply-chain layer to the broader chip recovery narrative the Nikkei has been pricing since late November. At approximately 60,400, the Nikkei is 7.3% above its November correction low but still well below the year's high above 65,000. USD/JPY at 159.66 is approaching the Ministry of Finance intervention threshold; Japan's export names are sensitive to yen moves at and above 160.</span></div>
+          <div class="line"><span class="lb">Hang Seng (Tuesday December 1 session &mdash; BusinessUpturn / Bloomberg):</span> <span class="num">approximately 22,750</span> <span class="d down">&#9660; &minus;0.6% &middot; from 22,877 Mon close &middot; China industrial uncertainty weighs</span><span class="why">The Hang Seng's modest December 1 decline to approximately 22,750 reflects the divergence between Japan's AI hardware recovery (which has a direct line to the Nikkei) and Hong Kong's China-linked industrial and financial names (which do not). China's November PMI data - due Tuesday December 1 from the National Bureau of Statistics - is the Hang Seng's near-term catalyst; a PMI above 50 (expansion) would support the Hang Seng recovery, while a print below 50 extends the divergence versus Tokyo.</span></div>
+          <div class="line"><span class="lb">USD/JPY (Tuesday December 1 morning &mdash; Finexus / FXStreet):</span> <span class="num">approximately 159.66 yen per dollar</span> <span class="d up">&#9650; near 160 MOF intervention threshold &middot; 10-year at 4.95% adds dollar pressure</span><span class="why">USD/JPY at 159.66 is 34 pips below the 160 level where Japan's Ministry of Finance has historically intervened. The 10-year at 4.95% and December 25bp at 97% are adding dollar-side pressure toward 160. The December 4 jobs report is the week's next USD/JPY catalyst: a strong payrolls print above 200K reinforces dollar strength and pushes toward 160, increasing MOF intervention probability. December 9 FOMC and dot plot are the more structural catalysts for the yen direction into 2027.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Nikkei at approximately 60,400 for second consecutive above-60,000 session - AI substrate trade continuing. Hang Seng slightly weaker at approximately 22,750 as China uncertainty diverges from Tokyo's AI recovery. USD/JPY at 159.66 is 34 pips from the Ministry of Finance intervention threshold. December 4 jobs and December 9 FOMC are the week's structural exchange-rate catalysts.</p></div>
+        <div class="src"><b>Curated from</b> Business Recorder &middot; BusinessUpturn &middot; MagnifyPost &middot; Finexus &middot; Bloomberg &middot; FXStreet</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="events">The Week Ahead</h2>
+        <div class="strip">
+          <div><div class="k">Today 10 AM ET</div><div class="v">JOLTS + ISM</div><div class="d flat">Oct openings &middot; Nov mfg PMI</div></div>
+          <div><div class="k">Thu Dec 3</div><div class="v">Claims + PMMS</div><div class="d flat">8:30 AM ET &middot; before jobs</div></div>
+          <div><div class="k">Fri Dec 4</div><div class="v">Jobs report</div><div class="d flat">8:30 AM ET &middot; last before Dec 9</div></div>
+        </div>
+        <p class="setup">FOMC blackout runs through December 9 - no Fed speakers intervene before the decision. Today delivers the week's first hard data: JOLTS (October job openings) and ISM Manufacturing PMI both at <b>10:00 AM ET</b>. ADP private payrolls arrive <b>Wednesday, December 2</b>. Freddie Mac PMMS and Initial Claims (week ending November 28) release <b>Thursday, December 3 at 8:30 AM ET</b>. November nonfarm payrolls arrive <b>Friday, December 4 at 8:30 AM ET</b> - the last major domestic data before the <b>December 8-9 FOMC</b> at approximately 97% for 25bp, decision at <b>2:00 PM ET December 9</b> with dot plot and press conference at 2:30 PM ET.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Today Tuesday, December 1 &mdash; JOLTS + ISM Manufacturing PMI at 10:00 AM ET:</span> <span class="d flat">Oct job openings &middot; Nov mfg PMI &middot; first December data &middot; yield catalyst</span><span class="why">JOLTS at 10:00 AM ET gives October job openings, quits, and hiring rates - the first October labor-market reading before Friday's November payrolls. Prior: approximately 7.4-7.5 million openings in September. ISM Manufacturing PMI simultaneously at 10:00 AM ET; prior was 55.5 (expansion), forecast approximately 55.2. A JOLTS reading above 7.5 million and ISM above 56 would be the strongest same-hour pro-growth signal of the week and push the 10-year toward 5.00%. Combined, these two 10:00 AM ET numbers are today's yield and equity catalyst in the absence of Fed communication.</span></div>
+          <div class="line"><span class="lb">Wednesday December 2 &mdash; ADP private payrolls:</span> <span class="d flat">private sector employment &middot; preview for Friday&rsquo;s NFP</span><span class="why">ADP private payrolls on Wednesday December 2 is the week's midpoint check on the labor market before Friday's official BLS number. ADP's correlation with NFP has been inconsistent, but a wide miss in either direction - below 100K or above 300K - moves the 10-year and sets Thursday's Claims context. Prior: approximately 150-162K range in recent months. Wednesday is also the day the OPEC+ rescheduled meeting, if announced, would be most likely to occur - the unresolved Q1 2027 output decision remains a crude and energy catalyst this week.</span></div>
+          <div class="line"><span class="lb">Thursday December 3 &mdash; Freddie Mac PMMS + Initial Claims at 8:30 AM ET:</span> <span class="d flat">mortgage rate survey &middot; claims week ending Nov 28 &middot; last data before Friday NFP</span><span class="why">December 3 carries two simultaneous readings at 8:30 AM ET: Freddie Mac PMMS (the weekly mortgage rate, covering the December 3 survey window that opened Thursday, November 27) and Initial Claims for the week ending November 28. With the 10-year at 4.95% - up 1 bp from Monday's 4.94% - the base case for Thursday's PMMS is flat to 7.25-7.30%. Claims will confirm whether the tight labor market (189K November 21) persisted through Thanksgiving week before Friday's payrolls settle the picture.</span></div>
+          <div class="line"><span class="lb">Friday December 4 &mdash; November jobs report at 8:30 AM ET:</span> <span class="d flat">nonfarm payrolls &middot; last major data before December 8-9 FOMC &middot; 97% for 25bp base case</span><span class="why">November nonfarm payrolls at 8:30 AM ET on December 4 is the week's and month's decisive data point. With December 25bp at approximately 97%, the jobs report would need to come in dramatically weak (below 50K) to materially shift the base case. What it moves: the 10-year yield and mortgage rates, CD-saver timing, and the USD/JPY exchange rate. A strong print above 200K reinforces the December hike and adds pressure toward 5.00%+ on the 10-year. After Friday's data, the December 8-9 FOMC meeting is 4 days out with FOMC blackout still in effect. December 10 WASDE sets the season's final crop yield estimates.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>JOLTS + ISM Manufacturing at 10:00 AM ET today; ADP Wednesday December 2; Freddie Mac PMMS + Claims Thursday December 3 at 8:30 AM ET; November jobs Friday December 4 at 8:30 AM ET. December 8-9 FOMC at 97% for 25bp, decision December 9 at 2:00 PM ET. December 10 WASDE final crop yield estimates. FOMC blackout runs through December 9 - no Fed communication intervenes.</p></div>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; Federal Reserve &middot; BLS &middot; Freddie Mac &middot; ISM &middot; USDA &middot; Newsquawk &middot; Investing.com</div>
+        </div>
+
+        <div class="disclaimer">
+          <p>This material is provided for informational purposes only and does not constitute legal, tax, securities, lending, investment, or financial advice. Participation in commercial transactions involves risk, including possible loss of capital. Historical performance does not guarantee future outcomes.</p>
+          <p class="asof">Figures reflect the latest readings available as of Tuesday, December 1, 2026, before the US market open. Sources are listed at the end of each section.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="toc-title" style="color:var(--gold);">Sections</div>
+      <ul class="toc">
+        <li><a href="#quick-read"><span class="dot"></span>The Quick Read</a></li>
+        <li><a href="#tuesday-opens"><span class="dot"></span>How Tuesday Opens</a></li>
+        <li><a href="#stocks"><span class="dot"></span>Stock Market</a></li>
+        <li><a href="#rates"><span class="dot"></span>Interest Rates</a></li>
+        <li><a href="#savings"><span class="dot"></span>Savings &amp; CD Rates</a></li>
+        <li><a href="#energy"><span class="dot"></span>Energy &amp; Gas Prices</a></li>
+        <li><a href="#commodities"><span class="dot"></span>Commodities</a></li>
+        <li><a href="#crops"><span class="dot"></span>Crop Weather</a></li>
+        <li><a href="#realestate"><span class="dot"></span>Real Estate</a></li>
+        <li><a href="#household"><span class="dot"></span>Household Finance</a></li>
+        <li><a href="#crypto"><span class="dot"></span>Crypto</a></li>
+        <li><a href="#world"><span class="dot"></span>Around the World</a></li>
+        <li><a href="#events"><span class="dot"></span>The Week Ahead</a></li>
+      </ul>
+      <div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--line);">
+        <div class="toc-title" style="color:var(--gold);">Archive</div>
+        <ul class="toc">
+          <li><a href="market_pulse_november30_2026.html">November 30, 2026</a></li>
+          <li><a href="market_pulse_november29_2026.html">November 29, 2026</a></li>
+          <li><a href="market_pulse_november27_2026.html">November 27, 2026</a></li>
+          <li><a href="market_pulse_november26_2026.html">November 26, 2026</a></li>
+          <li><a href="market_pulse_november25_2026.html">November 25, 2026</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;">
+    <div class="subscribe">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>The latest market data, analysis, and member resources, delivered weekly.</p>
+      <div class="subscribe-form" id="subscribe-form">
+        <input type="email" id="subscribe-email" placeholder="Email address" required>
+        <button type="button" id="subscribe-btn">Subscribe</button>
+      </div>
+      <div id="subscribe-msg" style="display:none;font-family:'Work Sans',sans-serif;font-size:14px;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="thank-you-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-icon">T</div>
+      <h3>Thank You for Signing Up</h3>
+      <p>We&rsquo;re looking forward to being a friend for you in this space.</p>
+      <div class="signoff">Totem Founders</div>
+    </div>
+  </div>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="fm">The Totem <b>Challenge</b> &amp; Market <b>Pulse</b></div>
+      <div class="legal">A publication of Totem LC Group. This material is provided for informational purposes only and does not constitute legal, tax, lending, securities, investment, or financial advice.<br><a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">totemlcg.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('subscribe-btn').addEventListener('click', function(){
+      var email = document.getElementById('subscribe-email').value.trim();
+      var msg = document.getElementById('subscribe-msg');
+      var btn = this;
+      if(!email || email.indexOf('@') === -1){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Please enter a valid email address.';return;}
+      btn.textContent='Sending...';btn.disabled=true;
+      fetch('https://script.google.com/macros/s/AKfycbxK45S5f1ersHGXZ24ihfnILuo7Os_Ylv9XPudPpjhN-n9Y5sohhHgSLKvy_UR-PVoD/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email})}).then(function(){document.getElementById('subscribe-email').value='';btn.textContent='Subscribed';document.getElementById('thank-you-modal').classList.add('active');}).catch(function(){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Something went wrong. Please try again.';btn.textContent='Subscribe';btn.disabled=false;});
+    });
+    document.getElementById('modal-close').addEventListener('click',function(){document.getElementById('thank-you-modal').classList.remove('active');});
+    document.getElementById('thank-you-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('active');});
+    document.querySelectorAll('h2.section-title[id]').forEach(function(el){
+      var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var dot=document.querySelector('.toc a[href="#'+el.id+'"] .dot');if(dot){dot.style.opacity='0';dot.style.transform='scale(0)';}}});},{rootMargin:'-20% 0px -60% 0px'});
+      obs.observe(el);
+    });
+  </script>
+</body>
+</html>
