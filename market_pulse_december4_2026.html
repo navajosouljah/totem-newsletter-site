@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Pulse - December 4, 2026 - Totem LC Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#032165; --blue:#1a3a8f; --gold:#b8860b; --gold-bright:#fcb900;
+    --ink:#16181d; --body:#26292f; --muted:#6b7280; --faint:#9aa0a8;
+    --line:#e4e6ea; --paper:#ffffff; --wash:#f7f8fa;
+    --read:700px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;}
+  body{
+    background:var(--paper); color:var(--body);
+    font-family:'Spectral',Georgia,'Times New Roman',serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .sans{font-family:'Work Sans',Arial,Helvetica,sans-serif;}
+  .top{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);}
+  .nameplate{max-width:1100px;margin:0 auto;padding:14px 24px 10px;text-align:center;height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .nameplate .wordmark{font-family:'Spectral',serif;font-weight:800;font-size:38px;letter-spacing:-0.01em;color:var(--ink);line-height:1;}
+  .nameplate .wordmark b{color:var(--navy);}
+  .nameplate .tagline{font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.34em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .nav{border-top:1px solid var(--line);}
+  .nav ul{max-width:1100px;margin:0 auto;padding:0 24px;list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:26px;}
+  .nav li a{display:block;padding:10px 0;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;}
+  .nav li a:hover{color:var(--navy);border-bottom-color:var(--gold);}
+  .nav li a.live{color:var(--navy);border-bottom-color:var(--navy);}
+  .page-layout{max-width:1000px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--read) 1fr;gap:40px;align-items:start;}
+  .article-head{padding:28px 0 0;text-align:center;}
+  .body{padding-top:0;}
+  h1.headline{text-wrap:balance;}
+  .kicker{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--navy);margin-bottom:14px;}
+  .kicker .dot{color:var(--gold);margin:0 6px;}
+  .kicker .date{color:var(--muted);font-weight:600;}
+  h1.headline{font-family:'Spectral',serif;font-weight:800;font-size:clamp(34px,4.6vw,46px);line-height:1.08;letter-spacing:-0.02em;color:var(--ink);margin:56px 0 0;}
+  .sidebar{position:sticky;top:120px;padding-top:32px;}
+  .toc-title{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .toc{list-style:none;padding:0;margin:0;}
+  .toc li{margin-bottom:6px;}
+  .toc li a{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4;display:block;padding:3px 0;border-left:2px solid transparent;padding-left:10px;transition:color 0.15s, border-color 0.15s;}
+  .toc li a:hover{color:var(--navy);border-left-color:var(--gold);}
+  .toc li a .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3478F6;margin-right:6px;vertical-align:middle;transition:opacity 0.3s,transform 0.3s;}
+  .body{padding:24px 0 8px;}
+  .body p{margin:0 0 18px;color:var(--body);font-size:18px;line-height:1.6;}
+  .body p.lead-first::first-letter{float:left;font-family:'Spectral',serif;font-weight:800;color:var(--navy);font-size:60px;line-height:0.74;padding:8px 10px 0 0;}
+  .sec-v2 h2.section-title{font-family:'Work Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-0.015em;line-height:1.15;margin-bottom:14px;}
+  .sec-v2 .strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px;}
+  .sec-v2 .strip>div{padding:12px 14px 12px 0;font-family:'Work Sans',sans-serif;}
+  .sec-v2 .strip>div+div{padding-left:14px;border-left:1px solid var(--line);}
+  .sec-v2 .strip .k{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+  .sec-v2 .strip .v{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1;}
+  .sec-v2 .strip .d{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:3px;}
+  .sec-v2 .d.down{color:#9b2c2c;} .sec-v2 .d.flat{color:var(--muted);} .sec-v2 .d.up{color:#2d6a4f;}
+  .sec-v2 p.setup{font-size:18px;line-height:1.7;color:var(--body);margin-bottom:18px;}
+  .sec-v2 p.setup b{font-weight:700;color:var(--ink);}
+  .sec-v2 .strip + p.setup{font-style:italic;}
+  .sec-v2 .strip + p.setup b{font-style:italic;}
+  .sec-v2 .lines{display:flex;flex-direction:column;gap:14px;margin:0 0 20px;}
+  .sec-v2 .line{font-size:17px;line-height:1.6;color:var(--body);position:relative;padding-left:22px;}
+  .sec-v2 .line::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .line .lb{font-weight:700;color:var(--ink);}
+  .sec-v2 .line .num{font-family:'Work Sans',sans-serif;font-weight:700;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;}
+  .sec-v2 .line .d{font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-left:2px;}
+  .sec-v2 .line .why{display:block;font-weight:400;color:var(--body);}
+  .sec-v2 .bottom{display:flex;gap:12px;align-items:baseline;border-left:3px solid var(--gold);padding-left:14px;margin:6px 0 16px;}
+  .sec-v2 .bottom .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .sec-v2 .bottom p{margin:0;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-direction:column;gap:18px;}
+  .sec-v2 .opens li{padding-left:22px;position:relative;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens li::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .opens li b{font-weight:700;color:var(--ink);}
+  .sec-v2 .opens li:target{background:var(--wash);box-shadow:0 0 0 10px var(--wash);border-radius:2px;}
+  .sec-v2 .opens a.more{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);text-decoration:none;white-space:nowrap;margin-left:6px;}
+  .sec-v2 .opens a.more:hover{border-bottom:2px solid var(--gold);}
+  .sec-v2 .src{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--muted);letter-spacing:0.02em;margin-bottom:4px;}
+  .sec-v2 .src b{font-weight:600;color:var(--muted);}
+  @media (max-width:520px){.sec-v2 .strip{grid-template-columns:1fr;} .sec-v2 .strip>div+div{padding-left:0;border-left:none;border-top:1px solid var(--line);}}
+  .disclaimer{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p.asof{color:var(--muted);margin-bottom:0;}
+  footer.site{border-top:1px solid var(--line);margin-top:40px;background:var(--wash);}
+  footer.site .inner{max-width:1100px;margin:0 auto;padding:24px 24px;text-align:center;font-family:'Work Sans',sans-serif;}
+  footer.site .fm{font-family:'Spectral',serif;font-weight:800;font-size:18px;color:var(--ink);}
+  footer.site .fm b{color:var(--navy);}
+  footer.site .legal{font-size:11px;color:var(--faint);line-height:1.6;max-width:600px;margin:4px auto 0;}
+  .subscribe{text-align:center;padding:44px 0 36px;border-top:1px solid var(--line);margin-top:24px;}
+  .subscribe h2{font-family:'Spectral',serif;font-size:26px;font-weight:800;color:var(--ink);margin-bottom:6px;}
+  .subscribe p{font-family:'Work Sans',sans-serif;font-size:14px;color:var(--muted);margin-bottom:20px;max-width:440px;margin-left:auto;margin-right:auto;}
+  .subscribe-form{display:flex;gap:0;justify-content:center;max-width:400px;margin:0 auto;}
+  .subscribe-form input{flex:1;padding:12px 16px;border:1px solid var(--line);border-right:none;border-radius:2px 0 0 2px;font-family:'Work Sans',sans-serif;font-size:14px;outline:none;color:var(--ink);}
+  .subscribe-form input:focus{border-color:var(--navy);}
+  .subscribe-form button{padding:12px 24px;background:var(--navy);color:#fff;border:none;border-radius:0 2px 2px 0;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;}
+  .subscribe-form button:hover{background:#04204f;}
+  .modal-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:999;align-items:center;justify-content:center;}
+  .modal-overlay.active{display:flex;}
+  .modal{background:var(--paper);border-radius:4px;padding:48px 40px;max-width:440px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.18);position:relative;}
+  .modal-close{position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;color:var(--muted);cursor:pointer;font-family:'Work Sans',sans-serif;}
+  .modal-close:hover{color:var(--ink);}
+  .modal-icon{width:56px;height:56px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Spectral',serif;font-weight:800;font-size:26px;color:var(--gold-bright);}
+  .modal h3{font-family:'Spectral',serif;font-weight:800;font-size:22px;color:var(--ink);margin-bottom:12px;}
+  .modal p{font-family:'Spectral',serif;font-size:16px;line-height:1.6;color:var(--body);margin-bottom:8px;}
+  .modal .signoff{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);margin-top:20px;}
+  @media(max-width:860px){.page-layout{grid-template-columns:1fr;max-width:var(--read);}.sidebar{display:none;}h1.headline{font-size:24px;}}
+</style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="nameplate">
+      <div class="wordmark">Market <b>Pulse</b></div>
+      <div class="tagline">Your Friend in the News</div>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="market_pulse_december4_2026.html" class="live">Market Pulse</a></li>
+        <li><a href="totem_challenge_issue_20.html">The Challenge</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      <li><a href="email_copy.html">Email Copy</a></li>
+      <li><a href="emergency_po.html">Emergency PO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <main>
+      <div class="article-head">
+        <div class="kicker">Market Pulse <span class="dot">&bull;</span> <span class="date">Friday, December 4, 2026</span></div>
+        <h1 class="headline">Claims Fell to 57-Year Low. 5.00% CDs on Jobs Report Day.</h1>
+      </div>
+
+      <div class="body">
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="quick-read">The Quick Read</h2>
+        <p class="setup lead-first">November NFP arrives at <b>8:30 AM ET</b> this morning with Claims already signaling the labor market at a 57-year low. Thursday's Initial Claims for the week ending November 28 came in at 181,000 - 14,000 below the 195,000 consensus and the lowest weekly filing since the late 1960s. A labor market this tight makes the December 9 rate decision airtight at 25bp and shifts the question to whether the 2027 dot plot carries a second hike. That is the whole mechanism.</p>
+        <p class="setup">November NFP consensus is 90,000 (prior October 165,000, unemployment 4.1%). CME FedWatch holds December 25bp at approximately <b>92%</b> and 50bp at <b>8%</b> - FOMC blackout Day 5 of 9. A print above 150,000 pushes 50bp toward 15-18% and lifts the 10-year above 5.15%. Near consensus leaves the base case unchanged; only a print below 50,000 would materially reshape December's picture given Claims' 57-year-low signal entering this morning.</p>
+        <p class="setup">Bitcoin hit a <b>two-year low</b> at approximately $52,600 Thursday after the NSA and Big Tech issued a joint post-quantum cryptography readiness warning - the week's unexpected cross-asset shock. USD/JPY holds near <b>160.71</b> after Bessent and Katayama issued verbal intervention language Thursday, no physical dollar-selling announced. CD savers have today's window at <b>5.00% APY</b> before December 9 adds the dot plot's final signal to the rate picture. <b>Curated from</b> CME FedWatch &middot; BLS &middot; Bankrate &middot; FXStreet &middot; Saxo &middot; Benzinga &middot; NSA/CISA</p>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="friday-opens">How Friday Opens</h2>
+        <ul class="opens">
+          <li id="open-1"><b>5.00% CDs on jobs report morning - rate decision in 5 days.</b> Forbright Bank leads 1-year CDs at 5.00% APY ($1,000 minimum) in Bankrate's December 4 survey. Thursday's Claims at 181,000 - a 57-year low - supports the December 25bp base case at approximately 92%. Post-December 9 upside at 25bp is approximately 5-15bps; at the 8% 50bp tail, the ceiling rises to approximately 25-35bps. Lock 5.00% before this morning's NFP adds uncertainty. <a class="more" href="#savings">Savings &amp; CD Rates &rarr;</a></li>
+          <li id="open-2"><b>Claims fell to 181,000 - a 57-year low - ahead of today's NFP.</b> Thursday's Initial Claims for the week ending November 28 came in at 181,000 - 14,000 below the 195,000 consensus, 8,000 below the prior 189,000, and the lowest weekly reading since the late 1960s. That arrives the morning before November NFP (consensus 90,000, unemployment 4.1%) at 8:30 AM ET today, reinforcing the picture of a labor market still tighter than the monthly data suggests. <a class="more" href="#household">Household Finance &rarr;</a></li>
+          <li id="open-3"><b>Bitcoin hit a two-year low as NSA's quantum warning triggered a $2.6B selloff.</b> Bitcoin fell to approximately $52,600 Thursday - a two-year low, down 12% from Wednesday's close near $59,200 - after the NSA and Big Tech issued a joint post-quantum cryptography readiness warning. The selloff moved approximately $2.6 billion out of Bitcoin ETFs in a single session, the largest single-day outflow since February 2025. Ethereum fell to approximately $1,580 and XRP to approximately $0.859. <a class="more" href="#crypto">Crypto &rarr;</a></li>
+          <li id="open-4"><b>Gas holds near $3.49 as Brent fell from $97 to $92 on US inventory builds.</b> Brent crude fell from Thursday morning's $97.14 to approximately $92.10 as EIA data showed a 4.5-million-barrel inventory build and U.S. production hit a record 14.1 million barrels per day, partly deflating the Strait of Hormuz premium. WTI fell from $87.25 to approximately $83.58. Gas holds near $3.49/gallon (AAA) with the crude selloff's pump window impact arriving in mid-to-late December. <a class="more" href="#energy">Energy &amp; Gas Prices &rarr;</a></li>
+          <li id="open-5"><b>USD/JPY at 160.71 after Bessent-Katayama verbal warning - no intervention yet.</b> Bessent and Japan Finance Minister Katayama held their scheduled call Thursday and issued a joint statement noting concerns about excessive yen volatility. USD/JPY eased from 160.92 to approximately 160.71 - verbal intervention only, no physical dollar-selling announced. The pair remains in Japan's historically active intervention zone. Today's NFP at 8:30 AM ET is the week's next mechanical USD/JPY catalyst. <a class="more" href="#world">Around the World &rarr;</a></li>
+        </ul>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="stocks">Stock Market</h2>
+        <div class="strip">
+          <div><div class="k">S&amp;P 500</div><div class="v">7,405.98</div><div class="d up">&#9650; +0.06% Thu close &middot; fifth above 7,400</div></div>
+          <div><div class="k">Nasdaq</div><div class="v">24,773.02</div><div class="d up">&#9650; +0.34% Thu close &middot; AI recovery extends</div></div>
+          <div><div class="k">Dow</div><div class="v">51,156.87</div><div class="d down">&#9660; &minus;0.20% Thu close &middot; crude selloff weighed energy</div></div>
+        </div>
+        <p class="setup">Thursday's equity session was split but constructive: the Nasdaq extended its AI hardware recovery (+0.34% to 24,773.02) despite Wednesday's Nvidia chip-export headwind, the S&amp;P 500 edged up 0.06% to 7,405.98 for a fifth consecutive close above 7,400, and the Dow pulled back 0.20% to 51,156.87 as crude's Thursday session selloff (Brent -$5 to $92) weighed on <b>energy names</b>. Initial Claims at 181,000 - a 57-year low - arrived after the market close, setting today's November NFP at 8:30 AM ET as the week's decisive print.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">S&amp;P 500 (Thursday December 3 close - Markets Today / Atlas Stocks):</span> <span class="num">7,405.98</span> <span class="d up">&#9650; +0.06% (+4.72 pts) &middot; fifth consecutive close above 7,400</span><span class="why">The S&amp;P 500's 0.06% Thursday close at 7,405.98 reflects the energy sector's modest drag from crude's $5/barrel decline offset by the Nasdaq's AI hardware recovery. The five-day pattern of closes above 7,400 suggests a holding pattern ahead of two decisive catalysts: today's November NFP at 8:30 AM ET and December 9's FOMC dot plot. Claims at 181,000 (57-year low) arrived after the close and sets the morning's risk-on tone. The S&amp;P is 7.4% below October's record near 7,998.</span></div>
+          <div class="line"><span class="lb">Nasdaq Composite (Thursday December 3 close - The Intelligent US / TradingKey):</span> <span class="num">24,773.02</span> <span class="d up">&#9650; +0.34% (+84.01 pts) &middot; AI hardware recovery extends past Nvidia headwind</span><span class="why">The Nasdaq's 0.34% Thursday close at 24,773.02 extends the AI hardware recovery despite Wednesday's Nvidia chip-export testimony drag. The recovery reflects breadth beyond Nvidia - semiconductor equipment, cloud infrastructure, and chip substrate names contributing alongside Nvidia's partial stabilization. At 24,773, the Nasdaq is approximately 7.6% below its October record. Today's November NFP is the near-term catalyst; the Bitcoin quantum selloff's impact on crypto-adjacent tech names is an emerging overnight variable.</span></div>
+          <div class="line"><span class="lb">Dow Jones Industrial Average (Thursday December 3 close - Markets Today / 24/7 Wall St.):</span> <span class="num">51,156.87</span> <span class="d down">&#9660; &minus;0.20% (&minus;100.45 pts) &middot; crude selloff weighed energy names &middot; fifth session near 51K</span><span class="why">The Dow's 0.20% Thursday decline to 51,156.87 reflects the crude oil selloff's impact on Chevron, ExxonMobil, and other energy components as Brent fell from $97.14 to approximately $92.10 on EIA inventory data and record U.S. output. The Dow remains in its fifth consecutive session near 51,000 - the structural level held since November 30. Healthcare and industrial components limited the decline. Today's NFP above 150,000 would likely move the Dow's rate-sensitive financial components meaningfully.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>S&amp;P 500 7,405.98 (+0.06%) - fifth consecutive close above 7,400. Nasdaq 24,773.02 (+0.34%) - AI hardware recovery extended. Dow 51,156.87 (-0.20%) - crude selloff weighed energy names. Claims at 181,000 (57-year low) set the morning tone; November NFP at 8:30 AM ET today is the week's decisive print.</p></div>
+        <div class="src"><b>Curated from</b> Markets Today (X) &middot; Atlas Stocks &middot; The Intelligent US &middot; TradingKey &middot; 24/7 Wall St. &middot; Business Upturn &middot; CNBC</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="rates">Interest Rates</h2>
+        <div class="strip">
+          <div><div class="k">Fed funds</div><div class="v">3.75&ndash;4.00%</div><div class="d flat">Held &middot; Dec 25bp ~92% &middot; 50bp ~8%</div></div>
+          <div><div class="k">2-year</div><div class="v">~4.86%</div><div class="d up">&#9650; from ~4.84% &middot; Claims tightening signal</div></div>
+          <div><div class="k">10-year</div><div class="v">~5.09%</div><div class="d up">&#9650; from 5.048% &middot; Day 5 of FOMC blackout</div></div>
+        </div>
+        <p class="setup">The 10-year Treasury rose to approximately <b>5.09%</b> (from Thursday morning's 5.048%) as Initial Claims at 181,000 - 14,000 below the 195,000 consensus - reinforced the tight labor market signal entering Friday's NFP. December 25bp holds at approximately <b>92%</b> (CME FedWatch, December 3-4); 50bp eased to approximately <b>8%</b> as Claims sharpened the near-certain 25bp case. FOMC blackout <b>Day 5 of 9</b>. Today's NFP and December 9's dot plot are the two remaining catalysts.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Fed policy rate:</span> <span class="num">3.75&ndash;4.00%</span> <span class="d flat">held November &middot; December 25bp ~92% &middot; 50bp ~8% &middot; hold ~0%</span><span class="why">December 25bp holds as the base case at approximately 92% with 50bp at approximately 8% - a narrowing of the 50bp tail from Thursday's 10.4% as Claims at 181,000 (57-year low) confirmed the labor market's tightness. A 25bp move on December 9 targets 4.00-4.25%. The 50bp tail is now driven by the cumulative picture - JOLTS at 7.74 million, ISM Manufacturing at 55.4, Claims at a 57-year low - against a soft ADP at 76,000. Today's NFP is the final input before December 9.</span></div>
+          <div class="line"><span class="lb">10-year Treasury yield (Friday December 4 morning - Saxo / CNBC):</span> <span class="num">approximately 5.09%</span> <span class="d up">&#9650; from 5.048% Thu morning &middot; Claims tightening signal reflected</span><span class="why">The 10-year's rise to approximately 5.09% on Friday morning reflects Claims at 181,000 (57-year low) arriving after Thursday's market close. The 4-basis-point overnight move is the bond market pricing the labor market signal into a pre-NFP position. At 5.09%, a November NFP above 150,000 pushes the 10-year toward 5.15-5.20%; a print near consensus (90,000) holds near 5.09%; a miss below 50,000 would pull toward 4.95%. December 9's dot plot is the structural catalyst beyond today's NFP reaction.</span></div>
+          <div class="line"><span class="lb">2-year Treasury yield (Friday December 4 morning - CNBC):</span> <span class="num">approximately 4.86%</span> <span class="d up">&#9650; from ~4.84% Thu &middot; Claims tightened short-end</span><span class="why">The 2-year at approximately 4.86% reflects the front-end's direct response to Claims at 181,000 - a tighter labor market is a more certain December hike at a larger size, and the 2-year prices the December 9 outcome most directly. The 10s-2s spread at approximately 23 basis points (5.09% minus 4.86%) maintains a modest positive slope. Today's NFP above 150,000 would push the 2-year toward 4.95% as 50bp probability rises toward 15-18%.</span></div>
+          <div class="line"><span class="lb">December 2026 FOMC probabilities (CME FedWatch, December 4 - Binance / Motley Fool):</span> <span class="num">25bp ~92% &middot; 50bp ~8%</span> <span class="d flat">hold ~0% &middot; Claims sharpened 25bp base case</span><span class="why">December 25bp at 92% and 50bp at 8% represent a modest shift from Thursday's 89.6%/10.4% split as Claims at 181,000 (57-year low) made the near-certain hike picture sharper. The 50bp tail has narrowed because the 57-year-low Claims reading argues for the committee's comfort in moving only 25bp - the labor market is firm without being overheated by recent indicators. Today's NFP is the final input; a print above 150,000 reopens the 50bp debate.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>10-year at approximately 5.09%, 2-year at approximately 4.86% - Claims at 181,000 (57-year low) pushed both yields overnight. December 25bp at approximately 92%, 50bp at approximately 8%. FOMC blackout Day 5 of 9. November NFP at 8:30 AM ET today is the last domestic input before December 9 at 2:00 PM ET; dot plot at 2:30 PM ET.</p></div>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; Saxo &middot; CNBC &middot; Motley Fool &middot; Binance Square &middot; Federal Reserve &middot; U.S. Treasury</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="savings">Savings &amp; CD Rates</h2>
+        <div class="strip">
+          <div><div class="k">Top 1-yr CD</div><div class="v">5.00%</div><div class="d flat">Forbright Bank &middot; $1K min &middot; 5 days to Dec 9</div></div>
+          <div><div class="k">Top HYSA</div><div class="v">4.27%</div><div class="d flat">Peak Bank &middot; liquid &middot; no minimum</div></div>
+          <div><div class="k">Nat&rsquo;l avg 1-yr CD</div><div class="v">~1.95%</div><div class="d flat">FDIC &middot; ~305bps below best available</div></div>
+        </div>
+        <p class="setup">Best 1-year CDs enter Friday at <b>5.00% APY</b> (Forbright Bank, $1,000 minimum, Bankrate December 4) with Claims at 181,000 (57-year low) supporting the December 25bp base case at approximately <b>92%</b>. Today's November NFP at <b>8:30 AM ET</b> is the last major domestic input before the December 9 decision in <b>5 days</b>. The rate picture after December 9 at the 25bp base case: approximately 5.05-5.15%; at the 8% 50bp tail: approximately 5.25-5.35%.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Best 1-year CD (Bankrate December 4, 2026 - Forbright Bank):</span> <span class="num">5.00% APY</span> <span class="d flat">cycle&rsquo;s first 5.00% offer &middot; $1,000 minimum &middot; available today</span><span class="why">Forbright Bank at 5.00% APY is the cycle's first 5.00% 1-year offer. At 92% for December 25bp, the post-December 9 CD rate estimate at 25bp is approximately 5.05-5.15%; at the 8% 50bp tail, the ceiling rises to approximately 5.25-5.35%. Three scenarios: (1) Lock 5.00% today before NFP and the dot plot add uncertainty. (2) Wait for December 9 and potentially capture an additional 5-35bps from the post-hike repricing. (3) HYSA bridge at 4.27% for 5 days - the carrying cost on $25,000 is approximately $27. At 5.00% already available today, scenario 1 delivers the cycle's current best rate without data risk. Claims at 181,000 makes the December 9 hike near-certain; the question is size, not direction.</span></div>
+          <div class="line"><span class="lb">Top high-yield savings account (Peak Bank Envision, December 2026):</span> <span class="num">4.27% APY</span> <span class="d flat">no minimum &middot; liquid &middot; 5-day bridge to December 9</span><span class="why">Peak Bank Envision at 4.27% APY leads HYSAs for December. The 73-basis-point spread between 4.27% HYSA and locking 5.00% costs approximately $183 per year on $25,000. With 50bp at 8% probability, the HYSA bridge argument is asymmetric but narrower than Thursday: if 50bp materializes on December 9, post-hike 1-year CD rates could reach approximately 5.25-5.35%, adding to the break-even calculus. The 5-day bridge cost on $25,000 is approximately $27 at 4.27% APY.</span></div>
+          <div class="line"><span class="lb">National average 1-year CD (FDIC / Forbes December 2026):</span> <span class="num">approximately 1.95% APY</span> <span class="d flat">approximately 305bps below best available &middot; largest gap since cycle began</span><span class="why">The 305-basis-point gap between the national average and Forbright Bank's 5.00% costs approximately $762 per year on $25,000. Each week of delay at the national average costs approximately $14.65 on $25,000. After December 9 at the 25bp base case, that gap grows to approximately $775 per year. The move from national average to any competitive online CD is the larger gain by an order of magnitude.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Best 1-year CD at 5.00% APY (Forbright Bank, $1,000 minimum) - cycle's first 5.00% offer, still available today. December 25bp at approximately 92%; post-hike upside at 25bp is approximately 5-15bps, at 50bp approximately 25-35bps. November NFP at 8:30 AM ET today, decision December 9 at 2:00 PM ET and dot plot 2:30 PM ET.</p></div>
+        <div class="src"><b>Curated from</b> Bankrate &middot; Ratezip &middot; NerdWallet &middot; Forbes Advisor &middot; CME FedWatch &middot; SmartAsset &middot; FDIC</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="energy">Energy &amp; Gas Prices</h2>
+        <div class="strip">
+          <div><div class="k">Brent</div><div class="v">~$92.10</div><div class="d down">&#9660; from $97.14 Thu &middot; EIA inventory surge</div></div>
+          <div><div class="k">WTI</div><div class="v">~$83.58</div><div class="d down">&#9660; from $87.25 Thu &middot; US output record 14.1M bpd</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">~$3.49</div><div class="d flat">Dec 3 &middot; second day below $3.50 &middot; pump lag 3-4 wks</div></div>
+        </div>
+        <p class="setup">WTI crude fell $3.67 to approximately <b>$83.58/barrel</b> on Thursday as EIA data showed a <b>4.5-million-barrel inventory build</b> and U.S. crude production hit a record <b>14.1 million barrels per day</b>, partly deflating the Strait of Hormuz premium that held $87-88 since December 1. Brent fell from $97.14 to approximately <b>$92.10</b> - a $5/barrel single-session decline, the week's sharpest. Gas holds near <b>$3.49/gallon</b> (AAA, December 3) with the crude selloff's pump-window impact arriving mid-to-late December.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">WTI crude (Thursday December 3 session - EIA / OilPriceAPI / WorldOilMonitor):</span> <span class="num">approximately $83.58/barrel</span> <span class="d down">&#9660; from $87.25 Thu morning &middot; EIA 4.5M bbl build &middot; US output record</span><span class="why">WTI's $3.67 Thursday decline to approximately $83.58 represents the week's sharpest single-session move, driven by EIA's 4.5-million-barrel inventory build and U.S. crude production reaching a record 14.1 million barrels per day. The combination - rising supply and record domestic output - is a direct counter to the Hormuz attack risk premium that added approximately $4-5/barrel since December 1. At $83.58, WTI is approximately $3.67 below Thursday morning's level and back toward November's pre-attack range. The Hormuz situation remains unresolved, keeping the downside limited to record domestic output's natural floor.</span></div>
+          <div class="line"><span class="lb">Brent crude (Thursday December 3 session - EIA / OilPriceAPI / CryptoNews.net):</span> <span class="num">approximately $92.10/barrel</span> <span class="d down">&#9660; from $97.14 Thu morning &middot; Hormuz premium partly deflated &middot; $5 single-session drop</span><span class="why">Brent's $5.04 Thursday decline to approximately $92.10 is the week's clearest supply-side signal: EIA's inventory build and record U.S. output offset the Hormuz attack risk premium that briefly pushed Brent toward $97. At $92.10, Brent is approximately $7-8 below the pre-attack level from late November and approximately $8 below the $100 round number that traders were watching Thursday morning. The Hormuz situation - Iranian tanker attack risk - has not fully resolved, keeping the downside partially cushioned by geopolitical uncertainty. Friday's NFP impact on the dollar has a secondary crude effect: a strong print strengthens the dollar and mildly pressures oil.</span></div>
+          <div class="line"><span class="lb">National gas average (AAA, December 3, 2026):</span> <span class="num">approximately $3.49/gallon</span> <span class="d flat">second consecutive day below $3.50 since March &middot; &minus;$0.63 from Nov 1</span><span class="why">Gas holding near $3.49 on December 3 marks two consecutive days below $3.50 since March - the holiday season's most direct household budget improvement. At $3.49, a 15-gallon fill costs $9.45 less than November 1's $4.126 reading. Thursday's crude selloff to $83.58 (WTI) will begin reaching the pump window in mid-to-late December with the typical 3-4 week lag. The $83.58 WTI level suggests the holiday pump window stays near $3.40-3.50 absent a Hormuz escalation.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>WTI fell $3.67 to approximately $83.58 on Thursday - EIA's 4.5-million-barrel inventory build and record 14.1M bpd U.S. output partly deflated the Hormuz premium. Brent fell $5.04 to approximately $92.10. Gas near $3.49/gallon (AAA) - second day below $3.50, pump-window impact of Thursday's crude selloff arrives mid-to-late December.</p></div>
+        <div class="src"><b>Curated from</b> AAA &middot; EIA &middot; OilPriceAPI &middot; WorldOilMonitor &middot; FXEmpire &middot; CryptoNews.net &middot; Rigzone</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="commodities">Commodities</h2>
+        <div class="strip">
+          <div><div class="k">Gold</div><div class="v">~$3,636</div><div class="d down">&#9660; from ~$3,749 Thu high &middot; crude selloff reduced risk premium</div></div>
+          <div><div class="k">Silver</div><div class="v">~$43.37</div><div class="d down">&#9660; from Thu session &middot; industrial component tracking crude</div></div>
+          <div><div class="k">Copper</div><div class="v">~$5.57</div><div class="d up">&#9650; from $5.55 Thu &middot; recovery extends to 2nd day</div></div>
+        </div>
+        <p class="setup">Gold fell to approximately <b>$3,636/oz</b> on Friday morning after reaching an intraday high near <b>$3,749</b> during Thursday's session - a $113/oz pullback as crude oil's sharp $5/barrel decline reduced the Hormuz risk premium embedded in commodities broadly. Silver eased to approximately <b>$43.37/oz</b> as the industrial component tracked crude lower. Copper at approximately <b>$5.57/lb</b> extends its Thursday recovery from December 2's $5.47 for a second consecutive session of gains.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Gold (Friday December 4 morning - JM Bullion / Metalcharts):</span> <span class="num">approximately $3,636/oz</span> <span class="d down">&#9660; from ~$3,749 Thu intraday high &middot; Fri morning range ~$3,628&ndash;$3,648</span><span class="why">Gold's pullback from Thursday's $3,749 intraday high to approximately $3,636 on Friday morning reflects the crude oil selloff removing the Hormuz risk-premium component that had lifted gold alongside Brent's $97 level. The $113/oz intraday pullback is the week's largest single-day gold range. At $3,636, gold holds above Thursday's morning open near $3,655 - the net Thursday session was down modestly. December 9's dot plot is the next hard catalyst for gold's 2027 direction: a less hawkish path is the structural gold bull case. Today's NFP above 150,000 would likely push gold toward $3,600 intraday as dollar strength and 50bp probability rise.</span></div>
+          <div class="line"><span class="lb">Silver (Friday December 4 morning - Kitco / JM Bullion):</span> <span class="num">approximately $43.37/oz</span> <span class="d down">&#9660; from ~$43.72 Thu morning &middot; crude selloff reduced industrial premium</span><span class="why">Silver near $43.37 is modestly lower from Thursday morning's $43.72 as crude oil's $5/barrel Thursday decline reduced the commodity risk-premium component that the Hormuz situation had added. At $43.37, silver is approximately $0.35 below Thursday morning's level. The industrial floor - solar panel manufacturing, electronics supply chain - remains intact near $40. December 9's dot plot is the next meaningful silver driver; a less hawkish 2027 signal is the cleaner silver bullish catalyst. Today's NFP and its effect on December's rate path is the near-term mechanical driver.</span></div>
+          <div class="line"><span class="lb">Copper (Friday December 4 morning - Metalcharts / StockMarketWatch):</span> <span class="num">approximately $5.57/lb</span> <span class="d up">&#9650; from $5.55 Thu &middot; second day of recovery from Dec 2&rsquo;s $5.47 low</span><span class="why">Copper at approximately $5.57/lb extends its second consecutive session of recovery from December 2's $5.47 low - modest but marking the first two-day recovery after November's largest monthly decline in 15 years. The AI data-center construction, grid investment, and EV infrastructure demand provides the structural floor. Dollar softening from crude's selloff provides marginal copper support. At $5.57, copper remains approximately $0.08-0.10 below the pre-November decline entry levels. December 10 WASDE has no direct copper connection; Friday's NFP and December 9 dot plot are the structural catalysts.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gold near $3,636 on Friday morning - pulled back from Thursday's $3,749 intraday high as crude's $5/barrel selloff reduced the Hormuz risk premium. Silver near $43.37, modestly lower. Copper near $5.57 - second consecutive day of recovery from December 2's $5.47 low. December 9 dot plot is the next hard catalyst for gold and silver direction.</p></div>
+        <div class="src"><b>Curated from</b> JM Bullion &middot; Metalcharts &middot; Kitco &middot; FXEmpire &middot; StockMarketWatch &middot; Trading Economics</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crops">Crop Weather</h2>
+        <div class="strip">
+          <div><div class="k">Corn harvest</div><div class="v">97%</div><div class="d flat">Final 2026 &middot; 2 pts behind 5-yr avg &middot; season closed</div></div>
+          <div><div class="k">Winter wheat G/E</div><div class="v">57%</div><div class="d up">&#9650; Final reading &middot; 4th straight gain &middot; dormancy entry</div></div>
+          <div><div class="k">Dec corn futures</div><div class="v">~$4.44/bu</div><div class="d flat">CME &middot; stable &middot; Dec 10 WASDE in 6 days</div></div>
+        </div>
+        <p class="setup">No new USDA Crop Progress data this week - the <b>final 2026 Crop Progress report</b> was released December 1 at 3:00 PM ET, covering the week ending November 29. Corn harvest at <b>97%</b> complete (two points behind the five-year average) and winter wheat G/E at <b>57%</b> (fourth consecutive weekly improvement) are the season's closing readings. Weekly Crop Progress resumes early April 2027. The <b>December 10 WASDE</b> sets final 2026 yield estimates in <b>6 days</b>.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">National corn harvest (Final USDA Crop Progress 2026, week ending November 29, released December 1 - USDA NASS):</span> <span class="num">97% complete</span> <span class="d flat">2 pts behind 5-yr avg (99%) &middot; final Crop Progress of 2026 &middot; season closed</span><span class="why">National corn harvest at 97% in the final 2026 Crop Progress report is two points behind the 97-99% typical at this date. The remaining 3% is statistically insignificant for price discovery - the final 2026 corn crop's yield is effectively locked. The December 10 WASDE will formalize yield estimates regardless of remaining unharvested acres. Any revision from the November baseline is expected to be modest. South American crop weather for Brazil and Argentina - the 2027 season beginning - is the emerging supply-side catalyst to watch.</span></div>
+          <div class="line"><span class="lb">Winter wheat G/E rating (Final USDA Crop Progress 2026, week ending November 29, released December 1 - USDA NASS):</span> <span class="num">57% good-to-excellent</span> <span class="d up">&#9650; from 54% prior week &middot; 4th straight improvement &middot; 11% poor/very poor &middot; last reading until spring 2027</span><span class="why">Winter wheat's 2027-crop G/E rating reached 57% in the final Crop Progress of 2026 - the fourth consecutive weekly improvement and 9 points above a year earlier at 48%. At 57%, the crop sits above the 50-55% ideal range for early dormancy entry; 11% is rated poor to very poor, down from 12% the prior week. This is the last winter wheat G/E reading until the crop exits dormancy in spring 2027. The December 10 WASDE will address the winter wheat planted acreage picture alongside corn and soybean yield estimates.</span></div>
+          <div class="line"><span class="lb">December corn futures (CME, week of December 1-4, 2026):</span> <span class="num">approximately $4.44/bushel</span> <span class="d flat">stable &middot; harvest completion removes weather risk &middot; December 10 WASDE final season catalyst</span><span class="why">December corn near $4.44/bu holds stable with harvest effectively complete and no new Crop Progress data this week. The December 10 WASDE is the season's final supply-and-demand update, setting final 2026 yield estimates for corn and soybeans. The corn market's December focus is the WASDE on December 10 and export demand pace - not domestic harvest weather, which is closed for the season. Any WASDE revision from the November baseline would be the week's corn price catalyst.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>No new USDA Crop Progress data this week - the season is closed. Final 2026 readings: corn 97% complete, winter wheat G/E 57% (fourth consecutive weekly gain). December corn futures at approximately $4.44/bu, stable. December 10 WASDE sets the season's final yield estimates in 6 days. Weekly Crop Progress resumes early April 2027.</p></div>
+        <div class="src"><b>Curated from</b> USDA NASS &middot; Farm Progress &middot; DTN Progressive Farmer &middot; RFD-TV &middot; CME Group</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="realestate">Real Estate</h2>
+        <div class="strip">
+          <div><div class="k">30-yr (Freddie Mac)</div><div class="v">7.40%</div><div class="d up">&#9650; Dec 3 PMMS &middot; from 7.21% Nov 25 &middot; +19bps</div></div>
+          <div><div class="k">10-year</div><div class="v">~5.09%</div><div class="d up">&#9650; Claims pushed overnight &middot; next PMMS shaped by NFP</div></div>
+          <div><div class="k">Canada tariff</div><div class="v">Day 115</div><div class="d flat">34.75% combined &middot; no relief before Jan 3</div></div>
+        </div>
+        <p class="setup">Freddie Mac's December 3 PMMS shows the 30-year fixed averaging <b>7.40%</b> - up 19 basis points from November 25's 7.21%, reflecting the 10-year at 5.05% during the November 27-December 2 survey window. The 10-year overnight rise to <b>5.09%</b> on Claims' 57-year-low signal means next week's PMMS enters its survey window above Thursday's ceiling. Canada lumber tariff enters <b>Day 115 at 34.75% combined</b> with no legislative relief before January 3, 2027.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">30-year fixed (Freddie Mac PMMS, December 3, 2026 - Freddie Mac GCS):</span> <span class="num">7.40%</span> <span class="d up">&#9650; from 7.21% Nov 25 &middot; +19bps &middot; 10-year at 5.05% survey window reflected</span><span class="why">The 7.40% December 3 PMMS reflects the 10-year at 4.94-5.06% during the November 27-December 2 survey window. Next week's PMMS survey window runs December 4-9; the 10-year at 5.09% this morning and today's NFP reaction both feed into next week's reading. A November NFP above 150,000 today would likely push the 10-year toward 5.15-5.20% and next week's PMMS toward 7.50-7.55%. At 7.40%, a $400,000 mortgage carries approximately $2,775/month; a $500,000 mortgage carries approximately $3,469/month.</span></div>
+          <div class="line"><span class="lb">New Home Sales (October 2026, Census Bureau / HUD, released November 25):</span> <span class="num">701,000 SAAR</span> <span class="d up">&#9650; +14.2% from September&rsquo;s revised 614K &middot; median price &minus;3.2% YoY</span><span class="why">October's 701,000 SAAR confirmed the builder price-cut strategy is working: the median new home price fell 3.2% year-over-year to $391,300 as builders prioritized volume over margin. The October beat - against 7.21-7.28% mortgage rates and both tariff layers active - suggests the housing floor is firmer than the rate headlines imply. At 7.40% for December 3, that floor faces its first December test. November new home sales arrive in late December.</span></div>
+          <div class="line"><span class="lb">Canada softwood lumber tariff (Day 115, Friday December 4 - NAHB / Commerce Dept.):</span> <span class="num">34.75% combined</span> <span class="d flat">antidumping 24.75% + Section 232 10% &middot; no relief before Jan 3, 2027</span><span class="why">Day 115 at 34.75% combined - no change from Commerce's mid-October revision. No legislative relief timeline before the new Congress convenes January 3, 2027. The 34.75% rate adds approximately $7,500-$12,000 to the cost of a new single-family home. Combined with Friday's 7.40% mortgage rate, the housing market's two-headed cost headwind remains unchanged from Thursday. Builder price cuts continue absorbing some tariff cost; the tariff's full transmission to new construction pipeline costs is not yet reflected in median price readings.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Freddie Mac PMMS at 7.40% for December 3 - up 19 basis points from November 25's 7.21%, reflecting the 10-year's 5.05% survey-window ceiling. The 10-year overnight at 5.09% (Claims signal) feeds directly into next week's PMMS survey window (Dec 4-9). Canada lumber tariff at 34.75% adds $7,500-$12,000 to new home costs with no relief before January 3, 2027. Today's NFP shapes next week's PMMS.</p></div>
+        <div class="src"><b>Curated from</b> Freddie Mac &middot; Freddie Mac GCS &middot; Census Bureau &middot; NAHB &middot; U.S. Treasury &middot; Mortgage News Daily &middot; Fortune</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="household">Household Finance</h2>
+        <div class="strip">
+          <div><div class="k">Claims (Nov 28 wk)</div><div class="v">181,000</div><div class="d down">&#9660; 57-yr low &middot; 14K below 195K consensus &middot; Dec 3</div></div>
+          <div><div class="k">Card delinquency 90+</div><div class="v">5.0%</div><div class="d up">&#9650; from 4.7% Q2 &middot; NY Fed Q3 &middot; highest since 2019</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">~$3.49</div><div class="d down">&#9660; Dec 3 &middot; second day below $3.50</div></div>
+        </div>
+        <p class="setup">Thursday's Initial Claims for the week ending November 28 at <b>181,000</b> (released December 3 at 8:30 AM ET) - the lowest weekly reading since the late 1960s, 14,000 below the 195,000 consensus - arrived hours before Friday's November NFP at <b>8:30 AM ET</b> (consensus 90,000, unemployment 4.1%). Card delinquency holds at <b>5.0%</b> (NY Fed Q3, highest since 2019). Gas near <b>$3.49/gallon</b> (AAA, December 3) - second consecutive day below $3.50.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Initial Claims (week ending November 28, 2026, released Thursday December 3 at 8:30 AM ET - BLS):</span> <span class="num">181,000</span> <span class="d down">&#9660; 57-year low &middot; 14K below 195K consensus &middot; 8K below prior 189K</span><span class="why">Initial Claims at 181,000 for the week ending November 28 is the lowest weekly reading since the late 1960s and arrived 14,000 below the 195,000 consensus. The Thanksgiving-week seasonal adjustment - which many analysts expected to lift claims toward 200K - instead produced the cycle's lowest print. At 181,000, Claims confirms the labor market is tight entering November NFP at 8:30 AM ET this morning. The K-shaped picture remains intact: 57-year-low Claims alongside 5.0% card delinquency (NY Fed Q3, highest since 2019) - the strongest labor headline alongside the most stressed household balance sheets in years.</span></div>
+          <div class="line"><span class="lb">November NFP (due today Friday December 4 at 8:30 AM ET - BLS):</span> <span class="num">due at 8:30 AM ET</span> <span class="d flat">90K expected &middot; prior Oct 165K &middot; unemployment 4.1%</span><span class="why">November NFP at 8:30 AM ET with consensus at 90,000 (prior October 165,000) and unemployment at 4.1%. Claims at 181,000 (57-year low) makes a strong print more likely; ADP's 76,000 (December 2) suggests the BLS number may be near or below consensus. The key thresholds: above 150,000 pushes 50bp toward 15-18% and lifts the 10-year toward 5.15-5.20%; near 90,000 leaves 25bp at ~92% intact; below 50,000 would materially shift the December 9 picture. This is the last major domestic number before December 9 at 2:00 PM ET.</span></div>
+          <div class="line"><span class="lb">NY Fed Q3 2026 household debt delinquency (released November 10 - NY Fed):</span> <span class="num">5.0% delinquency rate &middot; credit card balances $1.285 trillion</span> <span class="d up">&#9650; from 4.7% Q2 &middot; highest since 2019 &middot; first post-September hike quarter</span><span class="why">The NY Fed's Q3 2026 reading is the first full quarter after the September 16 hike moved rates to 3.75-4.00%. The 0.3-point increase from Q2's 4.7% represents the initial transmission to household balance sheets. December's hike adds another 25bp (or 50bp at ~8% probability) to the 22.15% average card APR. Q4 2026 NY Fed data, due in February 2027, will show the cumulative December 9 impact. The gap between Claims at 181,000 (57-year labor market strength) and 5.0% delinquency (balance-sheet stress) is the K-shaped household picture entering the December 9 decision.</span></div>
+          <div class="line"><span class="lb">Gas prices (AAA, December 3, 2026):</span> <span class="num">approximately $3.49/gallon</span> <span class="d down">&#9660; second consecutive day below $3.50 since March &middot; &minus;$0.63 from Nov 1</span><span class="why">Gas near $3.49 on December 3 marks two consecutive days below $3.50 since March - the household budget's clearest monthly improvement entering the holiday season. At $3.49, a 15-gallon fill costs $9.45 less than November 1's $4.126 reading. Thursday's crude selloff to $83.58 (WTI) suggests the late-December pump window stays near $3.40-3.50 depending on the Hormuz situation's resolution.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Initial Claims November 28 week at 181,000 (released December 3) - 57-year low, 14,000 below consensus. November NFP due today at 8:30 AM ET (consensus 90,000, prior October 165,000, unemployment 4.1%). Card delinquency at 5.0% (NY Fed Q3, highest since 2019). Gas near $3.49 - second consecutive day below $3.50.</p></div>
+        <div class="src"><b>Curated from</b> BLS &middot; ADP &middot; Investing.com &middot; NY Fed &middot; AAA &middot; Political.org &middot; CNBC &middot; CardRates</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crypto">Crypto</h2>
+        <div class="strip">
+          <div><div class="k">Bitcoin</div><div class="v">~$52,600</div><div class="d down">&#9660; two-year low &middot; &minus;12% &middot; NSA quantum warning</div></div>
+          <div><div class="k">Ethereum</div><div class="v">~$1,580</div><div class="d down">&#9660; from $1,650 &middot; below all major EMAs &middot; $1,500 at risk</div></div>
+          <div><div class="k">XRP</div><div class="v">~$0.859</div><div class="d down">&#9660; from $0.930 &middot; CLARITY Act Jan 2027 &middot; quantum selloff</div></div>
+        </div>
+        <p class="setup">Bitcoin fell to approximately <b>$52,600</b> Thursday - a <b>two-year low</b>, down 12% from Wednesday's close near $59,200 - after the NSA and Big Tech issued a joint post-quantum cryptography readiness warning targeting elliptic curve cryptography, the mathematical foundation of most current blockchain security. The selloff moved approximately <b>$2.6 billion</b> out of Bitcoin ETFs in a single session, the largest single-day outflow since February 2025. Ethereum fell to approximately <b>$1,580</b> and XRP to approximately <b>$0.859</b>.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Bitcoin (Thursday December 3 session - Benzinga / Analytics Insight):</span> <span class="num">approximately $52,600</span> <span class="d down">&#9660; two-year low &middot; &minus;12% from $59,200 Wed close &middot; NSA quantum warning selloff</span><span class="why">Bitcoin's 12% Thursday decline to approximately $52,600 is the week's most dramatic move across any asset class and reflects the quantum cryptography warning's direct challenge to blockchain security foundations. The NSA and Big Tech joint post-quantum cryptography readiness warning - targeting elliptic curve cryptography that underpins Bitcoin's ECDSA signature scheme - triggered approximately $2.6 billion in single-session ETF outflows, the largest since February 2025. At $52,600, Bitcoin is at its lowest level since late 2024. The near-term question is whether institutional holders reassess blockchain security risk or treat the warning as a 5-10 year implementation timeline, not an immediate threat. December 9's dot plot - which signals the committee's 2027 rate view - is the monetary catalyst beyond the quantum shock.</span></div>
+          <div class="line"><span class="lb">Ethereum (Thursday December 3 session - Benzinga / Yahoo Finance):</span> <span class="num">approximately $1,580</span> <span class="d down">&#9660; from ~$1,650 Wed &middot; $1,500 support level at risk &middot; quantum selloff and rate pressure</span><span class="why">Ethereum near $1,580 is down from Wednesday's approximately $1,650 as the quantum cryptography warning - which targets elliptic curve cryptography central to Ethereum's signature scheme - compounds the existing December rate-hike pressure. At $1,580, Ethereum is approaching the $1,500 support zone. The $80 Thursday decline wipes out the November 30-December 2 recovery. FETH (Fidelity's ETH staking amendment) remains pending at the SEC. The CLARITY Act's January 2027 legislative vehicle is unchanged as the next regulatory catalyst. A close below $1,500 would be the clearest ETH bearish signal since the November correction.</span></div>
+          <div class="line"><span class="lb">XRP (Thursday December 3 session - CoinMarketCap / CoinGecko):</span> <span class="num">approximately $0.859</span> <span class="d down">&#9660; from ~$0.930 Wed &middot; quantum selloff &middot; CLARITY Act Jan 2027 unchanged</span><span class="why">XRP near $0.859 is down from Wednesday's $0.930 as the quantum cryptography warning hit the entire crypto market. XRP's 7.6% Thursday decline follows its November 24.6% decline. The XRP Ledger's ECDSA signature scheme is subject to the same long-term post-quantum transition risk as Bitcoin and Ethereum - though the practical timeline remains a decade or more. XRP ETF inflows remain at approximately $2 million per week from approximately $200 million per week at launch. CLARITY Act status is unchanged: House passed 294-134 July 2025, Senate cloture failed 49-50 September 2026, next vehicle January 2027 Congress.</span></div>
+          <div class="line"><span class="lb">NSA / Big Tech joint post-quantum cryptography warning (December 3, 2026):</span> <span class="num">$2.6B single-session ETF outflow</span> <span class="d down">&#9660; largest since Feb 2025 &middot; targets ECDSA foundation of blockchain security</span><span class="why">The NSA and Big Tech joint post-quantum cryptography readiness warning - citing advances in quantum computing's threat to elliptic curve digital signature algorithms - triggered the largest single-session Bitcoin ETF outflow since February 2025. The practical post-quantum transition timeline for blockchain networks is a decade or more; the warning addresses preparedness, not immediate vulnerability. The market reaction reflects uncertainty about institutional holders' risk reassessment rather than a near-term security breach. Bitcoin developers have roadmap items for post-quantum signature schemes; Ethereum's post-quantum transition is a future upgrade not yet scheduled. The warning is the trigger; December 9's rate signal and the dot plot are the structural catalysts that determine whether today's NFP reaction compounds or offsets Thursday's quantum shock.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Bitcoin at approximately $52,600 - two-year low, down 12% on the NSA quantum warning and $2.6B ETF outflow. Ethereum near $1,580 approaching $1,500 support. XRP at approximately $0.859. The quantum cryptography warning's practical timeline is a decade or more; December 9 dot plot is the monetary catalyst that determines whether the selloff deepens or stabilizes.</p></div>
+        <div class="src"><b>Curated from</b> Benzinga &middot; Analytics Insight &middot; CoinMarketCap &middot; CoinGecko &middot; Yahoo Finance &middot; Farside Investors &middot; NSA/CISA &middot; CryptoTicker</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="world">Around the World</h2>
+        <div class="strip">
+          <div><div class="k">Nikkei 225</div><div class="v">~59,810</div><div class="d down">&#9660; &minus;2.9% &middot; quantum/crypto selloff hit AI supply chain</div></div>
+          <div><div class="k">Hang Seng</div><div class="v">~22,278</div><div class="d down">&#9660; &minus;1.2% &middot; China industrial uncertainty continues</div></div>
+          <div><div class="k">USD/JPY</div><div class="v">~160.71</div><div class="d down">&#9660; from 160.92 &middot; Bessent-Katayama verbal intervention</div></div>
+        </div>
+        <p class="setup">The Nikkei 225 fell approximately <b>2.9%</b> to approximately <b>59,810</b> as the quantum cryptography warning's impact on AI supply-chain chip valuations extended the Nvidia chip-export headwind from Wednesday into a broader technology selloff. The Hang Seng fell approximately <b>1.2%</b> to approximately <b>22,278</b> as China-linked industrial and financial names continued their divergence from Tokyo. USD/JPY eased to <b>160.71</b> after Bessent and Katayama issued verbal intervention language Thursday - no physical dollar-selling announced.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Japan / Nikkei 225 (Thursday December 3 session - Nordfx Market Pulse):</span> <span class="num">approximately 59,810</span> <span class="d down">&#9660; &minus;2.9% from ~61,518 &middot; quantum warning hit AI hardware supply chain</span><span class="why">The Nikkei's 2.9% Thursday decline to approximately 59,810 reverses two days of AI hardware recovery gains as the quantum cryptography warning's impact on AI chip valuations compounded Wednesday's Nvidia chip-export headwind. Chip substrate maker Ibiden and other AI supply-chain stocks that led Monday-Wednesday's recovery were the Thursday session's hardest hit. At 59,810, the Nikkei has given back approximately 1,700 points of its recent recovery but remains above its November correction low. USD/JPY's modest easing to 160.71 (from 160.92) on the Bessent-Katayama verbal intervention did not provide meaningful support to export-sensitive Nikkei components.</span></div>
+          <div class="line"><span class="lb">Hang Seng (Thursday December 3 session - Nordfx Market Pulse / LiveWorldMarket):</span> <span class="num">approximately 22,278</span> <span class="d down">&#9660; &minus;1.2% from ~22,496 &middot; China industrial uncertainty continues</span><span class="why">The Hang Seng's approximately 1.2% Thursday decline to approximately 22,278 reflects the continuation of China-linked industrial and financial name underperformance relative to global markets. The 1.2% decline is less severe than the Nikkei's 2.9% drop - Hong Kong's composition is less exposed to the quantum/AI chip dynamic driving Tokyo's selloff. The persistent divergence between Japan's AI hardware recovery (and pullback) and Hong Kong's China industrial uncertainty is now entering its second week. December 9's FOMC dot plot - which signals the 2027 rate path and dollar trajectory - is the structural catalyst for emerging-market and Hong Kong financial names.</span></div>
+          <div class="line"><span class="lb">USD/JPY (Thursday December 3 session - FXStreet / Nordfx):</span> <span class="num">approximately 160.71</span> <span class="d down">&#9660; from ~160.92 Thu morning &middot; Bessent-Katayama verbal intervention &middot; no physical selling</span><span class="why">USD/JPY eased from 160.92 to approximately 160.71 after Bessent and Japan Finance Minister Katayama issued a joint statement following their scheduled Thursday call, noting concerns about excessive yen volatility. The 21-basis-point easing represents verbal intervention only - no physical dollar-selling was announced. At 160.71, the pair remains in Japan's historical intervention zone (the 2024 and 2022 interventions occurred near this level). Today's November NFP at 8:30 AM ET is the week's next mechanical USD/JPY catalyst: a print above 150,000 reinforces dollar strength toward 162-163, increasing MOF physical intervention probability. December 9's dot plot is the structural catalyst for the 2027 rate differential.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Nikkei at approximately 59,810 (-2.9%) - quantum warning hit AI supply-chain names. Hang Seng at approximately 22,278 (-1.2%) - China industrial uncertainty continues. USD/JPY near 160.71 - Bessent-Katayama verbal intervention eased the pair 21bps but no physical selling announced; pair remains in Japan's historical intervention zone. Today's NFP and December 9 FOMC are the structural catalysts.</p></div>
+        <div class="src"><b>Curated from</b> Nordfx &middot; FXStreet &middot; LiveWorldMarket &middot; BNN Bloomberg &middot; Investing.com &middot; Reuters</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="events">The Week Ahead</h2>
+        <div class="strip">
+          <div><div class="k">Today 8:30 AM ET</div><div class="v">Jobs report</div><div class="d flat">NFP 90K expected &middot; unemp. 4.1%</div></div>
+          <div><div class="k">Tue-Wed Dec 8&ndash;9</div><div class="v">FOMC</div><div class="d flat">25bp ~92% &middot; decision Dec 9 2:00 PM ET</div></div>
+          <div><div class="k">Wed Dec 10</div><div class="v">WASDE</div><div class="d flat">Final 2026 yields &middot; 6 days</div></div>
+        </div>
+        <p class="setup">FOMC blackout (<b>Day 5 of 9</b>) means no Fed communication before December 9. Today: November NFP at <b>8:30 AM ET</b> (consensus 90,000, unemployment 4.1%, prior October 165,000). Tuesday-Wednesday December 8-9 FOMC: decision <b>December 9 at 2:00 PM ET</b>, dot plot 2:30 PM ET. Wednesday December 10: WASDE final 2026 crop yields. The week's sequence - NFP today, rate decision Wednesday - is the year's most consequential two-event pair for CD rates, mortgage rates, and the dot plot's 2027 signal.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Today Friday, December 4 - November jobs report at 8:30 AM ET:</span> <span class="d flat">nonfarm payrolls &middot; 90K expected &middot; unemployment 4.1% &middot; prior Oct 165K</span><span class="why">November NFP at 8:30 AM ET with consensus at 90,000 (prior October 165,000). Claims at 181,000 (57-year low, released December 3) is the most recent labor market signal entering the print. Key thresholds: above 150,000 pushes 50bp toward 15-18% and lifts the 10-year toward 5.15-5.20%; near 90,000 leaves 25bp at ~92% intact; below 50,000 would materially shift December's picture. What it moves: the 10-year yield and next week's PMMS, CD-saver timing for the final pre-December 9 window, USD/JPY and MOF intervention probability, and the December 9 dot plot's 2027 rate path composition. ADP's 76,000 (December 2) and Claims' 57-year low are pointing in opposite directions.</span></div>
+          <div class="line"><span class="lb">Tuesday December 8-9 - FOMC meeting, decision December 9 at 2:00 PM ET:</span> <span class="d flat">25bp ~92% &middot; 50bp ~8% &middot; dot plot 2:30 PM ET &middot; Day 5 of 9 blackout</span><span class="why">December 8-9 FOMC: decision at 2:00 PM ET December 9 with dot plot and press conference at 2:30 PM ET. At 92% for 25bp and 8% for 50bp, the December move is priced in - what matters is the dot plot's 2027 rate path. If the committee signals one more hike in 2027, the terminal rate picture shifts for CD savers, mortgage seekers, and USD/JPY. FOMC blackout runs through December 9 - no Fed communication intervenes before the decision. The Bitcoin quantum selloff adds an unexpected cross-asset variable to the FOMC meeting's backdrop.</span></div>
+          <div class="line"><span class="lb">Wednesday December 10 - USDA WASDE final 2026 crop yields:</span> <span class="d flat">December 10 &middot; sets final corn and soybean yield estimates for 2026</span><span class="why">The December 10 WASDE is the season's final supply-and-demand balance sheet for 2026 corn, soybeans, and winter wheat planted acreage. Any revision from the November baseline would be the week's corn price catalyst. The final 2026 Crop Progress showed corn 97% complete and winter wheat G/E at 57%. December corn near $4.44/bu holds stable entering the WASDE. South American crop weather - the 2027 season beginning - is the emerging supply-side catalyst being tracked alongside December 10's domestic final.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>November NFP at 8:30 AM ET today (consensus 90,000, prior October 165,000, unemployment 4.1%). December 8-9 FOMC at approximately 92% for 25bp (8% for 50bp), decision December 9 at 2:00 PM ET and dot plot 2:30 PM ET. December 10 WASDE sets final 2026 crop yields. FOMC blackout through December 9.</p></div>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; Federal Reserve &middot; BLS &middot; Freddie Mac &middot; ADP &middot; USDA &middot; Thrive in Markets &middot; Kiplinger</div>
+        </div>
+
+        <div class="disclaimer">
+          <p>This material is provided for informational purposes only and does not constitute legal, tax, securities, lending, investment, or financial advice. Participation in commercial transactions involves risk, including possible loss of capital. Historical performance does not guarantee future outcomes.</p>
+          <p class="asof">Figures reflect the latest readings available as of Friday, December 4, 2026, before the US market open. Sources are listed at the end of each section.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="toc-title" style="color:var(--gold);">Sections</div>
+      <ul class="toc">
+        <li><a href="#quick-read"><span class="dot"></span>The Quick Read</a></li>
+        <li><a href="#friday-opens"><span class="dot"></span>How Friday Opens</a></li>
+        <li><a href="#stocks"><span class="dot"></span>Stock Market</a></li>
+        <li><a href="#rates"><span class="dot"></span>Interest Rates</a></li>
+        <li><a href="#savings"><span class="dot"></span>Savings &amp; CD Rates</a></li>
+        <li><a href="#energy"><span class="dot"></span>Energy &amp; Gas Prices</a></li>
+        <li><a href="#commodities"><span class="dot"></span>Commodities</a></li>
+        <li><a href="#crops"><span class="dot"></span>Crop Weather</a></li>
+        <li><a href="#realestate"><span class="dot"></span>Real Estate</a></li>
+        <li><a href="#household"><span class="dot"></span>Household Finance</a></li>
+        <li><a href="#crypto"><span class="dot"></span>Crypto</a></li>
+        <li><a href="#world"><span class="dot"></span>Around the World</a></li>
+        <li><a href="#events"><span class="dot"></span>The Week Ahead</a></li>
+      </ul>
+      <div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--line);">
+        <div class="toc-title" style="color:var(--gold);">Archive</div>
+        <ul class="toc">
+          <li><a href="market_pulse_december3_2026.html">December 3, 2026</a></li>
+          <li><a href="market_pulse_december2_2026.html">December 2, 2026</a></li>
+          <li><a href="market_pulse_december1_2026.html">December 1, 2026</a></li>
+          <li><a href="market_pulse_november30_2026.html">November 30, 2026</a></li>
+          <li><a href="market_pulse_november29_2026.html">November 29, 2026</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;">
+    <div class="subscribe">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>The latest market data, analysis, and member resources, delivered weekly.</p>
+      <div class="subscribe-form" id="subscribe-form">
+        <input type="email" id="subscribe-email" placeholder="Email address" required>
+        <button type="button" id="subscribe-btn">Subscribe</button>
+      </div>
+      <div id="subscribe-msg" style="display:none;font-family:'Work Sans',sans-serif;font-size:14px;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="thank-you-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-icon">T</div>
+      <h3>Thank You for Signing Up</h3>
+      <p>We&rsquo;re looking forward to being a friend for you in this space.</p>
+      <div class="signoff">Totem Founders</div>
+    </div>
+  </div>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="fm">The Totem <b>Challenge</b> &amp; Market <b>Pulse</b></div>
+      <div class="legal">A publication of Totem LC Group. This material is provided for informational purposes only and does not constitute legal, tax, lending, securities, investment, or financial advice.<br><a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">totemlcg.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('subscribe-btn').addEventListener('click', function(){
+      var email = document.getElementById('subscribe-email').value.trim();
+      var msg = document.getElementById('subscribe-msg');
+      var btn = this;
+      if(!email || email.indexOf('@') === -1){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Please enter a valid email address.';return;}
+      btn.textContent='Sending...';btn.disabled=true;
+      fetch('https://script.google.com/macros/s/AKfycbxK45S5f1ersHGXZ24ihfnILuo7Os_Ylv9XPudPpjhN-n9Y5sohhHgSLKvy_UR-PVoD/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email})}).then(function(){document.getElementById('subscribe-email').value='';btn.textContent='Subscribed';document.getElementById('thank-you-modal').classList.add('active');}).catch(function(){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Something went wrong. Please try again.';btn.textContent='Subscribe';btn.disabled=false;});
+    });
+    document.getElementById('modal-close').addEventListener('click',function(){document.getElementById('thank-you-modal').classList.remove('active');});
+    document.getElementById('thank-you-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('active');});
+    document.querySelectorAll('h2.section-title[id]').forEach(function(el){
+      var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var dot=document.querySelector('.toc a[href="#'+el.id+'"] .dot');if(dot){dot.style.opacity='0';dot.style.transform='scale(0)';}}});},{rootMargin:'-20% 0px -60% 0px'});
+      obs.observe(el);
+    });
+  </script>
+</body>
+</html>
