@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Pulse - December 8, 2026 - Totem LC Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#032165; --blue:#1a3a8f; --gold:#b8860b; --gold-bright:#fcb900;
+    --ink:#16181d; --body:#26292f; --muted:#6b7280; --faint:#9aa0a8;
+    --line:#e4e6ea; --paper:#ffffff; --wash:#f7f8fa;
+    --read:700px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;}
+  body{
+    background:var(--paper); color:var(--body);
+    font-family:'Spectral',Georgia,'Times New Roman',serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .sans{font-family:'Work Sans',Arial,Helvetica,sans-serif;}
+  .top{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);}
+  .nameplate{max-width:1100px;margin:0 auto;padding:14px 24px 10px;text-align:center;height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .nameplate .wordmark{font-family:'Spectral',serif;font-weight:800;font-size:38px;letter-spacing:-0.01em;color:var(--ink);line-height:1;}
+  .nameplate .wordmark b{color:var(--navy);}
+  .nameplate .tagline{font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.34em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .nav{border-top:1px solid var(--line);}
+  .nav ul{max-width:1100px;margin:0 auto;padding:0 24px;list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:26px;}
+  .nav li a{display:block;padding:10px 0;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;}
+  .nav li a:hover{color:var(--navy);border-bottom-color:var(--gold);}
+  .nav li a.live{color:var(--navy);border-bottom-color:var(--navy);}
+  .page-layout{max-width:1000px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--read) 1fr;gap:40px;align-items:start;}
+  .article-head{padding:28px 0 0;text-align:center;}
+  .body{padding-top:0;}
+  .body > .sec-v2:first-child h2.section-title{margin-top:0;}
+  h1.headline{text-wrap:balance;}
+  .kicker{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--navy);margin-bottom:14px;}
+  .kicker .dot{color:var(--gold);margin:0 6px;}
+  .kicker .date{color:var(--muted);font-weight:600;}
+  h1.headline{font-family:'Spectral',serif;font-weight:800;font-size:clamp(34px,4.6vw,46px);line-height:1.08;letter-spacing:-0.02em;color:var(--ink);margin:56px 0 0;}
+  .dek{font-family:'Spectral',serif;font-weight:400;font-size:18px;line-height:1.5;color:#3b4048;margin-bottom:0;}
+  .sidebar{position:sticky;top:120px;padding-top:32px;}
+  .toc-title{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .toc{list-style:none;padding:0;margin:0;}
+  .toc li{margin-bottom:6px;}
+  .toc li a{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4;display:block;padding:3px 0;border-left:2px solid transparent;padding-left:10px;transition:color 0.15s, border-color 0.15s;}
+  .toc li a:hover{color:var(--navy);border-left-color:var(--gold);}
+  .toc li a .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3478F6;margin-right:6px;vertical-align:middle;transition:opacity 0.3s,transform 0.3s;}
+  .body{padding:24px 0 8px;}
+  .body p{margin:0 0 18px;color:var(--body);font-size:18px;line-height:1.6;}
+  .body p.lead-first::first-letter{float:left;font-family:'Spectral',serif;font-weight:800;color:var(--navy);font-size:60px;line-height:0.74;padding:8px 10px 0 0;}
+  h2.section-title{font-family:'Spectral',serif;font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-0.01em;color:var(--ink);margin:26px 0 6px;padding-top:20px;border-top:1px solid var(--line);}
+  .section-intro{font-family:'Spectral',serif;font-style:italic;font-size:15px;line-height:1.5;color:var(--muted);margin-bottom:12px;}
+  .data-line{margin-bottom:6px;font-size:16px;line-height:1.5;font-family:'Spectral',serif;}
+  .data-label{font-weight:700;color:var(--ink);}
+  .up-green{color:#2d6a4f;font-weight:600;}
+  .down-green{color:#2d6a4f;font-weight:600;}
+  .up-red{color:#9b2c2c;font-weight:600;}
+  .down-red{color:#9b2c2c;font-weight:600;}
+  .flat{color:var(--muted);font-weight:600;}
+  .bottom-line-label{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-top:14px;margin-bottom:6px;}
+  .bottom-line-list{list-style:none;padding:0;margin:0 0 8px;}
+  .bottom-line-list li{padding-left:18px;position:relative;margin-bottom:7px;font-size:16px;line-height:1.55;color:var(--body);}
+  .bottom-line-list li::before{content:"\2022";position:absolute;left:0;color:var(--gold);font-weight:700;}
+  .bullet-list{list-style:none;padding:0;margin:0;}
+  .bullet-list li{padding-left:18px;position:relative;margin-bottom:8px;font-size:16px;line-height:1.55;}
+  .bullet-list li::before{content:"\2022";position:absolute;left:0;color:var(--navy);font-weight:700;}
+  /* ---- v2 section treatment ---- */
+  .sec-v2 h2.section-title{font-family:'Work Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-0.015em;line-height:1.15;margin-bottom:14px;}
+  .sec-v2 .strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px;}
+  .sec-v2 .strip>div{padding:12px 14px 12px 0;font-family:'Work Sans',sans-serif;}
+  .sec-v2 .strip>div+div{padding-left:14px;border-left:1px solid var(--line);}
+  .sec-v2 .strip .k{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+  .sec-v2 .strip .v{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1;}
+  .sec-v2 .strip .d{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:3px;}
+  .sec-v2 .d.down{color:#9b2c2c;} .sec-v2 .d.up{color:#2d6a4f;} .sec-v2 .d.flat{color:var(--muted);}
+  .sec-v2 p.setup{font-size:18px;line-height:1.7;color:var(--body);margin-bottom:18px;}
+  .sec-v2 p.setup b{font-weight:700;color:var(--ink);}
+  .sec-v2 .strip + p.setup{font-style:italic;}
+  .sec-v2 .strip + p.setup b{font-style:italic;}
+  .sec-v2 .lines{display:flex;flex-direction:column;gap:14px;margin:0 0 20px;}
+  .sec-v2 .line{font-size:17px;line-height:1.6;color:var(--body);position:relative;padding-left:22px;}
+  .sec-v2 .line::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .line .lb{font-weight:700;color:var(--ink);}
+  .sec-v2 .line .num{font-family:'Work Sans',sans-serif;font-weight:700;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;}
+  .sec-v2 .line .d{font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-left:2px;}
+  .sec-v2 .line .why{display:block;font-weight:400;color:var(--body);}
+  .sec-v2 .bottom{display:flex;gap:12px;align-items:baseline;border-left:3px solid var(--gold);padding-left:14px;margin:6px 0 16px;}
+  .sec-v2 .bottom .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .sec-v2 .bottom p{margin:0;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-direction:column;gap:18px;}
+  .sec-v2 .opens li{padding-left:22px;position:relative;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens li::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .opens li b{font-weight:700;color:var(--ink);}
+  .sec-v2 .opens li:target{background:var(--wash);box-shadow:0 0 0 10px var(--wash);border-radius:2px;}
+  .sec-v2 .opens a.more{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);text-decoration:none;white-space:nowrap;margin-left:6px;}
+  .sec-v2 .opens a.more:hover{border-bottom:2px solid var(--gold);}
+  .sec-v2 .src{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--muted);letter-spacing:0.02em;margin-bottom:4px;}
+  .sec-v2 .src b{font-weight:600;color:var(--muted);}
+  @media (max-width:520px){.sec-v2 .strip{grid-template-columns:1fr;} .sec-v2 .strip>div+div{padding-left:0;border-left:none;border-top:1px solid var(--line);}}
+  .disclaimer{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p.asof{color:var(--muted);margin-bottom:0;}
+  footer.site{border-top:1px solid var(--line);margin-top:40px;background:var(--wash);}
+  footer.site .inner{max-width:1100px;margin:0 auto;padding:24px 24px;text-align:center;font-family:'Work Sans',sans-serif;}
+  footer.site .fm{font-family:'Spectral',serif;font-weight:800;font-size:18px;color:var(--ink);}
+  footer.site .fm b{color:var(--navy);}
+  footer.site .legal{font-size:11px;color:var(--faint);line-height:1.6;max-width:600px;margin:4px auto 0;}
+  .subscribe{text-align:center;padding:44px 0 36px;border-top:1px solid var(--line);margin-top:24px;}
+  .subscribe h2{font-family:'Spectral',serif;font-size:26px;font-weight:800;color:var(--ink);margin-bottom:6px;}
+  .subscribe p{font-family:'Work Sans',sans-serif;font-size:14px;color:var(--muted);margin-bottom:20px;max-width:440px;margin-left:auto;margin-right:auto;}
+  .subscribe-form{display:flex;gap:0;justify-content:center;max-width:400px;margin:0 auto;}
+  .subscribe-form input{flex:1;padding:12px 16px;border:1px solid var(--line);border-right:none;border-radius:2px 0 0 2px;font-family:'Work Sans',sans-serif;font-size:14px;outline:none;color:var(--ink);}
+  .subscribe-form input:focus{border-color:var(--navy);}
+  .subscribe-form button{padding:12px 24px;background:var(--navy);color:#fff;border:none;border-radius:0 2px 2px 0;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;}
+  .subscribe-form button:hover{background:#04204f;}
+  .modal-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:999;align-items:center;justify-content:center;}
+  .modal-overlay.active{display:flex;}
+  .modal{background:var(--paper);border-radius:4px;padding:48px 40px;max-width:440px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.18);position:relative;}
+  .modal-close{position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;color:var(--muted);cursor:pointer;font-family:'Work Sans',sans-serif;}
+  .modal-close:hover{color:var(--ink);}
+  .modal-icon{width:56px;height:56px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Spectral',serif;font-weight:800;font-size:26px;color:var(--gold-bright);}
+  .modal h3{font-family:'Spectral',serif;font-weight:800;font-size:22px;color:var(--ink);margin-bottom:12px;}
+  .modal p{font-family:'Spectral',serif;font-size:16px;line-height:1.6;color:var(--body);margin-bottom:8px;}
+  .modal .signoff{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);margin-top:20px;}
+  @media(max-width:860px){.page-layout{grid-template-columns:1fr;max-width:var(--read);}.sidebar{display:none;}h1.headline{font-size:24px;}h2.section-title{font-size:20px;}}
+</style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="nameplate">
+      <div class="wordmark">Market <b>Pulse</b></div>
+      <div class="tagline">Your Friend in the News</div>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="market_pulse_december8_2026.html" class="live">Market Pulse</a></li>
+        <li><a href="totem_challenge_issue_11.html">The Challenge</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      <li><a href="email_copy.html">Email Copy</a></li>
+      <li><a href="emergency_po.html">Emergency PO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <main>
+      <div class="article-head">
+        <div class="kicker">Market Pulse <span class="dot">&bull;</span> <span class="date">Tuesday, December 8, 2026</span></div>
+        <h1 class="headline">CD Rates Hit 5.00%. Wednesday's Fed Decision Could Push Them Higher.</h1>
+      </div>
+
+      <div class="body">
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="quick-read">The Quick Read</h2>
+        <p class="setup lead-first">The S&amp;P 500 closed Monday at 7,222.54, down 1.02%. Nasdaq fell 1.50% to 23,826.04 - <b>Tesla shed 10.4%</b> after SpaceX merger talks broke down on valuation, and <b>Nvidia dropped 5.7%</b> after disclosing a delayed 10-Q citing material weaknesses in internal controls, the company's first such filing delay in 20 years. Dow fell 0.70% to 50,420.61. When two of the index's heaviest-weighted names lose 10% and 6% in a single session, the broader index absorbs the math regardless of what holds elsewhere - that is the mechanism. Tuesday pre-market futures are recovering 0.3-0.5%.</p>
+        <p class="setup">The Fed's two-day meeting began this morning; the decision arrives <b>Wednesday at 2:00 PM ET</b>. CME FedWatch prices a 25-bps hike at 94.6% - which would move the federal funds target from 3.75-4.00% to 4.00-4.25%, the third hike of 2026. Best 1-year CDs already pay 5.00% APY; a Wednesday hike moves post-decision bank repricing toward 5.25-5.35%. The 10-year at 5.01% and Thursday's November CPI at 8:30 AM ET determine whether Wednesday is the last hike or the second-to-last.</p>
+        <p class="setup">Bitcoin fell from $60,649 on December 2 to $40,876 on December 5 - a 33% weekend crash - and has since recovered to approximately $47,000. The CLARITY Act failed Senate cloture in September and no vote is scheduled before 2027. Thursday's WASDE at noon ET brings the final 2026 crop-year revisions alongside CPI. Gas at $3.49 nationally is down nearly 70 cents from September's $4.15 - the household fuel cost has not been this low since before the September tanker-strike surge.</p>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; Federal Reserve &middot; Yahoo Finance &middot; Bloomberg &middot; AAA</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="week-opens">How Tuesday Opens</h2>
+        <ul class="opens">
+          <li id="open-1"><b>What Monday's Tesla and Nvidia selloff tells us about where the index floor really is.</b> Tesla fell 10.4% after SpaceX merger talks collapsed on valuation; Nvidia dropped 5.7% disclosing a delayed 10-Q with material-weakness findings. When two of the Nasdaq's heaviest-weighted names break in the same session, the broader index absorbs the math regardless of what holds elsewhere. Tuesday pre-market is recovering 0.3-0.5%. The concentration-math mechanism is unchanged entering Tuesday's open. <a class="more" href="#stocks">Stock Market &rarr;</a></li>
+          <li id="open-2"><b>Why 24 hours before the Fed is the most expensive time to lock a CD.</b> The best 1-year CD is 5.00% APY today. Wednesday at 2:00 PM ET brings the FOMC decision with 94.6% odds of a 25-bps hike. Post-hike bank repricing typically moves the top 1-year CD rate up 20-25 bps within days. The window is 24 hours; the direction is clear at 94.6% odds. The question is whether the reader acts before or after Wednesday's 2:00 PM ET announcement. <a class="more" href="#savings">Savings &amp; CD &rarr;</a></li>
+          <li id="open-3"><b>Bitcoin is 63% below its 2025 high. What $47,000 opens for buyers today.</b> Bitcoin fell from $60,649 on December 2 to $40,876 on December 5 - a 33% weekend drop - and has recovered to approximately $47,000. The CLARITY Act is dead and spot ETF flows turned net negative ($1.799 billion in outflows, week of December 1-4). Whether $47,000 is a structure floor or a point in a continuing decline is what the crypto section carries. <a class="more" href="#crypto">Crypto &rarr;</a></li>
+          <li id="open-4"><b>What the AI trade looks like after Nvidia's delayed 10-Q.</b> Nvidia disclosed material weaknesses in internal controls in a delayed quarterly SEC filing - its first such delay in 20 years. Material-weakness findings require remediation and carry restatement risk; they do not resolve in one session. Nvidia fell 5.7% Monday. Whether the AI infrastructure trade has fully priced this or is still adjusting is the question Tuesday's session answers for the first time. <a class="more" href="#stocks">Stock Market &rarr;</a></li>
+          <li id="open-5"><b>What savers, grain sellers, and homebuyers are watching Thursday morning.</b> Thursday December 10 delivers November CPI at 8:30 AM ET, the Freddie Mac PMMS, and the December WASDE at noon ET. Three independent catalysts - the inflation read, mortgage rates, and the final 2026 crop yield picture - all update in a single morning, the day after Wednesday's Fed decision. Each reader has a different number to watch Thursday. <a class="more" href="#events">The Week Ahead &rarr;</a></li>
+        </ul>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="stocks">Stock Market</h2>
+        <div class="strip">
+          <div><div class="k">S&amp;P 500</div><div class="v">7,222.54</div><div class="d down">&#9660; &minus;1.02% Mon close</div></div>
+          <div><div class="k">Nasdaq</div><div class="v">23,826.04</div><div class="d down">&#9660; &minus;1.50% Mon close</div></div>
+          <div><div class="k">Dow</div><div class="v">50,420.61</div><div class="d down">&#9660; &minus;0.70% Mon close</div></div>
+        </div>
+        <p class="setup">Monday's selloff was driven by two specific company events that cascaded into the index. <b>Tesla fell 10.4%</b> - the steepest single-day drop since July - after SpaceX merger talks broke down over valuation disagreements. <b>Nvidia dropped 5.7%</b> after disclosing it was delaying its 10-Q quarterly SEC filing, citing material weaknesses in internal controls, the company's first such delay in 20 years. The Dow's industrial and financial composition absorbed Monday more gently than the Nasdaq; the selloff was a concentration story, not a macro one. Tuesday pre-market futures are recovering 0.3-0.5% across all three indexes.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">S&amp;P 500 (Monday December 7 close):</span> <span class="num">7,222.54</span> <span class="d down">&#9660; &minus;1.02% (&minus;74.53 pts)</span><span class="why">Tuesday pre-market: S&amp;P futures up 0.3-0.5%, recovering modestly. Monday's close was the index's weakest since late November. The two-session tech selloff has pushed the S&amp;P approximately 1.8% off its early-December high. VIX closed Monday at 23.26, elevated but below the stress threshold. Wednesday's FOMC decision at 2:00 PM ET is the week's primary catalyst; Tuesday's session is a holding pattern ahead of it.</span></div>
+          <div class="line"><span class="lb">Nasdaq Composite (Monday December 7 close):</span> <span class="num">23,826.04</span> <span class="d down">&#9660; &minus;1.50% (&minus;360.74 pts)</span><span class="why">The Nasdaq bore the full weight of Monday's company-specific shocks. Tesla's 10.4% loss was described as the largest single-day market-cap loss in the company's history since July. Nvidia's 5.7% loss reflects not just one day's repricing but the overhang of a material-weakness filing that requires auditor remediation on a timeline that is not yet public. Tuesday pre-market Nasdaq 100 futures are recovering 0.68-0.89%, the strongest of the three indexes - a signal that the company-specific repricing may have done most of its work Monday.</span></div>
+          <div class="line"><span class="lb">Dow Jones Industrial Average (Monday December 7 close):</span> <span class="num">50,420.61</span> <span class="d down">&#9660; &minus;0.70% (&minus;340.18 pts)</span><span class="why">The Dow's 0.70% loss was the mildest of the three indexes Monday - its composition of industrials, financials, and energy names is less directly exposed to Nvidia's filing-delay overhang or Tesla's deal collapse. Tuesday pre-market Dow futures are up approximately 0.27%. Wednesday's FOMC is more relevant to the Dow's rate-sensitive financial components than Monday's tech story; the Dow's Tuesday direction is more of a pre-Fed holding than a tech-selloff continuation.</span></div>
+          <div class="line"><span class="lb">Tuesday December 8 pre-market:</span> <span class="d up">&#9650; S&amp;P +0.3&ndash;0.5% &middot; Nasdaq 100 +0.68&ndash;0.89% &middot; Dow +0.27%</span><span class="why">Tuesday's pre-market recovery is not a resolution of either company-specific story - Tesla's SpaceX talks are confirmed ended and Nvidia's material-weakness remediation has no announced timeline. What Tuesday's recovery reflects is market re-positioning ahead of Wednesday's FOMC decision, which at 94.6% hike odds is now the week's primary variable. The pre-market tells us Monday's selloff priced the company news; it does not tell us Wednesday's hike is priced.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Tesla and Nvidia together drove Monday's 1.5% Nasdaq decline through company-specific shocks. Tuesday pre-market is recovering modestly across all three indexes. Wednesday's FOMC decision at 2:00 PM ET and Thursday's November CPI at 8:30 AM ET are the week's macro catalysts - Tuesday is the bridge.</p></div>
+        <div class="src"><b>Curated from</b> Bloomberg &middot; Yahoo Finance &middot; 247 Wall St &middot; Benzinga &middot; Eurasia Business News &middot; NBC</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="rates">Interest Rates</h2>
+        <div class="strip">
+          <div><div class="k">Fed funds</div><div class="v">3.75&ndash;4.00%</div><div class="d flat">Held Oct 28</div></div>
+          <div><div class="k">2-year</div><div class="v">~4.82%</div><div class="d flat">Fed meeting underway</div></div>
+          <div><div class="k">10-year</div><div class="v">5.01%</div><div class="d flat">Held at 5% ceiling</div></div>
+        </div>
+        <p class="setup">The FOMC two-day meeting began this morning. The rate decision arrives <b>Wednesday at 2:00 PM ET</b>, followed by the dot plot update and Chair Warsh's press conference at 2:30 PM ET. CME FedWatch prices a 25-bps hike at 94.6%, which would move the target from 3.75-4.00% to 4.00-4.25% - the third hike of 2026 following the September 16 hike (from 3.50-3.75%) and the September hold at October 28 (vote: 10-2; Governors Cook and Hammack dissented, preferring a hike then). The 10-year Treasury at 5.01% has held at the 5% ceiling for several weeks, keeping the 30-year mortgage at 7.21% for eleven straight weeks. Thursday's November CPI at 8:30 AM ET is the first post-decision inflation read.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Fed policy rate (held October 28, 2026):</span> <span class="num">3.75&ndash;4.00%</span> <span class="d flat">held 10&ndash;2 &middot; Cook and Hammack dissented, preferred hike</span><span class="why">At 94.6% odds, a Wednesday hike moves the target to 4.00-4.25%. Governor Waller has publicly argued for a 50-bps hike if CPI data remains hot; NY Fed President Williams has signaled preference for the gradual 25-bps pace. The October 28 dissents from Cook and Hammack suggest at least some FOMC members believe the September hold was premature. Chair Warsh holds a press conference at 2:30 PM ET Wednesday alongside the new dot plot - the dot plot's forward path is as important as Wednesday's vote.</span></div>
+          <div class="line"><span class="lb">10-year Treasury (December 8 morning):</span> <span class="num">5.01%</span> <span class="d flat">held at 5% &middot; $39B auction today</span><span class="why">The 10-year at 5.01% is the week's key variable for mortgage rates and gold. A $39 billion 10-year note auction is scheduled for today; strong demand could pull the yield slightly lower ahead of Wednesday; weak demand could push it toward 5.10-5.15%. The 10-year has been the ceiling force holding the 30-year mortgage at 7.21% for eleven straight weeks. If a 25-bps hike moves the 10-year toward 5.10-5.15%, Thursday's Freddie Mac PMMS approaches 7.30-7.35%.</span></div>
+          <div class="line"><span class="lb">2-year Treasury (December 8 morning):</span> <span class="num">approximately 4.82%</span> <span class="d flat">elevated on hike expectations</span><span class="why">The 2-year at 4.82% reflects near-certain pricing of Wednesday's hike. The spread between the 2-year and 10-year has narrowed relative to earlier in 2026 as the 10-year approaches the 2-year from below. After a Wednesday hike, the 2-year reprices immediately while the 10-year's reaction depends on Thursday's CPI: a hot print (above 3.5% year-over-year) pulls the 10-year toward 5.15% and steepens the curve; a cool print (below 3.4%) relieves pressure on both ends.</span></div>
+          <div class="line"><span class="lb">December 9 FOMC probability (CME FedWatch, December 8 morning):</span> <span class="num">94.6%</span> <span class="d flat">25-bps hike to 4.00&ndash;4.25% &middot; decision 2:00 PM ET Wednesday</span><span class="why">Cleveland Fed nowcast puts November CPI at 0.00% month-over-month and 3.79% year-over-year - a reading that, if realized Thursday, would be below what most Fed officials have cited as the threshold for continued hikes. The nowcast puts the second-to-last hike scenario in play if Thursday confirms it. Wednesday's decision is not in question at 94.6%; Thursday's CPI is the question that determines whether December is the last hike of this cycle or November sets up one more in early 2027.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>The Fed's two-day meeting is live; the decision arrives Wednesday at 2:00 PM ET at 94.6% odds of a 25-bps hike to 4.00-4.25%. The dot plot and Warsh press conference at 2:30 PM ET Wednesday carry the forward signal. Thursday's November CPI at 8:30 AM ET determines whether Wednesday is the last hike of this cycle.</p></div>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; Federal Reserve &middot; CNBC &middot; 247 Wall St &middot; FRED &middot; Cleveland Fed</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="savings">Savings &amp; CD Rates</h2>
+        <div class="strip">
+          <div><div class="k">Top 1-yr CD</div><div class="v">5.00%</div><div class="d flat">APY &middot; Forbright Bank</div></div>
+          <div><div class="k">Top HYSA</div><div class="v">~4.70%</div><div class="d flat">APY &middot; Best non-promo</div></div>
+          <div><div class="k">Nat'l avg 1-yr CD</div><div class="v">1.81%</div><div class="d flat">FDIC &middot; Nov 2026</div></div>
+        </div>
+        <p class="setup">CD and HYSA rates enter Tuesday at a cycle high. <b>5.00% APY on a 1-year CD is available now</b> - and Wednesday's expected 25-bps hike moves post-decision bank repricing toward 5.25-5.35% on the best 1-year products. The 319-basis-point gap between the FDIC national average (1.81%) and the best available online rate (5.00%) is unchanged - no saver making a rate decision should reference the national average. The decision this morning is whether to lock 5.00% now or wait 24 hours for a potential lift after Wednesday's 2:00 PM ET announcement.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">FDIC national average 1-yr CD (November 2026):</span> <span class="num">1.81% APY</span> <span class="d flat">unchanged &middot; December figure not yet published</span><span class="why">The 319-bps gap between 1.81% (FDIC national average) and 5.00% (best available online) is the cost of staying at a traditional bank without comparing. The national average will not reflect Wednesday's hike for several weeks; the best online rates move within days of a hike decision. The FDIC December figure is not yet published as of this morning; November's 1.81% is the most recent confirmed reading.</span></div>
+          <div class="line"><span class="lb">Best online 1-yr CD (December 2026):</span> <span class="num">5.00% APY</span> <span class="d flat">Forbright Bank &middot; confirmed Dec 1&ndash;4</span><span class="why">Three scenarios after Wednesday's decision: (1) 25-bps hike confirmed - post-decision repricing at the best banks moves 1-year CDs toward 5.25-5.35% within days; waiting is validated. (2) Hold surprise - odds at 94.6% make this nearly impossible, but a hold would leave 5.00% as the near-term ceiling; locking today in that scenario captures the available rate before any demand-driven repricing down. (3) 50-bps hike (Governor Waller's argument) - would push top CDs toward 5.45-5.60%; at 5.4% market probability, waiting captures the most upside. The 25-bps case at 94.6% points toward: waiting is the slight expected-value call through Wednesday's announcement.</span></div>
+          <div class="line"><span class="lb">Best HYSA (December 2026):</span> <span class="num">approximately 4.70% APY</span> <span class="d flat">best non-promotional rate &middot; Fortune Dec 2 survey</span><span class="why">The HYSA at 4.70% floats automatically with the rate path. At 94.6% hike odds, the HYSA holder's rate lifts Wednesday evening or Thursday without requiring any action. The gap between the HYSA (4.70%) and the best 1-year CD (5.00%) is 30 bps - in a world where rates are likely to continue rising, the HYSA's automatic adjustment is worth giving up 30 bps on the locked rate today. If Thursday's CPI is cool enough to signal a pause, that asymmetry shifts: locking the CD before banks reprice downward becomes the better call.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>5.00% APY on a 1-year CD is available today. At 94.6% hike odds, waiting 24 hours through Wednesday's 2:00 PM ET announcement has a slight expected-value edge - post-decision repricing likely lands 5.25-5.35%. Thursday's November CPI at 8:30 AM ET determines whether Wednesday is the last hike; a cool CPI shifts the edge toward locking immediately after Wednesday's confirmation.</p></div>
+        <div class="src"><b>Curated from</b> Forbright Bank &middot; FDIC &middot; Yahoo Finance &middot; NerdWallet &middot; Fortune &middot; Bankrate</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="energy">Energy &amp; Gas Prices</h2>
+        <div class="strip">
+          <div><div class="k">Brent</div><div class="v">~$89.50</div><div class="d down">&#9660; 4th session decline</div></div>
+          <div><div class="k">WTI</div><div class="v">~$81.15</div><div class="d down">&#9660; Supply surplus pressure</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.49</div><div class="d down">&#9660; &minus;66&cent; from Sept peak</div></div>
+        </div>
+        <p class="setup">Energy is in a four-session decline driven by supply-surplus concerns rather than demand signals. Brent fell below $90 on December 8 morning - down from $91.63 on December 4 and roughly 10% below September's $97-99 tanker-strike highs. <b>Gas at $3.49 nationally</b> is the lowest since before September's Persian Gulf escalation, down 66 cents from the September $4.15 peak. The Iran prohibited-zone premium that pushed crude above $99 in early September has fully unwound - today's oil price is about global supply-demand, not Middle East risk premium.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Brent crude (December 8 morning):</span> <span class="num">approximately $89.40&ndash;$89.50/barrel</span> <span class="d down">&#9660; 4th consecutive session decline &middot; from $91.63 Dec 4</span><span class="why">Brent slipped below $90 Tuesday morning on supply-surplus fears. OPEC+ production decisions, rising US inventory data, and a broader risk-off trade from Monday's equity selloff contributed to the four-session slide. The Iran-Gulf risk premium that drove September's $99 spike has fully unwound. Brent at $89.50 is below the Goldman Sachs December 2026 forecast range most analysts cited in October. Wednesday's Fed decision adds a dollar-strength overlay: a 25-bps hike typically strengthens the dollar, adding further downward pressure on dollar-denominated crude.</span></div>
+          <div class="line"><span class="lb">WTI crude (December 8 morning):</span> <span class="num">approximately $81.15/barrel</span> <span class="d down">&#9660; from $83.15 on December 4</span><span class="why">WTI's $2 drop from Friday's $83.15 to Tuesday's $81.15 is consistent with the Brent decline. The Brent-WTI spread near $8.35 reflects the same Middle East supply-disruption premium (which flows more through Brent's pricing) that has narrowed as the September Iran escalation de-escalated. At $81.15 WTI, US refiner margins are healthy but not exceptional. The December pump-window update captures current crude with its 14-21 day lag; the December gas-price trajectory is established.</span></div>
+          <div class="line"><span class="lb">National gas average (AAA, December 1 &ndash; most recent confirmed):</span> <span class="num">$3.49/gallon</span> <span class="d down">&#9660; &minus;66&cent; from September's $4.15 peak</span><span class="why">Gas at $3.49 represents a 66-cent decline from September's $4.15 peak. At 1,100 miles per month and 30 MPG, that is approximately $4.84 per month back in the household's pocket versus September's level. Crude at $89 entering December - down from $99 in September - means December's pump-window readings carry additional relief. The trend from $4.04 on November 7 to $3.81 on November 16 to $3.49 on December 1 is consistent and uninterrupted. The energy story for December households is straightforward: fuel costs are the year's low.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Energy is the household's clearest December positive. Gas at $3.49 is 66 cents below September's peak and the year's low. Brent at $89.50 on its fourth session of declines reflects supply-surplus dynamics, not demand weakness. Wednesday's rate hike adds dollar-strength downward pressure on crude that could extend December's gas-price relief.</p></div>
+        <div class="src"><b>Curated from</b> HDFC Sky &middot; Arbiterz &middot; EnergyNow &middot; AAA &middot; CNBC &middot; Forbes Advisor</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="commodities">Commodities</h2>
+        <div class="strip">
+          <div><div class="k">Gold</div><div class="v">~$3,780</div><div class="d flat">Pre-Fed holding</div></div>
+          <div><div class="k">Silver</div><div class="v">~$46.00</div><div class="d up">&#9650; +1% as Fed meets</div></div>
+          <div><div class="k">Copper</div><div class="v">~$5.54/lb</div><div class="d up">&#9650; Chinese demand bid</div></div>
+        </div>
+        <p class="setup">Gold is holding near $3,780 ahead of Wednesday's decision - below $3,800 but stable, retreating from the September $4,575 war-day high as the Iran risk premium unwound alongside oil. Silver gained approximately 1% Tuesday morning as the Fed meeting began; copper climbed above $5.60 on futures driven by Chinese demand. The September pattern of gold selling off on war days is finished - the September escalation's footprint on commodities has completely reversed. Wednesday's decision moves gold and silver on the dollar reaction: a 25-bps hike typically strengthens the dollar and adds downward pressure on both metals.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Gold / oz (December 7&ndash;8):</span> <span class="num">approximately $3,779&ndash;$3,785</span> <span class="d flat">holding below $3,800 &middot; pre-Fed range</span><span class="why">Gold at $3,780 is $795 below September's $4,575 high - the full September war-premium has unwound. The pre-Fed holding pattern is consistent with what gold does ahead of near-certain rate decisions: traders hold positions rather than directional bets until the dot plot clarifies the forward path. Wednesday's decision itself at 94.6% is priced; Warsh's press conference forward guidance at 2:30 PM ET is not. A hawkish dot plot (signaling further hikes in 2027) adds dollar pressure and gold downside. A dovish dot plot (signaling a pause) lifts gold.</span></div>
+          <div class="line"><span class="lb">Silver / oz (December 8 morning):</span> <span class="num">approximately $45.93&ndash;$46.00</span> <span class="d up">&#9650; +1% as Fed meeting begins</span><span class="why">Silver's 1% gain Tuesday morning runs counter to the typical pre-hike dollar-strength pressure on metals. The move likely reflects silver's industrial component - AI data-center construction and grid investment maintain a demand floor under silver that pure monetary metals do not share. Wednesday's rate decision is the same variable for silver as for gold on the monetary side; Thursday's November CPI is the more important variable for silver's industrial-demand story, since a cool CPI raises the probability of a demand environment supportive of further infrastructure investment.</span></div>
+          <div class="line"><span class="lb">Copper (December 7&ndash;8):</span> <span class="num">approximately $5.53&ndash;$5.54/lb</span> <span class="d up">&#9650; Chinese demand &middot; futures above $5.60/lb</span><span class="why">Copper is off its September record of $6.65 but holding at $5.53-5.54 on sustained Chinese industrial demand. Copper futures climbed above $5.60/lb in Tuesday morning trading. The three demand drivers cited through September - grid investment, AI data-center construction, tariff-driven industrial front-running - remain intact. Copper's resilience at $5.54 (versus September's $6.65 record) reflects genuine demand normalization rather than demand collapse. The Fed's rate decision affects copper indirectly through the dollar and construction-finance costs rather than directly through demand.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gold near $3,780 is holding pre-Fed; the September war premium is fully gone. Silver gained 1% Tuesday morning on its industrial demand component. Copper at $5.54 on Chinese demand sustains the AI-infrastructure capital-flow thesis. Wednesday's dot plot forward guidance - not the hike itself - is the primary commodities catalyst.</p></div>
+        <div class="src"><b>Curated from</b> Metal Charts &middot; Trading Economics &middot; Goodreturns &middot; Mitrade &middot; Daily Metal Price</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crops">Crop Weather</h2>
+        <div class="strip">
+          <div><div class="k">Corn Final Yield</div><div class="v">179.6 bpa</div><div class="d flat">USDA &middot; Nov 10</div></div>
+          <div><div class="k">Soybeans</div><div class="v">4.57B bu</div><div class="d up">&#9650; Record 2026 output</div></div>
+          <div><div class="k">WASDE</div><div class="v">Thursday</div><div class="d flat">Dec 10 &middot; noon ET</div></div>
+        </div>
+        <p class="setup">The 2026 crop season is closed. USDA released its final Crop Progress report for the week ending November 29; the next report resumes in April 2027. Corn reached <b>97% harvested</b> as of that final report. The November 10 Crop Production estimate put corn yield at 179.6 bushels per acre - below the year's starting estimate of 180.7 bpa, a reflection of the four-week G/E decline through September. Soybeans are on track for a record 4.57 billion bushels in 2026. Thursday's December WASDE at noon ET is the season's formal close - the final supply-and-demand revisions that set cash-grain pricing floors through the winter storage season.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Corn final yield (USDA Crop Production, November 10, 2026):</span> <span class="num">179.6 bushels per acre</span> <span class="d flat">below 180.7 bpa starting estimate &middot; 97% harvested by Nov 29</span><span class="why">The 1.1-bpa revision from 180.7 to 179.6 bpa reflects the cumulative G/E decline through September - corn good-to-excellent fell from 65% in mid-August to 56% at the September 7 Crop Progress report before the WASDE revision season. The 179.6 bpa final print came in slightly above Pro Farmer's 173.2 bpa tour estimate, suggesting harvest conditions recovered adequately in October. December's WASDE will update demand projections alongside the established supply figure.</span></div>
+          <div class="line"><span class="lb">Soybean output (2026 final estimate):</span> <span class="num">4.57 billion bushels</span> <span class="d up">&#9650; record 2026 output</span><span class="why">Record soybean output at 4.57 billion bushels is the 2026 crop season's headline positive. Soybeans held their G/E steady at 58% through September's final crop progress readings while corn declined, and the harvest confirmed the relative soybean strength. The demand revisions in Thursday's WASDE will determine whether the record supply creates a price-floor problem for soybean cash prices or whether export and crush demand absorb the surplus.</span></div>
+          <div class="line"><span class="lb">December WASDE (Thursday December 10, noon ET):</span> <span class="d flat">final 2026 supply &amp; demand &middot; first post-harvest demand revisions</span><span class="why">The December WASDE is the first to incorporate post-harvest actual yield data alongside current export, ethanol, and crush demand. For corn: domestic feed usage, ethanol, and export demand revisions set against the 179.6 bpa supply figure. For soybeans: crush demand (driven by renewable diesel expansion) and export projections against record 4.57 billion bushel supply. Cash grain prices for winter storage contracts are set against Thursday's revisions. Grain elevators and cash sellers are watching the demand-side adjustments, not the supply figure they already have.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>The 2026 crop season closed with corn at 179.6 bpa and soybeans at a record 4.57 billion bushels. Thursday's December WASDE at noon ET is the formal close - the demand-side revisions against established supply that set cash-grain pricing floors through the winter storage season.</p></div>
+        <div class="src"><b>Curated from</b> USDA NASS &middot; DTN/Progressive Farmer &middot; Farm Progress &middot; RFD-TV &middot; Brownfield Ag News</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="realestate">Real Estate</h2>
+        <div class="strip">
+          <div><div class="k">30-yr (Freddie Mac)</div><div class="v">7.21%</div><div class="d flat">11th week above 7%</div></div>
+          <div><div class="k">10-year</div><div class="v">5.01%</div><div class="d flat">Fed meeting underway</div></div>
+          <div><div class="k">PMMS</div><div class="v">Thursday</div><div class="d flat">Dec 10 &middot; noon</div></div>
+        </div>
+        <p class="setup">The 30-year fixed mortgage rate is at 7.21% for the <b>eleventh consecutive week above 7%</b> - unchanged from the prior week's December 3 Freddie Mac PMMS. The 10-year at 5.01% is the ceiling force that has held the 30-year at this level since late September. Thursday's PMMS is the first to capture trading after Wednesday's rate decision. At 94.6% hike odds and a 10-year at 5.01%, the expected range for Thursday's PMMS is 7.21-7.35% - higher if the 10-year moves above 5.10% on a hawkish dot plot. A year ago the 30-year stood at 6.19%.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Freddie Mac PMMS 30-yr (December 3, most recent):</span> <span class="num">7.21%</span> <span class="d flat">15-yr: 6.50% &middot; 11th consecutive week above 7%</span><span class="why">Seven percent mortgage rates have been a consistent ceiling on purchase demand through the fall season. Would-be buyers pausing for winter is seasonally normal, but 7.21% has extended the pause into a structural demand constraint. Thursday's PMMS captures trading from December 1-10 - it will be the first reading to price both the FOMC decision and any 10-year movement from Wednesday's dot plot forward guidance. If the 10-year holds near 5.00%, Thursday's PMMS stays near 7.21%. If the dot plot signals continued hikes in 2027, the 10-year moves toward 5.10-5.15% and Thursday's PMMS approaches 7.30-7.35%.</span></div>
+          <div class="line"><span class="lb">10-year Treasury (December 8 morning):</span> <span class="num">5.01%</span> <span class="d flat">held &middot; $39B auction today &middot; key PMMS variable</span><span class="why">The $39 billion 10-year note auction today tests demand at 5.00% yields. Strong demand would hold or slightly lower the yield heading into Wednesday; weak demand pushes toward 5.10%. The 10-year is the single variable that most directly determines Thursday's PMMS outcome - each 10 bps in the 10-year translates to approximately 8-12 bps in the 30-year mortgage rate. The auction result, available this afternoon, is the pre-FOMC real-time signal for where mortgage rates are heading.</span></div>
+          <div class="line"><span class="lb">Thursday PMMS forecast (December 10):</span> <span class="d flat">expected range 7.21&ndash;7.35% &middot; depends on dot-plot path and 10-year reaction</span><span class="why">The mortgage-rate path from Wednesday to Thursday depends on two things: (1) Wednesday's dot plot - does it signal a 2027 pause or continued hikes? A pause signal relieves 10-year pressure and holds Thursday's PMMS near 7.21%. (2) Thursday's November CPI - a cool print (below 3.5% YoY) adds to the pause signal and keeps the 10-year from breaking 5.10%. A hot CPI on the same day as a hawkish dot plot would be the scenario where Thursday's PMMS reaches the high end of the 7.30-7.35% range.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Mortgage rates at 7.21% for eleven straight weeks - unchanged, elevated. Thursday's PMMS is the first reading after Wednesday's decision; expected at 7.21-7.35% depending on the dot plot's forward path and Thursday's CPI. The 10-year at 5.01% is the ceiling variable for both.</p></div>
+        <div class="src"><b>Curated from</b> Freddie Mac &middot; StreetInsider &middot; MPA Magazine &middot; The Mortgage Reports &middot; ECMSource &middot; CME FedWatch</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="household">Household Finance</h2>
+        <div class="strip">
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.49</div><div class="d down">&#9660; &minus;66&cent; from Sept peak</div></div>
+          <div><div class="k">Card delinquency 90+</div><div class="v">12.9%</div><div class="d up">&#9650; Near 15-yr high</div></div>
+          <div><div class="k">Card APR</div><div class="v">~22%+</div><div class="d up">&#9650; Hike adds 25 bps Wed</div></div>
+        </div>
+        <p class="setup">The household picture heading into December has one clear positive and one persistent strain. Gas at $3.49 is down 66 cents from September's $4.15 - meaningful relief for every household running 1,100 miles a month at 30 MPG, saving approximately <b>$4.84 per month</b> versus September. The strain: credit-card delinquencies at 12.9% remain near 15-year highs with $1.28 trillion in total balances, and Wednesday's expected 25-bps hike adds to an average card APR already above 22%. Thursday's November CPI at 8:30 AM ET determines whether December 9 is the last hike - which would leave the APR unchanged from Wednesday forward - or whether another hike is coming in early 2027.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Gas prices (AAA, December 1 &ndash; most recent confirmed):</span> <span class="num">$3.49/gallon</span> <span class="d down">&#9660; &minus;66&cent; from September's $4.15 peak</span><span class="why">The trend from $4.04 on November 7 to $3.81 on November 16 to $3.49 on December 1 is consistent and uninterrupted. At 1,100 miles per month and 30 MPG, $3.49 versus $4.15 is $4.84 per month back in the household's fuel budget. With Brent at $89.50 and declining on its fourth consecutive session of losses, December's pump-window reading - set by crude prices from roughly November 20 to December 10 - is on track to hold near $3.40-3.50. Today's $3.49 is likely near the December floor, not the ceiling.</span></div>
+          <div class="line"><span class="lb">Credit card delinquencies 90+ days (Q3 2026, NY Fed):</span> <span class="num">12.9%</span> <span class="d up">&#9650; near 15-year high &middot; $1.28 trillion in balances</span><span class="why">At 94.6% hike odds for Wednesday, the majority probability of an additional 25 bps on the 22%+ average card APR (cards actively accruing interest) is live. A 25-bps hike raises minimum payment obligations for the 12.9% already 90-plus days past due. Thursday CPI above 3.5% year-over-year makes another 2027 hike more likely; below 3.4% raises the probability of a December hold being the cycle's last - the direct household-finance relief that a CPI-driven pause holds. The NY Fed's Q2 2026 flow rate (6.97% of balances newly entering 90-day delinquency) is the leading indicator; Q3's 12.9% balance share reflects accumulated delinquency.</span></div>
+          <div class="line"><span class="lb">Wednesday APR impact of expected 25-bps hike:</span> <span class="num">+25 bps on average card APR</span> <span class="d up">&#9650; from approximately 22%+ to 22.25%+</span><span class="why">The Fed funds rate feeds directly into variable-rate card APRs - most card agreements are priced at prime rate plus a spread, and prime adjusts within days of a Fed decision. For the household carrying $5,000 in card balances at 22%, an additional 25 bps adds approximately $12.50 per year in interest charges - modest in isolation, meaningful compounded with prior hikes. For the 12.9% already 90-plus days delinquent at that rate, the additional increment is irrelevant to their repayment math; what matters is the access-to-credit environment, which tightens with each hike.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gas at $3.49 saves $4.84 per month versus September for the median driver - the household's clearest December positive. The strain picture is unchanged: 12.9% delinquency at 22%+ APR, with Wednesday's hike adding 25 more bps. Thursday's CPI is the first read on whether this hike cycle ends in December or extends into 2027.</p></div>
+        <div class="src"><b>Curated from</b> AAA &middot; NY Fed &middot; Wolf Street &middot; Federal Reserve &middot; CardRates &middot; BLS</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crypto">Crypto</h2>
+        <div class="strip">
+          <div><div class="k">Bitcoin</div><div class="v">~$47,000</div><div class="d down">&#9660; &minus;63% from Oct 2025 ATH</div></div>
+          <div><div class="k">Ethereum</div><div class="v">~$1,445</div><div class="d down">&#9660; Sharp decline from Sept</div></div>
+          <div><div class="k">XRP</div><div class="v">~$0.79</div><div class="d up">&#9650; +1.6% Dec 8</div></div>
+        </div>
+        <p class="setup">Bitcoin's weekend crash is the crypto story entering Tuesday. Bitcoin fell from <b>$60,649 on December 2</b> to <b>$40,876 on December 5</b> - a 33% drop over a single weekend - before recovering to approximately $47,000 by Tuesday December 8 morning. That is a recovery of roughly 15% from the weekend low but still 63% below the October 2025 all-time high of $126,200. Spot Bitcoin ETFs saw $1.799 billion in net outflows for the week of December 1-4, with December 2 as the only net-inflow day at $190 million. The CLARITY Act failed Senate cloture September 15 at 49-50 votes - seven short of the 60 needed - and no vote is scheduled before 2027. The institutional floor that held at $79,000 through September is gone.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Bitcoin (December 8 morning):</span> <span class="num">approximately $46,714&ndash;$47,562</span> <span class="d down">&#9660; recovering from $40,876 weekend low &middot; ATH $126,200 Oct 6, 2025</span><span class="why">The weekend crash from $60,649 to $40,876 - 33% in three days - does not have a single confirmed catalyst beyond the Fed meeting calendar and broader de-risking ahead of Wednesday's decision. The recovery to $47,000 recovers roughly 15% of the crash. What is different from September: the CLARITY Act institutional catalyst is gone (failed cloture), spot ETF flows turned net negative, and the $79,000 institutional floor that held through September's equity and rate volatility did not hold through December. At $47,000, buyers are evaluating a structurally different market than the one that held $79,000 in September.</span></div>
+          <div class="line"><span class="lb">Bitcoin spot ETF flows (week of December 1&ndash;4):</span> <span class="num">$1.799 billion net outflows</span> <span class="d down">&#9660; Dec 2 only net inflow day at $190M</span><span class="why">$1.799 billion in net outflows for a single week is a significant reversal from the institutional-bid pattern that sustained the $79,000 floor through September. The December 2 inflow of $190 million on the day Bitcoin was still near $60,000 suggests some institutional support existed at higher prices; the subsequent crash through that level and the return of outflows through December 5 indicate the institutional bid at $79,000 and above has not transferred to the $40,000-$47,000 range. Wednesday's FOMC decision and Thursday's CPI are both dollar-strengthening risks that add downward pressure on BTC.</span></div>
+          <div class="line"><span class="lb">Ethereum (December 7&ndash;8):</span> <span class="num">approximately $1,440&ndash;$1,456</span> <span class="d down">&#9660; down sharply from September's approximately $2,495</span><span class="why">ETH at $1,445 is 42% below September 9's $2,495 reading. The CLARITY Act's failure removed the most significant near-term legislative catalyst for ETH's commodity/security legal status - ETH was specifically identified by analysts as the asset most directly affected in either direction by CLARITY passage. With CLARITY dead and spot ETH ETF inflows having collapsed before the September 15 cloture vote, ETH lacks a near-term fundamental catalyst distinct from BTC. Wednesday's FOMC-driven dollar movement affects both assets in the same direction.</span></div>
+          <div class="line"><span class="lb">XRP (December 8 morning):</span> <span class="num">approximately $0.79</span> <span class="d up">&#9650; +1.6% December 8</span><span class="why">XRP's 1.6% gain Tuesday morning is a relative outperformer versus BTC (-63% from ATH) and ETH (-42% from September). XRP ETF products maintained an eight-day streak of zero net withdrawals through late November - a relative resilience versus BTC's $1.799B net outflow week. The CLARITY Act's failure removed the crypto-legislative catalyst; XRP's performance now tracks its payment-network utility thesis and any Ripple-specific regulatory developments, which are distinct from BTC's macro rate-sensitivity story.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Bitcoin at $47,000 is recovering from a 33% weekend crash but is 63% below its October 2025 high. The institutional floor that held at $79,000 in September is gone; ETF flows turned net negative last week. CLARITY is dead. Wednesday's rate hike adds dollar pressure. The $47,000 level is a buyer's thesis question, not a confirmed floor.</p></div>
+        <div class="src"><b>Curated from</b> CryptoTimes &middot; CoinCodex &middot; BBN Times &middot; CoinGabbar &middot; Farside Investors &middot; Yahoo Finance &middot; CoinDesk</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="world">Around the World</h2>
+        <div class="strip">
+          <div><div class="k">Nikkei 225</div><div class="v">~60,022</div><div class="d up">&#9650; +0.67% Dec 8</div></div>
+          <div><div class="k">Hang Seng</div><div class="v">~22,568</div><div class="d up">&#9650; +0.97% Dec 8</div></div>
+          <div><div class="k">USD / JPY</div><div class="v">~156&ndash;157</div><div class="d flat">Pre-Fed holding</div></div>
+        </div>
+        <p class="setup">Asian markets rebounded Tuesday December 8, absorbing Monday's US tech selloff as a company-specific rather than macro event. The Nikkei gained approximately 0.67% - reversing Monday's 0.54% decline - with <b>SoftBank higher</b> as Nvidia futures recovered in pre-market. Prior Monday's Nikkei close of 59,623.36 had been driven lower by AI-related stock weakness tracking Nvidia and Tesla. The Hang Seng added approximately 0.97% in Tuesday's session. The global read on Monday's US selloff: company-specific shocks are repriced in one session; Wednesday's FOMC is the week's systemic variable.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Japan (Nikkei 225, December 8 session):</span> <span class="num">approximately 60,022</span> <span class="d up">&#9650; +0.67% (+399 pts) &middot; reversing Monday's &minus;0.54%</span><span class="why">Monday's Nikkei fell 0.54% to 59,623.36 as AI-related stocks tracked Nvidia and Tesla lower. Tuesday's recovery - SoftBank among the leaders on Nvidia's pre-market recovery - reflects the market's read that Monday's US selloff was company-specific rather than sector-structural. The Nikkei is significantly higher than September's approximately 65,090 reading; the yen's December range (approximately 156-157 per dollar) remains a headwind for Japan's export-oriented names but is not the primary variable Tuesday. Wednesday's FOMC-driven dollar movement will be Tuesday night's Nikkei variable.</span></div>
+          <div class="line"><span class="lb">Hang Seng (December 8 session):</span> <span class="num">approximately 22,568</span> <span class="d up">&#9650; +0.97% (+216 pts)</span><span class="why">The Hang Seng's 0.97% gain Tuesday reflects the same read as the Nikkei - Monday's US selloff is company-specific, not a macro signal. Hong Kong's dollar peg to the USD means the FOMC's Wednesday decision feeds directly into Hong Kong financial-market rate conditions. At 94.6% hike odds for Wednesday, Hong Kong's financial stocks carry the same repricing dynamic as US rate-sensitive names. Tuesday's 0.97% gain is a pre-FOMC holding-pattern recovery, not a signal of changed conditions.</span></div>
+          <div class="line"><span class="lb">USD / JPY (December 2026 range):</span> <span class="num">approximately 156&ndash;157 yen per dollar</span> <span class="d flat">pre-Fed holding &middot; exact Dec 8 figure not confirmed</span><span class="why">The yen has drifted between approximately 156 and 161 since October's confirmed 156.77 reading. The USD/JPY range through December reflects the same dynamics as September: the US-Japan rate spread - Fed hiking while BOJ normalizes slowly - sustains yen weakness. Wednesday's 25-bps hike, if delivered, widens the spread further and would add to yen weakness in the near term. No new BOJ commentary has been confirmed for this week.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Asian markets recovered Tuesday - Nikkei +0.67%, Hang Seng +0.97% - as the Monday US selloff priced as company-specific in a single session. Wednesday's FOMC at 2:00 PM ET is the week's first systemic global variable; a 25-bps hike and hawkish dot plot would reach Asian markets Wednesday night and Thursday morning.</p></div>
+        <div class="src"><b>Curated from</b> BBN Times &middot; Business Recorder &middot; Saxo Bank &middot; Vibiznews &middot; CNBC &middot; Investing.com</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="events">The Week Ahead</h2>
+        <div class="strip">
+          <div><div class="k">FOMC Decision</div><div class="v">Wednesday</div><div class="d flat">Dec 9 &middot; 2:00 PM ET</div></div>
+          <div><div class="k">Nov CPI &amp; WASDE</div><div class="v">Thursday</div><div class="d flat">Dec 10 &middot; 8:30 AM &amp; noon</div></div>
+          <div><div class="k">Freddie Mac PMMS</div><div class="v">Thursday</div><div class="d flat">Dec 10 &middot; noon</div></div>
+        </div>
+        <p class="setup">The week's three primary catalysts land in a 26-hour window between Wednesday 2:00 PM ET and Thursday noon. Wednesday delivers the FOMC rate decision (94.6% odds of 25-bps hike to 4.00-4.25%), the dot plot, and Chair Warsh's press conference at 2:30 PM ET - the week's dominant macro event. Thursday morning delivers November CPI at <b>8:30 AM ET</b> - the first post-decision inflation read that determines whether December 9 is the cycle's last hike. Thursday noon delivers both the Freddie Mac PMMS (first mortgage-rate reading after the decision) and the December WASDE (final 2026 crop-year supply-and-demand revisions).</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Today (Tuesday December 8):</span> <span class="d flat">US Trade in Goods &amp; Services (8:30 AM ET) &middot; FOMC meeting underway &middot; $39B 10-yr Treasury auction</span><span class="why">The 10-year auction this afternoon is the pre-FOMC test of bond-market demand at 5.00% yields. The result signals whether the 10-year holds its current level or breaks in either direction heading into Wednesday. No major economic releases otherwise - Tuesday is preparation for Wednesday's decision. VIX at 23.26 (elevated) reflects the week's uncertainty level entering Tuesday.</span></div>
+          <div class="line"><span class="lb">Wednesday December 9:</span> <span class="d flat">FOMC decision 2:00 PM ET &middot; dot plot &middot; Chair Warsh press conference 2:30 PM ET</span><span class="why">At 94.6% odds: 25-bps hike moves target to 4.00-4.25%. The decision itself is nearly certain; the dot plot's forward path is not. A dot plot signaling a 2027 pause - consistent with Cleveland Fed's nowcast of 3.79% November CPI - would be the market's signal that Wednesday is the last hike. A dot plot penciling in one or two 2027 hikes would sustain the 10-year at or above 5.00% and add pressure on mortgage rates and growth stocks. Governor Waller's 50-bps argument is at approximately 5.4% probability on CME FedWatch; the press conference addresses whether that minority view gained support.</span></div>
+          <div class="line"><span class="lb">Thursday December 10 AM: November CPI (8:30 AM ET) &amp; Q3 Productivity (8:30 AM ET):</span> <span class="d flat">first post-decision inflation read &middot; Cleveland Fed nowcast: 3.79% YoY</span><span class="why">November CPI is the first inflation data point after Wednesday's decision - it does not change Wednesday's outcome (which is priced at 94.6%) but determines whether the December hike is the last of this cycle. Cleveland Fed nowcast: 0.00% month-over-month, 3.79% year-over-year. Above 3.9% YoY: forward hike path extends, 10-year moves toward 5.15%, mortgage rates rise, CD savers wait for another hike. Below 3.5% YoY: pause signal strengthens, 10-year pressure relieves, lock the CD immediately at post-Wednesday repricing. The 3.79% nowcast sits in the ambiguous middle that leaves the 2027 path genuinely open.</span></div>
+          <div class="line"><span class="lb">Thursday December 10 noon: Freddie Mac PMMS &amp; December WASDE (noon ET):</span> <span class="d flat">mortgage rate update &middot; final 2026 crop supply-and-demand</span><span class="why">The Freddie Mac PMMS publishes Thursday and captures trading from December 1-10 - the first mortgage-rate reading under the new policy rate. Expected range: 7.21-7.35% depending on dot-plot reaction and CPI. The December WASDE at noon closes the 2026 crop year with final supply-and-demand revisions for corn (179.6 bpa established) and soybeans (record 4.57 billion bushels). Cash grain prices for winter storage are set against Thursday's demand-side numbers. Three independent market catalysts - rates, mortgage rates, crop prices - all update Thursday morning, the day after Wednesday's Fed call.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Three of the week's four primary catalysts land in a 26-hour window: FOMC Wednesday 2:00 PM ET, then CPI and WASDE and PMMS Thursday morning. The rate path, the crop-year close, and the first post-hike mortgage rate all update by Thursday noon. Tuesday and Wednesday morning are the bridge.</p></div>
+        <div class="src"><b>Curated from</b> CME FedWatch &middot; Federal Reserve &middot; BLS &middot; USDA &middot; Freddie Mac &middot; Cleveland Fed &middot; Newsquawk</div>
+        </div>
+
+        <div class="disclaimer">
+          <p>This material is provided for informational purposes only and does not constitute legal, tax, securities, lending, investment, or financial advice. Participation in commercial transactions involves risk, including possible loss of capital. Historical performance does not guarantee future outcomes.</p>
+          <p class="asof">Figures reflect the latest readings available as of Tuesday, December 8, 2026, before the US market open. Sources are listed at the end of each section.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="toc-title" style="color:var(--gold);">Sections</div>
+      <ul class="toc">
+        <li><a href="#quick-read"><span class="dot"></span>The Quick Read</a></li>
+        <li><a href="#week-opens"><span class="dot"></span>How Tuesday Opens</a></li>
+        <li><a href="#stocks"><span class="dot"></span>Stock Market</a></li>
+        <li><a href="#rates"><span class="dot"></span>Interest Rates</a></li>
+        <li><a href="#savings"><span class="dot"></span>Savings &amp; CD Rates</a></li>
+        <li><a href="#energy"><span class="dot"></span>Energy &amp; Gas Prices</a></li>
+        <li><a href="#commodities"><span class="dot"></span>Commodities</a></li>
+        <li><a href="#crops"><span class="dot"></span>Crop Weather</a></li>
+        <li><a href="#realestate"><span class="dot"></span>Real Estate</a></li>
+        <li><a href="#household"><span class="dot"></span>Household Finance</a></li>
+        <li><a href="#crypto"><span class="dot"></span>Crypto</a></li>
+        <li><a href="#world"><span class="dot"></span>Around the World</a></li>
+        <li><a href="#events"><span class="dot"></span>The Week Ahead</a></li>
+      </ul>
+      <div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--line);">
+        <div class="toc-title" style="color:var(--gold);">Archive</div>
+        <ul class="toc">
+          <li><a href="market_pulse_september9_2026.html">September 9, 2026</a></li>
+          <li><a href="market_pulse_september8_2026.html">September 8, 2026</a></li>
+          <li><a href="market_pulse_september7_2026.html">September 7, 2026</a></li>
+          <li><a href="market_pulse_september6_2026.html">September 6, 2026</a></li>
+          <li><a href="market_pulse_september5_2026.html">September 5, 2026</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;">
+    <div class="subscribe">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>The latest market data, analysis, and member resources, delivered weekly.</p>
+      <div class="subscribe-form" id="subscribe-form">
+        <input type="email" id="subscribe-email" placeholder="Email address" required>
+        <button type="button" id="subscribe-btn">Subscribe</button>
+      </div>
+      <div id="subscribe-msg" style="display:none;font-family:'Work Sans',sans-serif;font-size:14px;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="thank-you-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-icon">T</div>
+      <h3>Thank You for Signing Up</h3>
+      <p>We're looking forward to being a friend for you in this space.</p>
+      <div class="signoff">Totem Founders</div>
+    </div>
+  </div>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="fm">The Totem <b>Challenge</b> &amp; Market <b>Pulse</b></div>
+      <div class="legal">A publication of Totem LC Group. This material is provided for informational purposes only and does not constitute legal, tax, lending, securities, investment, or financial advice.<br><a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">totemlcg.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('subscribe-btn').addEventListener('click', function(){
+      var email = document.getElementById('subscribe-email').value.trim();
+      var msg = document.getElementById('subscribe-msg');
+      var btn = this;
+      if(!email || email.indexOf('@') === -1){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Please enter a valid email address.';return;}
+      btn.textContent='Sending...';btn.disabled=true;
+      fetch('https://script.google.com/macros/s/AKfycbxK45S5f1ersHGXZ24ihfnILuo7Os_Ylv9XPudPpjhN-n9Y5sohhHgSLKvy_UR-PVoD/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email})}).then(function(){document.getElementById('subscribe-email').value='';btn.textContent='Subscribed';document.getElementById('thank-you-modal').classList.add('active');}).catch(function(){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Something went wrong. Please try again.';btn.textContent='Subscribe';btn.disabled=false;});
+    });
+    document.getElementById('modal-close').addEventListener('click',function(){document.getElementById('thank-you-modal').classList.remove('active');});
+    document.getElementById('thank-you-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('active');});
+    document.querySelectorAll('h2.section-title[id]').forEach(function(el){
+      var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var dot=document.querySelector('.toc a[href="#'+el.id+'"] .dot');if(dot){dot.style.opacity='0';dot.style.transform='scale(0)';}}});},{rootMargin:'-20% 0px -60% 0px'});
+      obs.observe(el);
+    });
+  </script>
+</body>
+</html>
