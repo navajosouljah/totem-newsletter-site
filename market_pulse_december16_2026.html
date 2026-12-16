@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Pulse - December 16, 2026 - Totem LC Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#032165; --blue:#1a3a8f; --gold:#b8860b; --gold-bright:#fcb900;
+    --ink:#16181d; --body:#26292f; --muted:#6b7280; --faint:#9aa0a8;
+    --line:#e4e6ea; --paper:#ffffff; --wash:#f7f8fa;
+    --read:700px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;}
+  body{
+    background:var(--paper); color:var(--body);
+    font-family:'Spectral',Georgia,'Times New Roman',serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .sans{font-family:'Work Sans',Arial,Helvetica,sans-serif;}
+  .top{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);}
+  .nameplate{max-width:1100px;margin:0 auto;padding:14px 24px 10px;text-align:center;height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .nameplate .wordmark{font-family:'Spectral',serif;font-weight:800;font-size:38px;letter-spacing:-0.01em;color:var(--ink);line-height:1;}
+  .nameplate .wordmark b{color:var(--navy);}
+  .nameplate .tagline{font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.34em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .nav{border-top:1px solid var(--line);}
+  .nav ul{max-width:1100px;margin:0 auto;padding:0 24px;list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:26px;}
+  .nav li a{display:block;padding:10px 0;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;}
+  .nav li a:hover{color:var(--navy);border-bottom-color:var(--gold);}
+  .nav li a.live{color:var(--navy);border-bottom-color:var(--navy);}
+  .page-layout{max-width:1000px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--read) 1fr;gap:40px;align-items:start;}
+  .article-head{padding:28px 0 0;text-align:center;}
+  .body{padding-top:0;}
+  .body > .sec-v2:first-child h2.section-title{margin-top:0;}
+  h1.headline{text-wrap:balance;}
+  .kicker{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--navy);margin-bottom:14px;}
+  .kicker .dot{color:var(--gold);margin:0 6px;}
+  .kicker .date{color:var(--muted);font-weight:600;}
+  h1.headline{font-family:'Spectral',serif;font-weight:800;font-size:clamp(34px,4.6vw,46px);line-height:1.08;letter-spacing:-0.02em;color:var(--ink);margin:56px 0 0;}
+  .dek{font-family:'Spectral',serif;font-weight:400;font-size:18px;line-height:1.5;color:#3b4048;margin-bottom:0;}
+  .sidebar{position:sticky;top:120px;padding-top:32px;}
+  .toc-title{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .toc{list-style:none;padding:0;margin:0;}
+  .toc li{margin-bottom:6px;}
+  .toc li a{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4;display:block;padding:3px 0;border-left:2px solid transparent;padding-left:10px;transition:color 0.15s, border-color 0.15s;}
+  .toc li a:hover{color:var(--navy);border-left-color:var(--gold);}
+  .toc li a .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3478F6;margin-right:6px;vertical-align:middle;transition:opacity 0.3s,transform 0.3s;}
+  .body{padding:24px 0 8px;}
+  .body p{margin:0 0 18px;color:var(--body);font-size:18px;line-height:1.6;}
+  .body p.lead-first::first-letter{float:left;font-family:'Spectral',serif;font-weight:800;color:var(--navy);font-size:60px;line-height:0.74;padding:8px 10px 0 0;}
+  h2.section-title{font-family:'Spectral',serif;font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-0.01em;color:var(--ink);margin:26px 0 6px;padding-top:20px;border-top:1px solid var(--line);}
+  .section-intro{font-family:'Spectral',serif;font-style:italic;font-size:15px;line-height:1.5;color:var(--muted);margin-bottom:12px;}
+  .data-line{margin-bottom:6px;font-size:16px;line-height:1.5;font-family:'Spectral',serif;}
+  .data-label{font-weight:700;color:var(--ink);}
+  .up-green{color:#2d6a4f;font-weight:600;}
+  .down-green{color:#2d6a4f;font-weight:600;}
+  .up-red{color:#9b2c2c;font-weight:600;}
+  .down-red{color:#9b2c2c;font-weight:600;}
+  .flat{color:var(--muted);font-weight:600;}
+  .bottom-line-label{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-top:14px;margin-bottom:6px;}
+  .bottom-line-list{list-style:none;padding:0;margin:0 0 8px;}
+  .bottom-line-list li{padding-left:18px;position:relative;margin-bottom:7px;font-size:16px;line-height:1.55;color:var(--body);}
+  .bottom-line-list li::before{content:"\2022";position:absolute;left:0;color:var(--gold);font-weight:700;}
+  .bullet-list{list-style:none;padding:0;margin:0;}
+  .bullet-list li{padding-left:18px;position:relative;margin-bottom:8px;font-size:16px;line-height:1.55;}
+  .bullet-list li::before{content:"\2022";position:absolute;left:0;color:var(--navy);font-weight:700;}
+  /* ---- v2 section treatment ---- */
+  .sec-v2 h2.section-title{font-family:'Work Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-0.015em;line-height:1.15;margin-bottom:14px;}
+  .sec-v2 .strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px;}
+  .sec-v2 .strip>div{padding:12px 14px 12px 0;font-family:'Work Sans',sans-serif;}
+  .sec-v2 .strip>div+div{padding-left:14px;border-left:1px solid var(--line);}
+  .sec-v2 .strip .k{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+  .sec-v2 .strip .v{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1;}
+  .sec-v2 .strip .d{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:3px;}
+  .sec-v2 .d.down{color:#9b2c2c;} .sec-v2 .d.up{color:#2d6a4f;} .sec-v2 .d.flat{color:var(--muted);}
+  .sec-v2 p.setup{font-size:18px;line-height:1.7;color:var(--body);margin-bottom:18px;}
+  .sec-v2 p.setup b{font-weight:700;color:var(--ink);}
+  .sec-v2 .strip + p.setup{font-style:italic;}
+  .sec-v2 .strip + p.setup b{font-style:italic;}
+  .sec-v2 .lines{display:flex;flex-direction:column;gap:14px;margin:0 0 20px;}
+  .sec-v2 .line{font-size:17px;line-height:1.6;color:var(--body);position:relative;padding-left:22px;}
+  .sec-v2 .line::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .line .lb{font-weight:700;color:var(--ink);}
+  .sec-v2 .line .num{font-family:'Work Sans',sans-serif;font-weight:700;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;}
+  .sec-v2 .line .d{font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-left:2px;}
+  .sec-v2 .line .why{display:block;font-weight:400;color:var(--body);}
+  .sec-v2 .bottom{display:flex;gap:12px;align-items:baseline;border-left:3px solid var(--gold);padding-left:14px;margin:6px 0 16px;}
+  .sec-v2 .bottom .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .sec-v2 .bottom p{margin:0;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-direction:column;gap:18px;}
+  .sec-v2 .opens li{padding-left:22px;position:relative;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens li::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .opens li b{font-weight:700;color:var(--ink);}
+  .sec-v2 .opens li:target{background:var(--wash);box-shadow:0 0 0 10px var(--wash);border-radius:2px;}
+  .sec-v2 .opens a.more{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);text-decoration:none;white-space:nowrap;margin-left:6px;}
+  .sec-v2 .opens a.more:hover{border-bottom:2px solid var(--gold);}
+  .sec-v2 .src{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--muted);letter-spacing:0.02em;margin-bottom:4px;}
+  .sec-v2 .src b{font-weight:600;color:var(--muted);}
+  @media (max-width:520px){.sec-v2 .strip{grid-template-columns:1fr;} .sec-v2 .strip>div+div{padding-left:0;border-left:none;border-top:1px solid var(--line);}}
+  .disclaimer{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p.asof{color:var(--muted);margin-bottom:0;}
+  footer.site{border-top:1px solid var(--line);margin-top:40px;background:var(--wash);}
+  footer.site .inner{max-width:1100px;margin:0 auto;padding:24px 24px;text-align:center;font-family:'Work Sans',sans-serif;}
+  footer.site .fm{font-family:'Spectral',serif;font-weight:800;font-size:18px;color:var(--ink);}
+  footer.site .fm b{color:var(--navy);}
+  footer.site .legal{font-size:11px;color:var(--faint);line-height:1.6;max-width:600px;margin:4px auto 0;}
+  .subscribe{text-align:center;padding:44px 0 36px;border-top:1px solid var(--line);margin-top:24px;}
+  .subscribe h2{font-family:'Spectral',serif;font-size:26px;font-weight:800;color:var(--ink);margin-bottom:6px;}
+  .subscribe p{font-family:'Work Sans',sans-serif;font-size:14px;color:var(--muted);margin-bottom:20px;max-width:440px;margin-left:auto;margin-right:auto;}
+  .subscribe-form{display:flex;gap:0;justify-content:center;max-width:400px;margin:0 auto;}
+  .subscribe-form input{flex:1;padding:12px 16px;border:1px solid var(--line);border-right:none;border-radius:2px 0 0 2px;font-family:'Work Sans',sans-serif;font-size:14px;outline:none;color:var(--ink);}
+  .subscribe-form input:focus{border-color:var(--navy);}
+  .subscribe-form button{padding:12px 24px;background:var(--navy);color:#fff;border:none;border-radius:0 2px 2px 0;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;}
+  .subscribe-form button:hover{background:#04204f;}
+  .modal-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:999;align-items:center;justify-content:center;}
+  .modal-overlay.active{display:flex;}
+  .modal{background:var(--paper);border-radius:4px;padding:48px 40px;max-width:440px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.18);position:relative;}
+  .modal-close{position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;color:var(--muted);cursor:pointer;font-family:'Work Sans',sans-serif;}
+  .modal-close:hover{color:var(--ink);}
+  .modal-icon{width:56px;height:56px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Spectral',serif;font-weight:800;font-size:26px;color:var(--gold-bright);}
+  .modal h3{font-family:'Spectral',serif;font-weight:800;font-size:22px;color:var(--ink);margin-bottom:12px;}
+  .modal p{font-family:'Spectral',serif;font-size:16px;line-height:1.6;color:var(--body);margin-bottom:8px;}
+  .modal .signoff{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);margin-top:20px;}
+  @media(max-width:860px){.page-layout{grid-template-columns:1fr;max-width:var(--read);}.sidebar{display:none;}h1.headline{font-size:24px;}h2.section-title{font-size:20px;}}
+</style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="nameplate">
+      <div class="wordmark">Market <b>Pulse</b></div>
+      <div class="tagline">Your Friend in the News</div>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="market_pulse_december16_2026.html" class="live">Market Pulse</a></li>
+        <li><a href="totem_challenge_issue_22.html">The Challenge</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      <li><a href="email_copy.html">Email Copy</a></li>
+      <li><a href="emergency_po.html">Emergency PO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <main>
+      <div class="article-head">
+        <div class="kicker">Market Pulse <span class="dot">&bull;</span> <span class="date">Wednesday, December 16, 2026</span></div>
+        <h1 class="headline">Gas Down 43 Cents This Month. Retail Sales at 8:30 AM ET.</h1>
+      </div>
+
+      <div class="body">
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="quick-read">The Quick Read</h2>
+        <p class="setup lead-first">November core PPI released Tuesday came in at +0.4% month-over-month against the +0.2% forecast - double the expected rate and the first upstream inflation print post-hike, pushing Fed hike odds to 82.7% and sealing the dot plot's two-hike 2027 path. The S&amp;P fell 1.30% to 6,893.46 - its lowest close since April - the Dow fell 1.62% to 47,713.51 and turned negative for 2026 year-to-date for the first time, and the Nasdaq fell 0.87% to 23,106.43. The mechanism: hot core PPI locks in the two-hike 2027 path at a 4.6% median year-end rate, keeps the best 1-year CDs near 5.00%, and reduces the probability that the Fed pauses before the first 2027 hike. That is the whole chain.</p>
+        <p class="setup">November Retail Sales at <b>8:30 AM ET this morning</b> is the week's first consumer-spending test under negative payrolls, 7.23% mortgage rates, and 22%+ card APRs. The question it answers: are consumers still spending at the pace the dot plot's growth assumptions require, or is the -6,000 November payroll print a signal the rate ceiling is biting? Strong above +0.5% month-over-month: validates the two-hike path and firms rates. Soft below 0%: the first spending-level signal that high rates are reducing demand faster than assumed.</p>
+        <p class="setup">Gas at $3.39/gallon - down $0.43 in one month from approximately $3.82 in mid-November - is the emerging household tailwind. At current $83 Brent, the pump-window math points toward $3.10-3.20 by January. Bitcoin at approximately $44,500 continues to consolidate in Extreme Fear. The BOJ meets December 18-19 with a hike to 1.50% widely expected - Friday also brings triple-witching expiration and the lumber tariff deadline.</p>
+        <div class="src"><b>Curated from</b> BLS &middot; Federal Reserve &middot; CME FedWatch &middot; AAA &middot; BOJ</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="week-opens">How Wednesday Opens</h2>
+        <ul class="opens">
+          <li id="open-1"><b>What Retail Sales at 8:30 AM ET reveals about the consumer under pressure.</b> November Retail Sales is the first consumer-spending print under negative payrolls and the December 9 rate hike. Strong above +0.5% month-over-month validates the two-hike 2027 growth assumption; soft below 0% is the first data point showing rate pressure reaching consumer spending directly. The S&amp;P is down 6.1% month-to-date heading into this print. <a class="more" href="#stocks">Stock Market &rarr;</a></li>
+          <li id="open-2"><b>How hot PPI sealed two hikes and what it means for CD savers.</b> Core PPI at +0.4% MoM - double the +0.2% forecast - pushed Fed hike odds to 82.7% and confirmed the dot plot's two-hike 2027 path to a 4.6% median rate. Best 1-year CDs are at 5.00% now. Hot Retail Sales today is the case for waiting; soft is the signal to lock now before banks reflect rate-cut expectations. <a class="more" href="#savings">Savings &amp; CD Rates &rarr;</a></li>
+          <li id="open-3"><b>Why gas at $3.39/gal heads toward $3.20 by January and what that saves.</b> Gas at $3.39/gallon - down from $3.82 one month ago - reflects October-November crude prices. At current $83 Brent, the pump window points toward $3.10-3.20 readings in January. Each $0.20 decline saves a household driving 1,100 miles per month at 30 MPG approximately $7.30 monthly. Oil is recovering Wednesday on a 1.43 million-barrel inventory draw. <a class="more" href="#energy">Energy &amp; Gas Prices &rarr;</a></li>
+          <li id="open-4"><b>What Bitcoin's December ETF outflows and $44,500 consolidation say about the institutional floor.</b> Bitcoin sits at approximately $44,500 after the hot core PPI drove a broader risk-off move Tuesday. December Bitcoin ETF flows have run net-negative month-to-date - $566 million to $804 million in outflows through early December, with small inflows returning around December 7-11. The institutional-floor thesis faces its clearest month-to-date test at this price level. <a class="more" href="#crypto">Crypto &rarr;</a></li>
+          <li id="open-5"><b>Why the BOJ's Friday hike to a 31-year high matters for US rates.</b> The BOJ meets December 18-19 with a hike to 1.50% widely expected - the highest policy rate since 1995 - narrowing the US-Japan rate differential from roughly 290 bps to roughly 275 bps at USD/JPY 161.40. Friday also brings triple-witching expiration and the lumber tariff legal deadline. <a class="more" href="#events">The Week Ahead &rarr;</a></li>
+        </ul>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="stocks">Stock Market</h2>
+        <div class="strip">
+          <div><div class="k">S&amp;P 500</div><div class="v">6,893.46</div><div class="d down">&#9660; &minus;1.30% Dec 15 close</div></div>
+          <div><div class="k">Nasdaq</div><div class="v">23,106.43</div><div class="d down">&#9660; &minus;0.87% Dec 15 close</div></div>
+          <div><div class="k">Dow</div><div class="v">47,713.51</div><div class="d down">&#9660; &minus;1.62% Dec 15 close</div></div>
+        </div>
+        <p class="setup">Hot core PPI drove Tuesday's broad selloff - S&amp;P to its lowest close since April, the Dow's fifth consecutive decline and its first negative 2026 year-to-date reading. The S&amp;P is down <b>6.1% month-to-date</b> and the Dow has surrendered all of its 2026 gains (-0.7% YTD). Retail Sales at 8:30 AM ET this morning is the first macro catalyst to either arrest the December decline or confirm the two-hike path is weighing on growth.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">S&amp;P 500 (Tuesday December 15 close):</span> <span class="num">6,893.46</span> <span class="d down">&#9660; &minus;1.30% &middot; lowest since April &middot; down 6.1% MTD</span><span class="why">Hot core PPI at +0.4% MoM - double the +0.2% forecast - drove the S&amp;P below 6,900 for the first time since April as markets repriced Fed hike probability to 82.7%. Year-to-date the S&amp;P is still slightly positive (+0.7%). The key test Wednesday: if Retail Sales comes in soft, the market may begin pricing a pause before the first 2027 hike, which would reverse some of Tuesday's move. If hot, the two-hike path firms further and 6,900 becomes support rather than a floor.</span></div>
+          <div class="line"><span class="lb">Nasdaq (Tuesday December 15 close):</span> <span class="num">23,106.43</span> <span class="d down">&#9660; &minus;0.87% &middot; now negative for 2026 YTD</span><span class="why">The Nasdaq's Tuesday decline follows Oracle's after-close beat on Monday but could not hold its pre-market gains once PPI printed hot. The Nasdaq's return to negative YTD territory (-0.4%) reflects the rate sensitivity of its growth-heavy composition - higher-for-longer at 4.00-4.25% compresses valuations for companies whose earnings are weighted toward future years. Micron reports Thursday December 17 after close as the week's second major chip earnings test.</span></div>
+          <div class="line"><span class="lb">Dow Jones (Tuesday December 15 close):</span> <span class="num">47,713.51</span> <span class="d down">&#9660; &minus;1.62% &middot; fifth straight decline &middot; now &minus;0.7% YTD</span><span class="why">The Dow's fifth consecutive decline and loss of its 2026 year-to-date gain marks the clearest signal yet that the December 9 hike and hot inflation data are weighing on the index's value-and-cyclical components. Energy and financials led the decline Tuesday. Retail Sales this morning is the first test of whether consumer demand is absorbing or retreating from rate pressure.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>S&amp;P 6,893, Nasdaq back YTD negative, Dow down 1.62% and negative for 2026. The December selloff is 6.1% MTD for the S&amp;P. Retail Sales at 8:30 AM ET this morning is the first macro catalyst to shift the picture or extend the decline.</p></div>
+        <div class="src"><b>Curated from</b> Yahoo Finance &middot; Bloomberg &middot; CNBC &middot; Investing.com</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="rates">Interest Rates</h2>
+        <div class="strip">
+          <div><div class="k">Fed funds</div><div class="v">4.00&ndash;4.25%</div><div class="d up">&#9650; Hiked Dec 9</div></div>
+          <div><div class="k">2-year</div><div class="v">4.6894%</div><div class="d down">&#9660; Slight easing Dec 15</div></div>
+          <div><div class="k">10-year</div><div class="v">4.8392%</div><div class="d flat">&#9644; Nearly flat Dec 15</div></div>
+        </div>
+        <p class="setup">Core PPI at <b>+0.4% month-over-month</b> sealed the dot plot's two-hike 2027 path and lifted Fed hike probability to 82.7% for the next meeting. The 10-year at 4.8392% held nearly flat Tuesday as markets absorbed the PPI print without adding further long-end duration premium - a signal that the market is pricing the two hikes but not adding a third. Wednesday's Retail Sales at 8:30 AM ET is the next data point in the dot plot's validity test.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Fed policy rate (December 9, 2026 decision):</span> <span class="num">4.00&ndash;4.25%</span> <span class="d up">&#9650; +25 bps from 3.75&ndash;4.00% &middot; unanimous 12-0</span><span class="why">The December 9 hike was unanimous - full committee agreement that 3.7% November CPI required continued tightening. Hot core PPI Tuesday confirmed that upstream cost pressures are not dissipating. CME FedWatch lifted the probability of the next 25-bps hike to 82.7%. The dot plot projects two additional hikes in 2027 to a 4.6% median year-end rate. FOMC minutes are due December 30.</span></div>
+          <div class="line"><span class="lb">10-year Treasury (Tuesday December 15 close):</span> <span class="num">4.8392%</span> <span class="d flat">&#9644; nearly flat from prior session</span><span class="why">The 10-year held near 4.84% Tuesday despite the hot PPI print, suggesting the two-hike 2027 path is priced but not elevated further. The 10-year below 4.70% is the threshold for below-7.08% mortgage rates - relief requires pricing a pause or cut after the dot plot's two hikes, which is not the base case. Wednesday's Retail Sales and Thursday's Freddie Mac PMMS complete the week's rate picture.</span></div>
+          <div class="line"><span class="lb">2-year Treasury (Tuesday December 15 close):</span> <span class="num">4.6894%</span> <span class="d down">&#9660; eased slightly from post-PPI peak</span><span class="why">The 2-year at 4.6894% versus the 10-year at 4.8392% holds a +14.8 bps spread - the narrowest since December 2024 and a signal the market is not adding inversion premium. The 2-year's slight easing despite the hot PPI print suggests the market is pricing the two hikes already but not extending beyond them. Soft Retail Sales Wednesday would begin to soften the front end further.</span></div>
+          <div class="line"><span class="lb">November core PPI (BLS, released December 15, 2026):</span> <span class="num">+0.4% month-over-month</span> <span class="d up">&#9650; vs. +0.2% expected &middot; Fed hike odds to 82.7%</span><span class="why">Double the forecast rate and the first upstream inflation print after the December 9 hike. The hot core PPI locks the dot plot's two-hike 2027 path: producer cost pressure carries to consumer prices within 3-6 months, keeping rates elevated and validating the Fed's guidance. The case for waiting on CDs strengthens if Retail Sales today is also strong.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Fed at 4.00-4.25%, hike odds 82.7% for next meeting. 10-year at 4.84%, 2-year at 4.69%. Core PPI at +0.4% MoM sealed the two-hike 2027 path. Wednesday's Retail Sales 8:30 AM ET is the next link in the chain.</p></div>
+        <div class="src"><b>Curated from</b> Federal Reserve &middot; BLS &middot; CME FedWatch &middot; Bloomberg &middot; CNBC</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="savings">Savings &amp; CD Rates</h2>
+        <div class="strip">
+          <div><div class="k">Top 1-yr CD</div><div class="v">5.00%</div><div class="d up">&#9650; Post-hike &middot; two-hike path firms</div></div>
+          <div><div class="k">Top HYSA</div><div class="v">4.40%</div><div class="d up">&#9650; Post-hike lift</div></div>
+          <div><div class="k">Nat'l avg 1-yr CD</div><div class="v">1.81%</div><div class="d flat">FDIC, Dec 2026</div></div>
+        </div>
+        <p class="setup">Best 1-year CDs are at <b>5.00% APY</b> as the two-hike 2027 path firms on hot core PPI. The locking decision turns on today's data: hot Retail Sales at 8:30 AM ET is the case for waiting - two 2027 hikes push CD rates toward 5.25-5.50% by mid-year. Soft Retail Sales is the first growth signal showing rate pressure is working faster than the Fed assumed - which begins to soften the two-hike path and makes 5.00% the defensive lock. The 319-bps gap between the FDIC national average (1.81%) and the best available online rate is the cost of staying with a traditional bank.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Top 1-year CD rate (Wednesday December 16):</span> <span class="num">5.00% APY</span> <span class="d up">&#9650; leading online banks &middot; post-December 9 repricing</span><span class="why">The locking decision after hot core PPI: (1) Hot Retail Sales today - two-hike path firms, wait toward 5.25% by mid-2027. (2) Soft Retail Sales - the first growth signal softening the two-hike path; 5.00% now is the defensive lock before banks reflect lower rate expectations. (3) In-line Retail Sales keeps both options open. Banks reprice within one to three business days of a data surprise. Thursday's Jobless Claims and next week's data complete the picture.</span></div>
+          <div class="line"><span class="lb">Top high-yield savings account rate (December 16):</span> <span class="num">approximately 4.40% APY</span> <span class="d up">&#9650; lifted on December 9 hike</span><span class="why">HYSA rates moved to approximately 4.40% at leading online banks after the December 9 hike. The HYSA's floating nature captures future hikes automatically - with two more 2027 hikes projected, the expected path is toward 4.65-4.90% by end-2027 if the dot plot holds. Hot Retail Sales today would reinforce the case for staying liquid over locking; soft would reduce the advantage of waiting.</span></div>
+          <div class="line"><span class="lb">National average 1-year CD (FDIC, December 2026):</span> <span class="num">1.81% APY</span> <span class="d flat">unchanged</span><span class="why">The 319-bps gap between the FDIC national average and the best available online rate is the cost of staying with a traditional bank. The national average will not fully reflect the December 9 hike repricing until the FDIC's next survey. No saver comparing options today should use the national average as a reference point.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Top 1-yr CDs at 5.00%. Hot Retail Sales today is the case for waiting toward 5.25% under the two-hike path; soft is the defensive lock signal at 5.00%. Thursday's Jobless Claims and next week's data are the next reprice catalysts.</p></div>
+        <div class="src"><b>Curated from</b> Bankrate &middot; NerdWallet &middot; FDIC &middot; Forbright Bank &middot; CME FedWatch</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="energy">Energy &amp; Gas Prices</h2>
+        <div class="strip">
+          <div><div class="k">Brent</div><div class="v">~$83.17</div><div class="d down">&#9660; &minus;1.90% Dec 15 &middot; recovering Dec 16</div></div>
+          <div><div class="k">WTI</div><div class="v">~$76.08</div><div class="d down">&#9660; &minus;1.86% Dec 15</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.39</div><div class="d down">&#9660; Dec 15 &middot; down $0.43 in a month</div></div>
+        </div>
+        <p class="setup">Brent hit four-month lows Tuesday at $83.17 on demand-softening signals from the hot rate data, before beginning to recover Wednesday on a US crude inventory draw of 1.43 million barrels. WTI at $76.08 tracked Brent lower. Gas at $3.39/gallon is down approximately <b>$0.43 from one month ago</b> - with $83 Brent crude now carrying to the pump, the January reading points toward $3.10-3.20, meaningful household relief arriving in the next four to six weeks.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Brent crude (Tuesday December 15 close):</span> <span class="num">$83.17/barrel</span> <span class="d down">&#9660; &minus;$1.61 (-1.90%) &middot; four-month low</span><span class="why">Brent hit a four-month low Tuesday as hot PPI reinforced the high-rate outlook, increasing demand-softening risk in the medium term. Wednesday's inventory draw of 1.43 million barrels provided an intraday recovery toward $83.40-83.90. The demand picture this week is shaped by Retail Sales at 8:30 AM ET this morning - a soft print would add further downward pressure on crude; a strong print would support the demand floor.</span></div>
+          <div class="line"><span class="lb">WTI crude (Tuesday December 15 close):</span> <span class="num">$76.08/barrel</span> <span class="d down">&#9660; &minus;$1.44 (-1.86%) &middot; tracking Brent</span><span class="why">WTI at $76.08 maintains the Brent-WTI spread near $7, consistent with recent weeks. At $76 WTI, US refiner margins on the December pump window remain positive. The pump window for current crude levels carries to retail in mid-to-late December - the $83 Brent reading today arrives at the pump around December 20-28.</span></div>
+          <div class="line"><span class="lb">AAA national gas average (December 15, 2026):</span> <span class="num">$3.39/gallon</span> <span class="d down">&#9660; down $0.43 from one month ago &middot; January relief ahead</span><span class="why">The $3.39 December 15 reading reflects crude prices from approximately November 20-27, before December's oil pullback. At current $83 Brent, the pump-window math points toward $3.10-3.20 gas readings in late December and early January. Each $0.20 decline saves a household driving 1,100 miles per month at 30 MPG approximately $7.30 monthly - a January reading of $3.20 represents approximately $7.00 per month in household relief compared to the $3.90 November high.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Brent at $83.17 - a four-month low - recovering Wednesday on a 1.43 million-barrel inventory draw. Gas at $3.39 and heading toward $3.10-3.20 by January as lower crude carries to the pump. Retail Sales at 8:30 AM ET this morning is the demand-side variable that moves the energy picture this week.</p></div>
+        <div class="src"><b>Curated from</b> AAA &middot; Reuters &middot; CNBC &middot; Bloomberg &middot; EIA</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="commodities">Commodities</h2>
+        <div class="strip">
+          <div><div class="k">Gold</div><div class="v">~$3,693</div><div class="d down">&#9660; &minus;0.7% Dec 15 on hot PPI</div></div>
+          <div><div class="k">Silver</div><div class="v">~$42.46</div><div class="d down">&#9660; Soft on rate pressure</div></div>
+          <div><div class="k">Copper</div><div class="v">~$5.18/lb</div><div class="d down">&#9660; &minus;1.0% Dec 15</div></div>
+        </div>
+        <p class="setup">Gold sold off to approximately <b>$3,693</b> Tuesday after hot core PPI strengthened the dollar - the rate-tightening signal is gold's most direct near-term headwind. Silver eased to approximately $42.46. Copper fell approximately 1.0% to $5.18/lb on Wednesday, trading near a one-year low as the two-hike rate outlook applies downward pressure on industrial demand projections. Wednesday's Retail Sales at 8:30 AM ET determines whether the dollar-strengthening path continues or pauses.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Gold / oz (Tuesday December 15):</span> <span class="num">approximately $3,693</span> <span class="d down">&#9660; sold off on hot core PPI &middot; dollar-strengthening</span><span class="why">Gold's pullback from recent highs reflects the hot core PPI strengthening the dollar index - when rate-hike probability rises to 82.7%, the dollar firms and gold faces headwinds. The longer-term rate path remains gold's dominant driver. A soft Retail Sales print Wednesday that softens the two-hike path would reduce dollar strength and provide near-term support; a hot print adds further pressure toward $3,650-3,660.</span></div>
+          <div class="line"><span class="lb">Silver / oz (Tuesday December 15):</span> <span class="num">approximately $42.46</span> <span class="d down">&#9660; from prior session</span><span class="why">Silver's decline tracks gold lower on the rate-tightening signal. The industrial metal component of silver's demand - grid investment, solar installation - remains a support floor. The rate headwind from the dot plot is the shared pressure across all three metals. Wednesday's Retail Sales determines whether dollar strength accelerates or eases.</span></div>
+          <div class="line"><span class="lb">Copper (Tuesday December 15):</span> <span class="num">approximately $5.18/lb</span> <span class="d down">&#9660; &minus;1.04% &middot; near one-year low</span><span class="why">Copper near a one-year low at $5.18 reflects a compression of AI-infrastructure spending projections under the sustained 4.00-4.25% rate environment. Data-center construction, grid investment, and EV infrastructure continue to absorb supply, but the pace-of-build assumption is being repriced. At $5.18, copper still reflects the AI technology buildout proceeding - just at a slower assumed pace than the September peak.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gold near $3,693 as hot PPI strengthened the dollar. Silver at $42.46, copper near a one-year low at $5.18. Wednesday's Retail Sales at 8:30 AM ET moves the dollar - which moves all three metals in the near term.</p></div>
+        <div class="src"><b>Curated from</b> Kitco &middot; Trading Economics &middot; LME &middot; CNBC &middot; Bloomberg</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crops">Crop Weather</h2>
+        <div class="strip">
+          <div><div class="k">Winter Wheat G/E</div><div class="v">57%</div><div class="d flat">Nov 29 final &middot; +9 pts vs. yr ago</div></div>
+          <div><div class="k">Soybeans G/E</div><div class="v">58%</div><div class="d flat">Season final, Nov 29</div></div>
+          <div><div class="k">Next WASDE</div><div class="v">Jan 2027</div><div class="d flat">Season complete</div></div>
+        </div>
+        <p class="setup">USDA weekly crop progress reports are suspended for winter. The final crop progress report for 2026 ran November 29. Winter wheat closed at 57% good-to-excellent - up 3 points from the prior week and 9 points above a year ago - with planting complete and emergence at 91%. The 2026 corn and soybean harvests are complete: corn at 57% G/E season final, soybeans at 58%. No crop progress data is released until spring 2027. The next relevant event is the January 2027 WASDE - the first production estimate using the full 2026 harvest dataset.</p>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>2026 season complete. Winter wheat 57% G/E as of November 29 - 9 points above year-ago. Corn and soybean harvests final. Next crop-data catalyst is the January 2027 WASDE.</p></div>
+        <div class="src"><b>Curated from</b> USDA NASS &middot; Farm Progress &middot; RFDTV &middot; USDA WASDE December 10</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="realestate">Real Estate</h2>
+        <div class="strip">
+          <div><div class="k">30-yr (Freddie Mac)</div><div class="v">7.23%</div><div class="d up">&#9650; 12th week above 7%</div></div>
+          <div><div class="k">10-year</div><div class="v">4.8392%</div><div class="d flat">&#9644; Nearly flat Dec 15</div></div>
+          <div><div class="k">Lumber tariff</div><div class="v">34.75%</div><div class="d flat">Dec 18 deadline &middot; 2 days away</div></div>
+        </div>
+        <p class="setup">Freddie Mac's December 10 PMMS printed at <b>7.23%</b> - the 12th consecutive week above 7%, with the next survey Thursday December 17 capturing this week's 10-year moves and Tuesday's core PPI response. Relief to below-7.08% mortgage rates requires the 10-year below 4.70%, not the base case. The lumber tariff legal challenge deadline lands Friday December 18 - two days away - settling whether construction costs are locked at 34.75% through 2027 or whether year-end deal talks become possible.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Freddie Mac PMMS (December 10, 2026):</span> <span class="num">7.23%</span> <span class="d up">&#9650; from 7.21% Dec 3 &middot; 12th consecutive week above 7%</span><span class="why">The 12th consecutive week above 7% confirms the mortgage rate ceiling requires more than a soft PPI - relief needs the 10-year below 4.70%, which requires the market to price a pause or cut after the dot plot's two 2027 hikes. Each 10 bps reduction in the 30-year lowers a $400,000 mortgage's monthly cost by approximately $27. Thursday's PMMS December 17 captures this week's trading and core PPI response.</span></div>
+          <div class="line"><span class="lb">10-year Treasury (Tuesday December 15 close):</span> <span class="num">4.8392%</span> <span class="d flat">&#9644; nearly flat &middot; relief requires 4.70%</span><span class="why">The 10-year held near 4.84% despite the hot core PPI, suggesting the two-hike 2027 path is fully priced. Relief to sub-7.08% mortgage rates requires the 10-year to drop below 4.70% - pricing the first rate cut after the dot plot's two hikes. A soft Retail Sales print Wednesday begins opening that path in the forward market.</span></div>
+          <div class="line"><span class="lb">Canada lumber tariff (deadline Friday December 18):</span> <span class="num">34.75% combined</span> <span class="d flat">10% Section 232 + 24.75% AD/CVD &middot; legal deadline 2 days away</span><span class="why">The lumber tariff legal challenge deadline Friday December 18 is the pivotal construction-cost event of the week. A filed challenge extends the 34.75% combined tariff through legal review into 2027; no challenge opens year-end deal talks with potential early-2027 resolution. At 34.75%, the tariff has added approximately $7,000-$12,000 to median new single-family home construction costs. The same Friday brings triple-witching expiration and the BOJ's expected hike decision.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Mortgage rates at 7.23% - 12 consecutive weeks above 7%. Next PMMS December 17. Lumber tariff legal deadline Friday December 18 settles 2027 construction cost projections. Relief to sub-7% mortgage rates requires the 10-year below 4.70%, not the base case.</p></div>
+        <div class="src"><b>Curated from</b> Freddie Mac &middot; NAHB &middot; The Mortgage Reports &middot; CNBC &middot; U.S. Lumber Coalition</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="household">Household Finance</h2>
+        <div class="strip">
+          <div><div class="k">Initial claims (Dec 5 wk)</div><div class="v">193,000</div><div class="d up">&#9650; +12K from prior week</div></div>
+          <div><div class="k">Card delinquency 90+</div><div class="v">6.87%</div><div class="d down">&#9660; Q3 2026, slight easing</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.39</div><div class="d down">&#9660; Dec 15 &middot; down $0.43/mo</div></div>
+        </div>
+        <p class="setup">Initial jobless claims for the week ending December 5 rose 12,000 to 193,000 - the first meaningful uptick since the November -6,000 payrolls print, suggesting the labor market is not collapsing but is cooling at the margin. November Retail Sales at <b>8:30 AM ET this morning</b> is the first spending read under negative payrolls and the December 9 hike. Card delinquency at 6.87% (Q3 NY Fed) eased slightly from Q2's 6.97% but total balances hit a record $1.29 trillion. Gas at $3.39 is the household tailwind - heading toward $3.20 by January.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Initial jobless claims (week ending December 5, BLS):</span> <span class="num">193,000</span> <span class="d up">&#9650; +12,000 from prior week &middot; four-week avg 191,750</span><span class="why">The 193,000 reading is a modest uptick from the prior week's 181,000 - still historically low but the first directional signal consistent with the November -6,000 payroll print. Four-week average at 191,750 remains below the 200,000 threshold that marks a deteriorating labor market. Next initial claims release is Thursday December 17 at 8:30 AM ET, covering the week ending December 12 and capturing any post-hike hiring effect.</span></div>
+          <div class="line"><span class="lb">Credit card delinquencies 90+ days (NY Fed, Q3 2026):</span> <span class="num">6.87% annualized</span> <span class="d down">&#9660; from 6.97% Q2 &middot; total balances record $1.29 trillion</span><span class="why">Serious delinquency ticked down slightly in Q3 - from 6.97% to 6.87% - but remains near multi-year highs. Total card balances hit a record $1.29 trillion in Q3. The slight Q3 improvement occurred before December's hike to 4.00-4.25%, which will push average card APRs (currently 22%+) higher in Q4 2026 and Q1 2027 as the two-hike 2027 path extends the high-rate period.</span></div>
+          <div class="line"><span class="lb">Gas prices (AAA, December 15):</span> <span class="num">$3.39/gallon</span> <span class="d down">&#9660; down $0.43 from one month ago &middot; January relief ahead</span><span class="why">The $3.39 reading - down from approximately $3.82 one month ago - reflects crude prices from late November. At current $83 Brent, the pump window points toward $3.10-3.20 readings in late December and early January. A January reading of $3.20 represents approximately $7.00 per month in household relief compared to November-December levels of $3.70-$3.90.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Initial claims rose to 193,000 - modest uptick but still historically low. Card delinquency edged down in Q3 but total balances hit $1.29 trillion. Gas at $3.39, heading toward $3.20 by January. November Retail Sales today at 8:30 AM ET settles whether the consumer is absorbing or retreating.</p></div>
+        <div class="src"><b>Curated from</b> BLS &middot; NY Fed &middot; AAA &middot; CNBC &middot; Axios</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crypto">Crypto</h2>
+        <div class="strip">
+          <div><div class="k">Bitcoin</div><div class="v">~$44,500</div><div class="d down">&#9660; Dec MTD outflows ~$570M</div></div>
+          <div><div class="k">Ethereum</div><div class="v">~$1,380</div><div class="d down">&#9660; &minus;5% 24h</div></div>
+          <div><div class="k">XRP</div><div class="v">~$0.74</div><div class="d down">&#9660; Consolidating</div></div>
+        </div>
+        <p class="setup">Bitcoin at approximately <b>$44,500</b> continues to consolidate following Tuesday's hot PPI-driven risk-off. December Bitcoin ETF flows have run net-negative month-to-date - approximately $566 million to $804 million in outflows through early December, with small inflows of approximately $42 million returning around December 7-11. Ethereum at approximately $1,380 and XRP at approximately $0.74 track the broader risk-off. The institutional-floor thesis - which held Bitcoin above $47,000 on Monday - faces its clearest month-to-date test at this price level.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Bitcoin (BTC, December 15-16):</span> <span class="num">approximately $44,500</span> <span class="d down">&#9660; under pressure from hot PPI and risk-off</span><span class="why">Bitcoin's consolidation near $44,500 follows a week that began above $47,000 before hot core PPI and broader risk-off drove the decline. The Fear &amp; Greed Index remains in Extreme Fear territory. December Bitcoin ETF flows are net-negative month-to-date ($566M-$804M in outflows), with a brief inflow week of approximately $42 million around December 7-11. Whether the institutional-bid floor holds at $44,000-$45,000 depends on whether rate expectations stabilize after Retail Sales this morning.</span></div>
+          <div class="line"><span class="lb">Bitcoin ETF flows (December MTD through December 11):</span> <span class="num">net outflows approximately $566&ndash;$804 million</span> <span class="d down">&#9660; with partial recovery week of +$42M around Dec 7&ndash;11</span><span class="why">December began with $1.13 billion in outflows December 1-4, then small inflows returned around December 7-11. The month-to-date net outflow reflects institutional repositioning under higher-for-longer rate conditions. The two-hike 2027 path confirmed by hot core PPI is the shared macro driver for crypto and equity risk-off. Retail Sales Wednesday is the next sentiment catalyst.</span></div>
+          <div class="line"><span class="lb">Ethereum (ETH, December 15-16):</span> <span class="num">approximately $1,380</span> <span class="d down">&#9660; &minus;5% over 24 hours</span><span class="why">ETH's decline parallels Bitcoin's but with steeper percentage loss, reflecting its dual headwinds: the CLARITY Act's unresolved commodity/security legal status adds regulatory uncertainty on top of the shared rate and risk-off pressure. No new CLARITY Act legislative catalyst on the near-term calendar before the new Congress session in January 2027.</span></div>
+          <div class="line"><span class="lb">XRP (December 15-16):</span> <span class="num">approximately $0.74</span> <span class="d down">&#9660; from $0.78 Monday</span><span class="why">XRP's pullback from $0.78 Monday to approximately $0.74 tracks the broader crypto risk-off. Combined XRP ETF net assets are approximately $857 million with cumulative inflows near $1.44 billion. No new CLARITY Act or Ripple escrow unlock developments. The next legislative catalyst requires a new Congress session introduction of a digital-asset framework bill in January 2027.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Bitcoin at $44,500 with December ETF flows running net-negative MTD. The institutional-floor thesis faces its clearest month-to-date test. ETH at $1,380, XRP at $0.74. Retail Sales at 8:30 AM ET this morning is the shared macro driver for crypto risk-off resolution.</p></div>
+        <div class="src"><b>Curated from</b> CoinGlass &middot; Farside Investors &middot; CoinDesk &middot; Alternative.me &middot; Benzinga</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="world">Around the World</h2>
+        <div class="strip">
+          <div><div class="k">Nikkei 225</div><div class="v">58,198.21</div><div class="d down">&#9660; &minus;0.83% Dec 15 close</div></div>
+          <div><div class="k">Hang Seng</div><div class="v">~22,332</div><div class="d down">&#9660; Dec 14 close</div></div>
+          <div><div class="k">Yen / Dollar</div><div class="v">~161.40</div><div class="d up">&#9650; Near intervention watch</div></div>
+        </div>
+        <p class="setup">The Nikkei fell 0.83% Tuesday to 58,198 as global rate pressure compounded China's demand softness. <b>USD/JPY at 161.40</b> holds near the Finance Minister's verbal intervention threshold as the BOJ's December 18-19 meeting approaches with a hike to 1.50% widely expected - the highest policy rate since 1995. The ECB is expected to hike to 2.75% Thursday December 17, widening the US-EU rate differential and adding a dollar-strengthening pulse before Friday's BOJ decision.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Japan / Nikkei 225 (Tuesday December 15 close):</span> <span class="num">58,198.21</span> <span class="d down">&#9660; &minus;0.83% from Monday's 58,683.56</span><span class="why">The Nikkei's Tuesday decline reflects the global rate-tightening signal from hot US core PPI, compounded by China's weak November retail sales (+0.5% vs. +0.7% forecast). The BOJ meets December 18-19 with a hike to 1.50% widely expected. A hike would narrow the US-Japan differential at USD/JPY 161.40 and reduce the yen pressure weighing on export-sector valuations. Finance Minister Katayama has issued verbal intervention warnings in the 160-162 range.</span></div>
+          <div class="line"><span class="lb">China / Hang Seng (December 14 close, most recent available):</span> <span class="num">approximately 22,332</span> <span class="d down">&#9660; under pressure from rate and demand concerns</span><span class="why">The Hang Seng remains under pressure from China's November retail sales miss (+0.5% vs. +0.7% forecast) - the second consecutive miss and a signal that domestic consumption is not absorbing global rate pressure. The financials-and-property-heavy Hang Seng amplifies any consumer-spending softness. Hong Kong's dollar peg means local monetary conditions track the Fed rate directly.</span></div>
+          <div class="line"><span class="lb">Japan / USD-JPY (December 15 reading):</span> <span class="num">approximately 161.40 yen per dollar</span> <span class="d up">&#9650; near intervention threshold</span><span class="why">At USD/JPY 161.40, the yen sits near levels where Japanese officials have signaled intervention risk. The BOJ hike to 1.50% December 18-19 would narrow the US-Japan differential from roughly 290 bps to roughly 275 bps - insufficient to fundamentally reprice the cross but enough to reduce directional momentum. Physical intervention historically follows if the yen approaches 162-165.</span></div>
+          <div class="line"><span class="lb">ECB (Thursday December 17, 2026):</span> <span class="num">expected +25 bps to 2.75% from 2.50%</span> <span class="d up">&#9650; widely anticipated</span><span class="why">The ECB's Thursday hike to 2.75% is widely priced. Fed at 4.25% and ECB at 2.75% widens the US-EU rate differential - dollar-strengthening, yen-weakening, commodity-bearish. The ECB decision lands one day before the BOJ's Friday hike, creating a brief window where both differential pairs are in motion simultaneously.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Nikkei down 0.83%, Hang Seng under pressure from China's retail sales miss. USD/JPY at 161.40 near intervention threshold ahead of BOJ December 18-19. ECB Thursday expected at 2.75% adds a dollar-strengthening pulse before Friday's BOJ decision at a potential 31-year high.</p></div>
+        <div class="src"><b>Curated from</b> BOJ &middot; Yahoo Finance &middot; FXStreet &middot; CNBC &middot; Bloomberg &middot; Saxo Bank</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="events">The Week Ahead</h2>
+        <div class="strip">
+          <div><div class="k">Retail Sales (today)</div><div class="v">8:30 AM ET</div><div class="d flat">Wed, Dec 16 &middot; consumer test</div></div>
+          <div><div class="k">Claims &amp; ECB</div><div class="v">Thu, Dec 17</div><div class="d flat">8:30 AM ET &middot; Micron after close</div></div>
+          <div><div class="k">BOJ &amp; Triple-witching</div><div class="v">Fri, Dec 18</div><div class="d flat">Lumber deadline same day</div></div>
+        </div>
+        <p class="setup">Three sessions remain to settle four questions: whether consumers are spending under negative payrolls (Retail Sales today at 8:30 AM ET), whether the ECB hikes as expected Thursday and widens the dollar differential, whether Micron confirms chip earnings at 4.25% rates Thursday after close, and whether the BOJ delivers its <b>31-year high</b> rate Friday and closes the yen depreciation window. Triple-witching and the lumber tariff deadline converge on the same Friday December 18.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Today December 16: Retail Sales at 8:30 AM ET:</span> <span class="d flat">November consumer spending &middot; Census Bureau &middot; first read under negative payrolls</span><span class="why">November Retail Sales is the first spending read under -6,000 payrolls and the December 9 rate hike. Strong above +0.5% month-over-month: validates the two-hike 2027 path, keeps the case for waiting on CDs. Soft below 0%: the first spending-level signal showing high rates are reducing demand faster than assumed - begins to soften the two-hike path and makes 5.00% the defensive CD lock. Industrial Production at 9:15 AM ET is the second release today.</span></div>
+          <div class="line"><span class="lb">Thursday December 17: Jobless Claims + ECB + Freddie Mac PMMS + Micron after close:</span> <span class="d flat">Claims 8:30 AM ET &middot; ECB decision &middot; PMMS captures week's 10-yr trading &middot; Micron Q1 FY2027</span><span class="why">Initial jobless claims Thursday captures the December 12 week - the first full week under the December 9 hike. The ECB's expected hike to 2.75% is dollar-strengthening if confirmed. The Freddie Mac PMMS Thursday captures this week's 10-year trading and core PPI response - a soft Retail Sales that pushes the 10-year toward 4.75% would show in Thursday's mortgage rate reading. Micron's Q1 FY2027 earnings after close are the week's second major chip test after Oracle's beat.</span></div>
+          <div class="line"><span class="lb">Friday December 18: BOJ meeting closes + triple-witching + lumber tariff deadline + Michigan Sentiment:</span> <span class="d flat">BOJ hike to 1.50% expected &middot; Dec 18 options expiration &middot; tariff filing deadline &middot; Michigan Sentiment 10:00 AM ET</span><span class="why">The BOJ's December 18-19 meeting concludes Friday with a hike to 1.50% widely expected - the highest policy rate since 1995, narrowing the US-Japan differential at USD/JPY 161.40. Triple-witching expiration amplifies whatever the week's data creates in directional pressure. The lumber tariff legal challenge deadline lands the same day: a filed challenge extends the 34.75% tariff through legal review into 2027; no challenge opens year-end deal talks. Michigan Consumer Sentiment for December rounds out the week's consumer-condition picture.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Retail Sales at 8:30 AM ET today is the week's most consequential print. Claims and ECB Thursday, then Friday's triple-witching, lumber deadline, and BOJ decision. Three sessions to answer four questions - the week that tests whether the dot plot's two-hike 2027 path holds against slowing consumer data.</p></div>
+        <div class="src"><b>Curated from</b> Federal Reserve &middot; BLS &middot; BOJ &middot; ECB &middot; Freddie Mac &middot; U.S. Lumber Coalition &middot; Micron Technology</div>
+        </div>
+
+        <div class="disclaimer">
+          <p>This material is provided for informational purposes only and does not constitute legal, tax, securities, lending, investment, or financial advice. Participation in commercial transactions involves risk, including possible loss of capital. Historical performance does not guarantee future outcomes.</p>
+          <p class="asof">Figures reflect the latest readings available as of Wednesday, December 16, 2026, before the US market open. Sources are listed at the end of each section.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="toc-title" style="color:var(--gold);">Sections</div>
+      <ul class="toc">
+        <li><a href="#quick-read"><span class="dot"></span>The Quick Read</a></li>
+        <li><a href="#week-opens"><span class="dot"></span>How Wednesday Opens</a></li>
+        <li><a href="#stocks"><span class="dot"></span>Stock Market</a></li>
+        <li><a href="#rates"><span class="dot"></span>Interest Rates</a></li>
+        <li><a href="#savings"><span class="dot"></span>Savings &amp; CD Rates</a></li>
+        <li><a href="#energy"><span class="dot"></span>Energy &amp; Gas Prices</a></li>
+        <li><a href="#commodities"><span class="dot"></span>Commodities</a></li>
+        <li><a href="#crops"><span class="dot"></span>Crop Weather</a></li>
+        <li><a href="#realestate"><span class="dot"></span>Real Estate</a></li>
+        <li><a href="#household"><span class="dot"></span>Household Finance</a></li>
+        <li><a href="#crypto"><span class="dot"></span>Crypto</a></li>
+        <li><a href="#world"><span class="dot"></span>Around the World</a></li>
+        <li><a href="#events"><span class="dot"></span>The Week Ahead</a></li>
+      </ul>
+      <div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--line);">
+        <div class="toc-title" style="color:var(--gold);">Archive</div>
+        <ul class="toc">
+          <li><a href="market_pulse_december15_2026.html">December 15, 2026</a></li>
+          <li><a href="market_pulse_december14_2026.html">December 14, 2026</a></li>
+          <li><a href="market_pulse_december13_2026.html">December 13, 2026</a></li>
+          <li><a href="market_pulse_december12_2026.html">December 12, 2026</a></li>
+          <li><a href="market_pulse_december11_2026.html">December 11, 2026</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;">
+    <div class="subscribe">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>The latest market data, analysis, and member resources, delivered weekly.</p>
+      <div class="subscribe-form" id="subscribe-form">
+        <input type="email" id="subscribe-email" placeholder="Email address" required>
+        <button type="button" id="subscribe-btn">Subscribe</button>
+      </div>
+      <div id="subscribe-msg" style="display:none;font-family:'Work Sans',sans-serif;font-size:14px;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="thank-you-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-icon">T</div>
+      <h3>Thank You for Signing Up</h3>
+      <p>We're looking forward to being a friend for you in this space.</p>
+      <div class="signoff">Totem Founders</div>
+    </div>
+  </div>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="fm">The Totem <b>Challenge</b> &amp; Market <b>Pulse</b></div>
+      <div class="legal">A publication of Totem LC Group. This material is provided for informational purposes only and does not constitute legal, tax, lending, securities, investment, or financial advice.<br><a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">totemlcg.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('subscribe-btn').addEventListener('click', function(){
+      var email = document.getElementById('subscribe-email').value.trim();
+      var msg = document.getElementById('subscribe-msg');
+      var btn = this;
+      if(!email || email.indexOf('@') === -1){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Please enter a valid email address.';return;}
+      btn.textContent='Sending...';btn.disabled=true;
+      fetch('https://script.google.com/macros/s/AKfycbxK45S5f1ersHGXZ24ihfnILuo7Os_Ylv9XPudPpjhN-n9Y5sohhHgSLKvy_UR-PVoD/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email})}).then(function(){document.getElementById('subscribe-email').value='';btn.textContent='Subscribed';document.getElementById('thank-you-modal').classList.add('active');}).catch(function(){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Something went wrong. Please try again.';btn.textContent='Subscribe';btn.disabled=false;});
+    });
+    document.getElementById('modal-close').addEventListener('click',function(){document.getElementById('thank-you-modal').classList.remove('active');});
+    document.getElementById('thank-you-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('active');});
+    document.querySelectorAll('h2.section-title[id]').forEach(function(el){
+      var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var dot=document.querySelector('.toc a[href="#'+el.id+'"] .dot');if(dot){dot.style.opacity='0';dot.style.transform='scale(0)';}}});},{rootMargin:'-20% 0px -60% 0px'});
+      obs.observe(el);
+    });
+  </script>
+</body>
+</html>
