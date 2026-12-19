@@ -2,7 +2,7 @@
 title: Totem Market Pulse - Standing Memory
 vault_path: ~/Vaults/BOLT/20_Businesses/Totem/MEMORY.md
 owner: JJ Gilmore
-updated: 2026-09-02
+updated: 2026-11-29
 source_of_truth: CLAUDE.md in navajosouljah/totem-newsletter-site (this note mirrors it)
 tags: [totem, market-pulse, newsletter, standing-decisions]
 ---
@@ -53,6 +53,9 @@ Article ends with exactly two paragraphs: the General Disclaimer word for word, 
 ### 10. Preflight and one-command live deploy (2026-11-15)
 `docs/skills/preflight.py` checks every build against the locked rules before the editorial push; 11 of the 14 editions before it broke at least one (email bullets not matching the article's How [Day] Opens leads was the most common). If it still fails at 5:45 AM MT, deploy anyway and list the fails in the notification. `docs/skills/deploy_live.sh` runs all of Phase 2, restores the editorial links even on failure, and verifies the live page; Phase 2 is done only on `LIVE OK`. Tested with a real production deploy on Nov 15; live pages were byte-identical before and after.
 
+### 11. Deploy allow-list (2026-11-29)
+`.vercelignore` is an allow-list: both sites receive only the root `*.html` pages, `images/` and `logo.png`. Before it, every tracked file (`CLAUDE.md`, `docs/`, `scripts/`, this note) was served on both sites. A new kind of site file (stylesheet, favicon, fonts folder, `vercel.json`) returns 404 until a `!` line is added for it. Directory names take no trailing slash there. Never delete or loosen the file.
+
 ## Open items
 - **Mailchimp fragment links.** The five bullets link to `#open-1..5` on one URL. Confirm on the first send whether Mailchimp counts them as five tracked links or one, so the 2.0% click baseline stays comparable.
 - **Subject-line A/B.** Run the opportunity subject against the second option on each send for two weeks; ten sends decide it with data.
@@ -69,6 +72,7 @@ Article ends with exactly two paragraphs: the General Disclaimer word for word, 
 | Supporting-files script | `docs/skills/update_supporting_files.py` |
 | Pre-push check | `docs/skills/preflight.py` |
 | Live deploy | `docs/skills/deploy_live.sh` |
+| What the sites are allowed to serve | `.vercelignore` |
 | Morning routine steps | `docs/skills/morning-market-pulse.md` |
 | Email copy for Mailchimp | `email_copy.html` on editorial |
 

@@ -86,6 +86,14 @@ Always verify the aliased URL in the deploy output reads `totem-challenge-previe
 
 **Why all files, not just today's article:** Every page on the site (index, archive, all articles, all challenge issues) shares the same nav. Stripping only the new article leaves Email Copy and Emergency PO visible to readers on every other page.
 
+### Deploy allow-list (added 2026-11-29)
+
+`.vercelignore` at the repo root is an allow-list. Both sites receive only the root `*.html` pages, `images/` and `logo.png`. Everything else in the repo (this file, `docs/`, `scripts/`, `scratchpad/`) is not uploaded and returns 404. Before it existed, every tracked file was served on both sites, and a local `.env` or `scripts/email_data.json` would have been uploaded by the live deploy.
+
+- New pages and new files under `images/` need no change.
+- A new kind of site file (a stylesheet, a favicon, a fonts folder, `vercel.json`) returns 404 until a `!` line for it is added to `.vercelignore`. Directory names take no trailing slash there (`!/images`, not `!/images/`).
+- Never delete or loosen `.vercelignore`. The scripts in `docs/skills/` and `scripts/` run from the checkout, not from the deployed site, so they do not need to be deployed.
+
 ## Market Pulse Article Format v2 (locked 2026-09-02 - JJ approved after a full live-data run)
 
 **This is the article template. Every morning run builds the page this way. No exceptions, no reverting to the pre-September-2 format.** The newest article file is the template; copy its full `<style>` block (the `.sec-v2` rules are the format) and its section markup exactly. The September 2, 2026 article is the reference implementation.
