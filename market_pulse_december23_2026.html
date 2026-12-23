@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Pulse - December 23, 2026 - Totem LC Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#032165; --blue:#1a3a8f; --gold:#b8860b; --gold-bright:#fcb900;
+    --ink:#16181d; --body:#26292f; --muted:#6b7280; --faint:#9aa0a8;
+    --line:#e4e6ea; --paper:#ffffff; --wash:#f7f8fa;
+    --read:700px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;}
+  body{
+    background:var(--paper); color:var(--body);
+    font-family:'Spectral',Georgia,'Times New Roman',serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .sans{font-family:'Work Sans',Arial,Helvetica,sans-serif;}
+  .top{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);}
+  .nameplate{max-width:1100px;margin:0 auto;padding:14px 24px 10px;text-align:center;height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .nameplate .wordmark{font-family:'Spectral',serif;font-weight:800;font-size:38px;letter-spacing:-0.01em;color:var(--ink);line-height:1;}
+  .nameplate .wordmark b{color:var(--navy);}
+  .nameplate .tagline{font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.34em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .nav{border-top:1px solid var(--line);}
+  .nav ul{max-width:1100px;margin:0 auto;padding:0 24px;list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:26px;}
+  .nav li a{display:block;padding:10px 0;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;}
+  .nav li a:hover{color:var(--navy);border-bottom-color:var(--gold);}
+  .nav li a.live{color:var(--navy);border-bottom-color:var(--navy);}
+  .page-layout{max-width:1000px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--read) 1fr;gap:40px;align-items:start;}
+  .article-head{padding:28px 0 0;text-align:center;}
+  .body{padding-top:0;}
+  .body > .sec-v2:first-child h2.section-title{margin-top:0;}
+  h1.headline{text-wrap:balance;}
+  .kicker{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--navy);margin-bottom:14px;}
+  .kicker .dot{color:var(--gold);margin:0 6px;}
+  .kicker .date{color:var(--muted);font-weight:600;}
+  h1.headline{font-family:'Spectral',serif;font-weight:800;font-size:clamp(34px,4.6vw,46px);line-height:1.08;letter-spacing:-0.02em;color:var(--ink);margin:56px 0 0;}
+  .dek{font-family:'Spectral',serif;font-weight:400;font-size:18px;line-height:1.5;color:#3b4048;margin-bottom:0;}
+  .sidebar{position:sticky;top:120px;padding-top:32px;}
+  .toc-title{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .toc{list-style:none;padding:0;margin:0;}
+  .toc li{margin-bottom:6px;}
+  .toc li a{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4;display:block;padding:3px 0;border-left:2px solid transparent;padding-left:10px;transition:color 0.15s, border-color 0.15s;}
+  .toc li a:hover{color:var(--navy);border-left-color:var(--gold);}
+  .toc li a .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3478F6;margin-right:6px;vertical-align:middle;transition:opacity 0.3s,transform 0.3s;}
+  .body{padding:24px 0 8px;}
+  .body p{margin:0 0 18px;color:var(--body);font-size:18px;line-height:1.6;}
+  .body p.lead-first::first-letter{float:left;font-family:'Spectral',serif;font-weight:800;color:var(--navy);font-size:60px;line-height:0.74;padding:8px 10px 0 0;}
+  h2.section-title{font-family:'Spectral',serif;font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-0.01em;color:var(--ink);margin:26px 0 6px;padding-top:20px;border-top:1px solid var(--line);}
+  .section-intro{font-family:'Spectral',serif;font-style:italic;font-size:15px;line-height:1.5;color:var(--muted);margin-bottom:12px;}
+  .data-line{margin-bottom:6px;font-size:16px;line-height:1.5;font-family:'Spectral',serif;}
+  .data-label{font-weight:700;color:var(--ink);}
+  .up-green{color:#2d6a4f;font-weight:600;}
+  .down-green{color:#2d6a4f;font-weight:600;}
+  .up-red{color:#9b2c2c;font-weight:600;}
+  .down-red{color:#9b2c2c;font-weight:600;}
+  .flat{color:var(--muted);font-weight:600;}
+  .bottom-line-label{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-top:14px;margin-bottom:6px;}
+  .bottom-line-list{list-style:none;padding:0;margin:0 0 8px;}
+  .bottom-line-list li{padding-left:18px;position:relative;margin-bottom:7px;font-size:16px;line-height:1.55;color:var(--body);}
+  .bottom-line-list li::before{content:"\2022";position:absolute;left:0;color:var(--gold);font-weight:700;}
+  .bullet-list{list-style:none;padding:0;margin:0;}
+  .bullet-list li{padding-left:18px;position:relative;margin-bottom:8px;font-size:16px;line-height:1.55;}
+  .bullet-list li::before{content:"\2022";position:absolute;left:0;color:var(--navy);font-weight:700;}
+  /* ---- v2 section treatment ---- */
+  .sec-v2 h2.section-title{font-family:'Work Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-0.015em;line-height:1.15;margin-bottom:14px;}
+  .sec-v2 .strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px;}
+  .sec-v2 .strip>div{padding:12px 14px 12px 0;font-family:'Work Sans',sans-serif;}
+  .sec-v2 .strip>div+div{padding-left:14px;border-left:1px solid var(--line);}
+  .sec-v2 .strip .k{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+  .sec-v2 .strip .v{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1;}
+  .sec-v2 .strip .d{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:3px;}
+  .sec-v2 .d.down{color:#9b2c2c;} .sec-v2 .d.up{color:#2d6a4f;} .sec-v2 .d.flat{color:var(--muted);}
+  .sec-v2 p.setup{font-size:18px;line-height:1.7;color:var(--body);margin-bottom:18px;}
+  .sec-v2 p.setup b{font-weight:700;color:var(--ink);}
+  .sec-v2 .strip + p.setup{font-style:italic;}
+  .sec-v2 .strip + p.setup b{font-style:italic;}
+  .sec-v2 .lines{display:flex;flex-direction:column;gap:14px;margin:0 0 20px;}
+  .sec-v2 .line{font-size:17px;line-height:1.6;color:var(--body);position:relative;padding-left:22px;}
+  .sec-v2 .line::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .line .lb{font-weight:700;color:var(--ink);}
+  .sec-v2 .line .num{font-family:'Work Sans',sans-serif;font-weight:700;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;}
+  .sec-v2 .line .d{font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;margin-left:2px;}
+  .sec-v2 .line .why{display:block;font-weight:400;color:var(--body);}
+  .sec-v2 .bottom{display:flex;gap:12px;align-items:baseline;border-left:3px solid var(--gold);padding-left:14px;margin:6px 0 16px;}
+  .sec-v2 .bottom .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .sec-v2 .bottom p{margin:0;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-direction:column;gap:18px;}
+  .sec-v2 .opens li{padding-left:22px;position:relative;font-size:17px;line-height:1.6;color:var(--body);}
+  .sec-v2 .opens li::before{content:"";position:absolute;left:6.5px;top:calc(0.8em - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--gold-bright);}
+  .sec-v2 .opens li b{font-weight:700;color:var(--ink);}
+  .sec-v2 .opens li:target{background:var(--wash);box-shadow:0 0 0 10px var(--wash);border-radius:2px;}
+  .sec-v2 .opens a.more{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);text-decoration:none;white-space:nowrap;margin-left:6px;}
+  .sec-v2 .opens a.more:hover{border-bottom:2px solid var(--gold);}
+  .sec-v2 .src{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--muted);letter-spacing:0.02em;margin-bottom:4px;}
+  .sec-v2 .src b{font-weight:600;color:var(--muted);}
+  @media (max-width:520px){.sec-v2 .strip{grid-template-columns:1fr;} .sec-v2 .strip>div+div{padding-left:0;border-left:none;border-top:1px solid var(--line);}}
+  .disclaimer{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--body);}
+  .disclaimer p.asof{color:var(--muted);margin-bottom:0;}
+  footer.site{border-top:1px solid var(--line);margin-top:40px;background:var(--wash);}
+  footer.site .inner{max-width:1100px;margin:0 auto;padding:24px 24px;text-align:center;font-family:'Work Sans',sans-serif;}
+  footer.site .fm{font-family:'Spectral',serif;font-weight:800;font-size:18px;color:var(--ink);}
+  footer.site .fm b{color:var(--navy);}
+  footer.site .legal{font-size:11px;color:var(--faint);line-height:1.6;max-width:600px;margin:4px auto 0;}
+  .subscribe{text-align:center;padding:44px 0 36px;border-top:1px solid var(--line);margin-top:24px;}
+  .subscribe h2{font-family:'Spectral',serif;font-size:26px;font-weight:800;color:var(--ink);margin-bottom:6px;}
+  .subscribe p{font-family:'Work Sans',sans-serif;font-size:14px;color:var(--muted);margin-bottom:20px;max-width:440px;margin-left:auto;margin-right:auto;}
+  .subscribe-form{display:flex;gap:0;justify-content:center;max-width:400px;margin:0 auto;}
+  .subscribe-form input{flex:1;padding:12px 16px;border:1px solid var(--line);border-right:none;border-radius:2px 0 0 2px;font-family:'Work Sans',sans-serif;font-size:14px;outline:none;color:var(--ink);}
+  .subscribe-form input:focus{border-color:var(--navy);}
+  .subscribe-form button{padding:12px 24px;background:var(--navy);color:#fff;border:none;border-radius:0 2px 2px 0;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;}
+  .subscribe-form button:hover{background:#04204f;}
+  .modal-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:999;align-items:center;justify-content:center;}
+  .modal-overlay.active{display:flex;}
+  .modal{background:var(--paper);border-radius:4px;padding:48px 40px;max-width:440px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.18);position:relative;}
+  .modal-close{position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;color:var(--muted);cursor:pointer;font-family:'Work Sans',sans-serif;}
+  .modal-close:hover{color:var(--ink);}
+  .modal-icon{width:56px;height:56px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Spectral',serif;font-weight:800;font-size:26px;color:var(--gold-bright);}
+  .modal h3{font-family:'Spectral',serif;font-weight:800;font-size:22px;color:var(--ink);margin-bottom:12px;}
+  .modal p{font-family:'Spectral',serif;font-size:16px;line-height:1.6;color:var(--body);margin-bottom:8px;}
+  .modal .signoff{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);margin-top:20px;}
+  @media(max-width:860px){.page-layout{grid-template-columns:1fr;max-width:var(--read);}.sidebar{display:none;}h1.headline{font-size:24px;}h2.section-title{font-size:20px;}}
+</style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="nameplate">
+      <div class="wordmark">Market <b>Pulse</b></div>
+      <div class="tagline">Your Friend in the News</div>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="market_pulse_december23_2026.html" class="live">Market Pulse</a></li>
+        <li><a href="totem_challenge_issue_23.html">The Challenge</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      <li><a href="email_copy.html">Email Copy</a></li>
+      <li><a href="emergency_po.html">Emergency PO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <main>
+      <div class="article-head">
+        <div class="kicker">Market Pulse <span class="dot">&bull;</span> <span class="date">Wednesday, December 23, 2026</span></div>
+        <h1 class="headline">Top CDs Still Pay 5.00%. Gas Is 30 Cents Cheaper.</h1>
+      </div>
+
+      <div class="body">
+
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="quick-read">The Quick Read</h2>
+        <p class="setup lead-first">Stocks stumbled, but savers still hold the better hand. The S&amp;P 500 fell 0.42% Tuesday to 7,318.07 as chip stocks slid after a House vote on AI chip export limits, yet the 10-year yield held near 5.01% and fed funds futures price about an 83% chance of a January 27 Fed hike. Higher expected rates keep top one-year CDs near 5.00% and mortgage rates above 7%, while gas at $3.34 sits about 30 cents below a month ago. That is the whole mechanism.</p>
+        <p class="setup">Wednesday decides whether inflation agrees. November PCE inflation and final third-quarter GDP arrive December 23 at 8:30 AM ET, and economists polled by Dow Jones expect headline prices roughly flat on the month and up 3.7% from a year ago. US stocks close at 1:00 PM ET on Thursday, December 24, and stay shut Friday.</p>
+        <p class="setup">Underneath, confidence is cracking. The Conference Board index fell to 92.2 from 102.4 in one report, a sharp miss against forecasts near 102. Crude jumped about 3.6% to near $93.90 Brent, and Bitcoin bounced to roughly $47,000 in one report even as spot Bitcoin funds lost $77.3 million.</p>
+        <div class="src"><b>Curated from</b> CNBC &middot; CME FedWatch &middot; AAA &middot; Edge Consultancy &middot; Freddie Mac</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="week-opens">How Wednesday Opens</h2>
+        <ul class="opens">
+          <li id="open-1"><b>Why Wednesday&rsquo;s inflation number could move your mortgage rate.</b> Dow Jones economists expect November PCE flat on the month and up 3.7% on the year, with core up 0.2%. It lands at 8:30 AM ET. CME FedWatch put a January hike near 83%, and Freddie Mac&rsquo;s 30-year rate was 7.15% on December 17. <a class="more" href="#events">The Week Ahead &rarr;</a></li>
+          <li id="open-2"><b>Why a 5.00% CD may still beat waiting for January.</b> Forbes listed the best one-year CD at 5.00% APY on December 16, against a 1.97% national average. CME FedWatch priced a January 27 hike near 83%, and a CD locks today&rsquo;s rate while savings yields float. These figures were not re-verified this morning. <a class="more" href="#savings">Savings &amp; CD Rates &rarr;</a></li>
+          <li id="open-3"><b>What 30-cent cheaper gas means for your holiday budget.</b> AAA put the national average at $3.34 on December 21, down from $3.64 a month ago. Last Christmas Day it was $2.84, so the relief is real but partial. Crude rose Tuesday, with Brent near $93.90, which is the risk to the pump price. <a class="more" href="#energy">Energy &amp; Gas Prices &rarr;</a></li>
+          <li id="open-4"><b>Why one House vote erased the stock market&rsquo;s four-day rally.</b> The S&amp;P 500 fell 0.42% to 7,318.07 and the Nasdaq 1.08% after the House voted on AI chip export limits. Nvidia lost about 4.6%. The Dow, with few chip names, was nearly flat at 49,781.23. <a class="more" href="#stocks">Stock Market &rarr;</a></li>
+          <li id="open-5"><b>Why Bitcoin jumped while its ETFs kept losing money.</b> Bitcoin rose about 6.6% to roughly $47,000 on Tuesday in one report, yet spot Bitcoin funds lost $77.3 million after $216.6 million on Monday. Ether funds lost $32.5 million. Fear and Greed read 12, extreme fear. <a class="more" href="#crypto">Crypto &rarr;</a></li>
+        </ul>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="stocks">Stock Market</h2>
+        <div class="strip">
+          <div><div class="k">S&amp;P 500</div><div class="v">7,318.07</div><div class="d down">&#9660; -0.42% Dec 22 close</div></div>
+          <div><div class="k">Nasdaq</div><div class="v">24,745.98</div><div class="d down">&#9660; -1.08% Dec 22 close</div></div>
+          <div><div class="k">Dow</div><div class="v">49,781.23</div><div class="d down">&#9660; -0.04% Dec 22 close</div></div>
+        </div>
+        <p class="setup">Wall Street ended a <b>four-day winning streak</b> on Tuesday as chip stocks sold off after the House voted on stricter AI chip export controls aimed at China. Nvidia fell about 4.6%, pulling the Nasdaq down more than 1%, while the Dow barely moved. Wednesday&rsquo;s PCE report is the next test.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">S&amp;P 500 (December 22 close):</span> <span class="num">7,318.07</span> <span class="d down">&#9660; -0.42% (-31.09)</span><span class="why">The index gave back part of Monday&rsquo;s 0.66% gain. CNBC&rsquo;s close is used here, and other outlets put the drop between 0.35% and 0.44%.</span></div>
+          <div class="line"><span class="lb">Nasdaq Composite (December 22 close):</span> <span class="num">24,745.98</span> <span class="d down">&#9660; -1.08% (-271.30)</span><span class="why">Chipmakers led the slide. The Nasdaq-100 fell about 1.33% to 27,528.26 in one wrap, so the damage sat in large technology names.</span></div>
+          <div class="line"><span class="lb">Dow Jones (December 22 close):</span> <span class="num">49,781.23</span> <span class="d down">&#9660; -0.04% (-18.60)</span><span class="why">The Dow holds few chip stocks, which is why it held up. It sits just under 220 points below the 50,000 mark.</span></div>
+          <div class="line"><span class="lb">Nvidia and the chip export bills (December 22):</span> <span class="num">about -4.6%</span> <span class="d down">&#9660; House vote on export curbs</span><span class="why">The Senate passed the bills unanimously on December 21, and the House vote followed Tuesday. A Nvidia analyst downgrade was also reported. One Asian wrap said President Trump is weighing a veto, which is a headline, not a confirmed action.</span></div>
+          <div class="line"><span class="lb">Premarket futures (December 23):</span> <span class="num">not available</span> <span class="d flat">no reading found</span><span class="why">No reliable futures reading was found this morning, so the open is the next test.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>The S&amp;P 500 closed at 7,318, the Nasdaq at 24,746 and the Dow at 49,781. The chip bill is the market&rsquo;s open question, and the 8:30 AM ET PCE report decides whether rate worries pile on.</p></div>
+        <div class="src"><b>Curated from</b> CNBC &middot; Stockmarketwatch &middot; Edge Consultancy &middot; TLDR Daily News &middot; Eurasia Business News</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="rates">Interest Rates</h2>
+        <div class="strip">
+          <div><div class="k">Fed funds</div><div class="v">4.00-4.25%</div><div class="d flat">Hiked Dec 9 · Unchanged</div></div>
+          <div><div class="k">2-year</div><div class="v">4.85%</div><div class="d flat"><1 bp lower Dec 22</div></div>
+          <div><div class="k">10-year</div><div class="v">5.01%</div><div class="d up">&#9650; <1 bp higher Dec 22</div></div>
+        </div>
+        <p class="setup">The 10-year yield <b>stayed just above 5%</b> on Tuesday as investors waited for the PCE inflation gauge. The 2-year sits above the top of the Fed funds range, which says traders expect more increases, and the January 27 meeting is priced as likely to deliver one.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">10-year Treasury (December 22):</span> <span class="num">5.011%</span> <span class="d up">&#9650; up less than 1 bp</span><span class="why">A yield above 5% keeps mortgage and corporate borrowing costs elevated. CNBC is the source for the level.</span></div>
+          <div class="line"><span class="lb">2-year Treasury (December 22):</span> <span class="num">4.848%</span> <span class="d flat">down less than 1 bp</span><span class="why">Another report put the 2-year at 4.854%. The 2-year above the 4.25% top of the Fed funds range signals more hikes are expected.</span></div>
+          <div class="line"><span class="lb">January 27 FOMC hike odds (CME FedWatch):</span> <span class="num">about 82.7%</span> <span class="d flat">sources range 83% to 85%</span><span class="why">The same tool showed 59.2% odds of another quarter-point increase by March. The Fed raised rates a quarter point on December 9.</span></div>
+          <div class="line"><span class="lb">November core PCE (forecast, not a result):</span> <span class="num">+0.2% month over month</span> <span class="d flat">due Wednesday 8:30 AM ET</span><span class="why">One preview expects core near 3.3% to 3.4% year over year. A hotter print would firm hike odds and a cooler one would loosen them.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>A 5.01% 10-year, a 4.85% 2-year and Fed funds at 4.00-4.25% still describe a market pricing another hike. Wednesday&rsquo;s PCE report at 8:30 AM ET is the next test of that bet.</p></div>
+        <div class="src"><b>Curated from</b> CNBC &middot; CME FedWatch &middot; FXStreet &middot; Yahoo Finance</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="savings">Savings &amp; CD Rates</h2>
+        <div class="strip">
+          <div><div class="k">Top 1-yr CD</div><div class="v">5.00%</div><div class="d flat">Forbes, Dec 16</div></div>
+          <div><div class="k">Top HYSA</div><div class="v">4.60%</div><div class="d flat">NerdWallet, Dec</div></div>
+          <div><div class="k">Nat&rsquo;l avg 1-yr CD</div><div class="v">1.97%</div><div class="d flat">Forbes, Dec 16</div></div>
+        </div>
+        <p class="setup">The best one-year CD sat at 5.00% APY on Forbes&rsquo; December 16 listing, and no newer survey was found this morning, so these readings are <b>carried with their dates</b>. With futures pricing about 83% odds of a January hike, top online yields have little reason to slide soon, though banks reprice on their own schedules.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Top 1-year CD rate (Forbes, December 16, carried):</span> <span class="num">5.00% APY</span> <span class="d flat">not re-verified today</span><span class="why">Schwab also lists 5.00% for one year. NerdWallet&rsquo;s one-year list tops out near 4.85%, so the best rate depends on the list and the minimum deposit.</span></div>
+          <div class="line"><span class="lb">Top high-yield savings rate (NerdWallet, December, carried):</span> <span class="num">4.60% APY</span> <span class="d flat">variable rate</span><span class="why">Newtek Bank leads that listing. Savings rates float, so a January hike would likely lift them while a CD would stay fixed.</span></div>
+          <div class="line"><span class="lb">National average 1-year CD (Forbes, December 16, carried):</span> <span class="num">1.97% APY</span> <span class="d flat">average</span><span class="why">The gap to the best online rate is about 303 basis points, the cost of staying with a default bank. The FDIC&rsquo;s own December figure is lower, near 1.81%.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Top one-year CDs near 5.00% and savings near 4.60% are on offer, but listings disagree by 15 to 25 basis points. Confirm the rate and minimum at the bank before acting.</p></div>
+        <div class="src"><b>Curated from</b> Forbes &middot; NerdWallet &middot; FDIC &middot; CME FedWatch</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="energy">Energy &amp; Gas Prices</h2>
+        <div class="strip">
+          <div><div class="k">Brent</div><div class="v">$93.90</div><div class="d up">&#9650; +$3.29 Dec 22 settle</div></div>
+          <div><div class="k">WTI</div><div class="v">$84.34</div><div class="d up">&#9650; +$2.67 Dec 22 settle</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.34</div><div class="d down">&#9660; from $3.64 a month ago, Dec 21</div></div>
+        </div>
+        <p class="setup">Crude <b>jumped about 3.6%</b> on Tuesday after reports of tanker attacks near the Gulf lifted supply worries. Settlement figures differ by source, so the prices are approximate. Pump prices have not followed yet and are still about 30 cents below a month ago.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Brent crude (December 22 settle):</span> <span class="num">$93.90/barrel</span> <span class="d up">&#9650; +$3.29 (about +3.6%)</span><span class="why">Trading Economics showed $93.86. An earlier report with Brent near $90.60 reflects the morning, before the afternoon jump.</span></div>
+          <div class="line"><span class="lb">WTI crude, February contract (December 22 settle):</span> <span class="num">$84.34/barrel</span> <span class="d up">&#9650; +$2.67 (+3.3%)</span><span class="why">Monday&rsquo;s settle was $81.67, and Investing.com&rsquo;s table lists $84.32. WTI is an estimate and may differ by a few cents by source.</span></div>
+          <div class="line"><span class="lb">AAA national gas average (December 21):</span> <span class="num">$3.34/gallon</span> <span class="d down">&#9660; from $3.64 a month ago</span><span class="why">AAA said the average had not been this low since March. Last Christmas Day it was $2.84, so the relief is partial. Higher crude is the risk to this slide.</span></div>
+          <div class="line"><span class="lb">Diesel (December 20, carried):</span> <span class="num">$5.11/gallon</span> <span class="d down">&#9660; from $5.34 a week ago</span><span class="why">Diesel is still well above gasoline, a cost that reaches shipping and grocery prices with a delay.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gas at $3.34 is about 30 cents cheaper than a month ago, but Tuesday&rsquo;s crude jump means that slide may stall. Watch the AAA number into Christmas weekend.</p></div>
+        <div class="src"><b>Curated from</b> Global Oil Shock &middot; Trading Economics &middot; Investing.com &middot; AAA</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="commodities">Commodities</h2>
+        <div class="strip">
+          <div><div class="k">Gold</div><div class="v">$3,606.28</div><div class="d down">&#9660; -0.50% Dec 22</div></div>
+          <div><div class="k">Silver</div><div class="v">$42.16</div><div class="d down">&#9660; from $43.11 Dec 18</div></div>
+          <div><div class="k">Copper</div><div class="v">$5.42/lb</div><div class="d down">&#9660; from $5.47 Dec 18</div></div>
+        </div>
+        <p class="setup">Gold slipped <b>0.5% on Tuesday</b> as yields stayed above 5%, since a high yield makes a metal that pays no interest less attractive. Silver and copper also eased. Quotes vary by contract and timestamp, so all figures are approximate.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Gold (December 22):</span> <span class="num">$3,606.28/oz</span> <span class="d down">&#9660; -0.50%</span><span class="why">Fortune listed $3,598 at 11:20 AM ET and GoldPrice.com $3,590 at 3:23 PM ET, so the day&rsquo;s range was about $3,590 to $3,610.</span></div>
+          <div class="line"><span class="lb">Silver (December 22):</span> <span class="num">$42.16/oz</span> <span class="d down">&#9660; vs $43.11 on Dec 18</span><span class="why">Fortune put silver near $41. The one-day change was not reliably reported, so the comparison is with Friday&rsquo;s carried level.</span></div>
+          <div class="line"><span class="lb">Copper (December 22):</span> <span class="num">$5.42/lb</span> <span class="d down">&#9660; vs $5.47 on Dec 18</span><span class="why">Macrotrends listed $5.49 and the LME showed about $11,858 to $12,039 a tonne. Copper remains near a one-year low area set last week.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Gold near $3,606 slipped with yields above 5%. Silver and copper are approximate because sources disagree by a few percent.</p></div>
+        <div class="src"><b>Curated from</b> Rio Times &middot; Fortune &middot; GoldPrice.com &middot; Trading Economics &middot; Admiral Markets</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crops">Crop Weather</h2>
+        <div class="strip">
+          <div><div class="k">Winter Wheat G/E</div><div class="v">57%</div><div class="d flat">Nov 29 final · Unchanged</div></div>
+          <div><div class="k">Soybeans G/E</div><div class="v">58%</div><div class="d flat">Season final, Nov 29</div></div>
+          <div><div class="k">Next WASDE</div><div class="v">Jan 2027</div><div class="d flat">Season complete</div></div>
+        </div>
+        <p class="setup">Nothing moved again. USDA suspended weekly crop progress reports for winter after the final 2026 report on November 29, so <b>no new condition data</b> will publish until spring 2027. These readings are carried with their dates.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Winter wheat condition (USDA NASS, November 29):</span> <span class="num">57% good to excellent</span> <span class="d flat">carried</span><span class="why">Spring greening is the next real signal for the 2027 crop.</span></div>
+          <div class="line"><span class="lb">Soybean condition (USDA NASS, season final November 29):</span> <span class="num">58% good to excellent</span> <span class="d flat">final</span><span class="why">The next production estimate arrives in the January 2027 WASDE.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>The 2026 growing season is complete and no figure changed. The January 2027 WASDE is the next catalyst.</p></div>
+        <div class="src"><b>Curated from</b> USDA NASS (readings carried from the December 22 edition)</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="realestate">Real Estate</h2>
+        <div class="strip">
+          <div><div class="k">30-yr (Freddie Mac)</div><div class="v">7.15%</div><div class="d down">&#9660; Dec 17 · carried</div></div>
+          <div><div class="k">10-year</div><div class="v">5.01%</div><div class="d up">&#9650; <1 bp higher Dec 22</div></div>
+          <div><div class="k">Lumber tariff</div><div class="v">34.75%</div><div class="d flat">outcome not available</div></div>
+        </div>
+        <p class="setup">No new Freddie Mac survey has been confirmed since December 17, when the 30-year fixed rate fell to <b>7.15%</b> from 7.23%, a five-week low. The 10-year yield, which mortgage rates tend to follow, sits at 5.01%, which argues against fast further relief.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Freddie Mac 30-year fixed (December 17 survey, carried):</span> <span class="num">7.15%</span> <span class="d down">&#9660; -8 bps</span><span class="why">The decline is worth about $22 a month on a $400,000 loan. The rate has stayed above 7% for 13 straight weeks. A year ago it averaged 6.21%.</span></div>
+          <div class="line"><span class="lb">Daily 30-year average (Fortune, December 23):</span> <span class="num">7.234%</span> <span class="d flat">different measure</span><span class="why">This daily figure is not comparable with Freddie Mac&rsquo;s weekly survey. Optimal Blue showed 7.20% as of December 21.</span></div>
+          <div class="line"><span class="lb">Canada lumber tariff (December 18 deadline, carried):</span> <span class="num">34.75% combined</span> <span class="d flat">outcome not available</span><span class="why">A December 4 consultancy commentary cited the combined rate. No report of the deadline&rsquo;s outcome was found, so the figure is carried.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Mortgage rates sit near a five-week low of 7.15%, but a 10-year at 5.01% limits how much of that relief can grow. Wednesday&rsquo;s PCE report is the next influence.</p></div>
+        <div class="src"><b>Curated from</b> Freddie Mac &middot; Fortune &middot; MortgageDaily &middot; Peacock Tariff Consulting</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="household">Household Finance</h2>
+        <div class="strip">
+          <div><div class="k">Consumer confidence</div><div class="v">92.2</div><div class="d down">&#9660; from 102.4 in Nov</div></div>
+          <div><div class="k">Card delinquency 90+</div><div class="v">6.87%</div><div class="d down">&#9660; Q3 2026 · carried</div></div>
+          <div><div class="k">Gas (AAA)</div><div class="v">$3.34</div><div class="d down">&#9660; from $3.64 a month ago</div></div>
+        </div>
+        <p class="setup">The Conference Board&rsquo;s December confidence index <b>fell to 92.2</b> from 102.4 in November, a sharp miss against forecasts near 102. That is a single-source figure, so treat it as preliminary. The household bright spot is gas, about 30 cents cheaper than a month ago.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Conference Board consumer confidence (December):</span> <span class="num">92.2</span> <span class="d down">&#9660; from 102.4 in November</span><span class="why">Edge Consultancy reported the reading, and forecasts ranged from about 101.8 to 103.7. Some calendars showed 103.3 as the prior month, so the November base may have been revised.</span></div>
+          <div class="line"><span class="lb">Michigan consumer sentiment (December final, carried):</span> <span class="num">56.4</span> <span class="d up">&#9650; from 51.5 in November</span><span class="why">The second straight monthly gain, with one-year inflation expectations at 3.5% from 3.7%.</span></div>
+          <div class="line"><span class="lb">Credit card delinquencies 90+ days (NY Fed, Q3 2026, carried):</span> <span class="num">6.87%</span> <span class="d down">&#9660; from 6.97% in Q2</span><span class="why">This is the latest quarterly reading, carried with its date.</span></div>
+          <div class="line"><span class="lb">Gas (AAA, December 21):</span> <span class="num">$3.34</span> <span class="d down">&#9660; from $3.64 a month ago</span><span class="why">Cheaper fuel eases the holiday travel bill.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Falling confidence is the soft spot and cheaper gas is the bright one. Wednesday&rsquo;s PCE report shows how much price pressure households still face.</p></div>
+        <div class="src"><b>Curated from</b> Edge Consultancy &middot; University of Michigan &middot; NY Fed &middot; AAA</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="crypto">Crypto</h2>
+        <div class="strip">
+          <div><div class="k">Bitcoin</div><div class="v">~$47,000</div><div class="d up">&#9650; +6.6% Dec 22 · one report</div></div>
+          <div><div class="k">Ethereum</div><div class="v">~$1,500</div><div class="d flat">Dec 22 · approximate</div></div>
+          <div><div class="k">XRP</div><div class="v">~$0.77</div><div class="d flat">Dec 22 · approximate</div></div>
+        </div>
+        <p class="setup">Bitcoin <b>bounced about 6.6%</b> on Tuesday afternoon in one report, though another had it near $45,000 and quotes differ by exchange, so all prices are approximate. Fund flows tell a different story, with spot ETFs still net sellers.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Bitcoin (BTC, December 22):</span> <span class="num">approximately $47,000</span> <span class="d up">&#9650; about +6.6%</span><span class="why">Bitcoin traded near $45,400 at 3 PM ET and about $47,000 an hour later in one account, and another report had it near $45,000. Spot Bitcoin funds lost $77.3 million Tuesday after $216.6 million Monday.</span></div>
+          <div class="line"><span class="lb">Ethereum (ETH, December 22):</span> <span class="num">approximately $1,500</span> <span class="d flat">price pushed back toward $1,500</span><span class="why">Spot ether funds lost $32.5 million, all from BlackRock&rsquo;s ETHA, ending three sessions of inflows near $118.8 million. No new CLARITY Act step was found.</span></div>
+          <div class="line"><span class="lb">XRP (December 22):</span> <span class="num">approximately $0.77</span> <span class="d flat">approximate</span><span class="why">Quotes ranged from $0.75 to $0.79. No Senate CLARITY Act action, escrow event or on-chain reading was found this morning.</span></div>
+          <div class="line"><span class="lb">Crypto Fear and Greed Index (December 22):</span> <span class="num">12</span> <span class="d down">&#9660; extreme fear</span><span class="why">FXStreet cited the reading in a range-bound trading report.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Bitcoin&rsquo;s bounce near $47,000 has not brought fund money back, and Ether near $1,500 and XRP near $0.77 sit in ranges. Treat prices as approximate until one close is confirmed.</p></div>
+        <div class="src"><b>Curated from</b> FXStreet &middot; Financial Markets &middot; CoinMarketCap &middot; CoinGecko &middot; TradingView</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="world">Around the World</h2>
+        <div class="strip">
+          <div><div class="k">Nikkei 225</div><div class="v">~60,300</div><div class="d down">&#9660; -1.2% Dec 23</div></div>
+          <div><div class="k">Hang Seng</div><div class="v">~22,640</div><div class="d up">&#9650; about +2% Dec 23</div></div>
+          <div><div class="k">USD/JPY</div><div class="v">161.65</div><div class="d flat">from 161.67</div></div>
+        </div>
+        <p class="setup">Asia split on Wednesday. Tokyo fell about 1.2% while Hong Kong rose around 2%, and reports differ on whether the Nikkei&rsquo;s drop reflects Bank of Japan signals or the US chip export bill. Levels are approximate because sources vary.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Japan / Nikkei 225 (December 23):</span> <span class="num">approximately 60,300</span> <span class="d down">&#9660; -1.1% to -1.3%</span><span class="why">Reports ranged from 60,200 to 60,340. The Bank of Japan hiked to 1.50% on December 18, and chip export fears weighed on tech names.</span></div>
+          <div class="line"><span class="lb">Hong Kong / Hang Seng (December 23):</span> <span class="num">approximately 22,640</span> <span class="d up">&#9650; +1.9% to +2.7%</span><span class="why">Reported levels ranged from 22,594 to 22,690. Gains were tied to financial and technology stocks and reports of Chinese orders for Intel AI chips.</span></div>
+          <div class="line"><span class="lb">USD/JPY (December 23):</span> <span class="num">161.65</span> <span class="d flat">from 161.67</span><span class="why">The yen stayed weak near 161 despite Japan&rsquo;s rate hike.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>Asia split between Tokyo&rsquo;s chip-sensitive drop and Hong Kong&rsquo;s rally. The Fed&rsquo;s January 27 decision is the next global rate event.</p></div>
+        <div class="src"><b>Curated from</b> Seeking Alpha &middot; FinScans &middot; Yahoo Finance &middot; MyAllies News</div>
+        </div>
+
+        <div class="sec-v2">
+        <h2 class="section-title" id="events">The Week Ahead</h2>
+        <div class="strip">
+          <div><div class="k">PCE + GDP</div><div class="v">8:30 AM ET</div><div class="d flat">Wed, Dec 23</div></div>
+          <div><div class="k">Early close</div><div class="v">1:00 PM ET</div><div class="d flat">Thu, Dec 24</div></div>
+          <div><div class="k">Markets closed</div><div class="v">Dec 25</div><div class="d flat">Fri, Christmas</div></div>
+        </div>
+        <p class="setup">This is a holiday-shortened week, and the main event is the November PCE report on Wednesday December 23 at 8:30 AM ET. Stocks close early on Christmas Eve and stay shut on Friday. Times come from market calendars, not the agency release pages.</p>
+        <div class="lines">
+          <div class="line"><span class="lb">Tuesday December 22 (done):</span> <span class="num">Confidence 92.2</span> <span class="d down">&#9660; stocks fell, S&amp;P 500 -0.42%</span><span class="why">The chip bill vote ended a four-day rally.</span></div>
+          <div class="line"><span class="lb">Wednesday December 23 at 8:30 AM ET:</span> <span class="num">November PCE and final Q3 GDP</span> <span class="d flat">forecasts, not results</span><span class="why">Dow Jones economists expect headline PCE flat on the month and up 3.7% on the year. Core is forecast up 0.2% on the month. Jobless claims for the week ended December 19 are reported for the same morning, with forecasts near 187K to 190K, though one calendar still lists Thursday.</span></div>
+          <div class="line"><span class="lb">Thursday December 24:</span> <span class="num">Stocks close 1:00 PM ET</span> <span class="d flat">bonds close 2:00 PM ET</span><span class="why">The seven-day Santa Claus rally window begins.</span></div>
+          <div class="line"><span class="lb">Friday December 25 and after:</span> <span class="num">Markets closed Friday</span> <span class="d flat">next full session Monday December 28</span><span class="why">The January 27 FOMC meeting is the next Fed decision.</span></div>
+        </div>
+        <div class="bottom"><span class="lbl">Bottom line</span><p>PCE on Wednesday is the week&rsquo;s main test, followed by a short Christmas Eve session and a closed Friday.</p></div>
+        <div class="src"><b>Curated from</b> Vanderbilt Report &middot; HeyGoTrade &middot; Schaeffer&rsquo;s Investment Research &middot; Market Intel Labs</div>
+        </div>
+
+        <div class="disclaimer">
+          <p>This material is provided for informational purposes only and does not constitute legal, tax, securities, lending, investment, or financial advice. Participation in commercial transactions involves risk, including possible loss of capital. Historical performance does not guarantee future outcomes.</p>
+          <p class="asof">Figures reflect the latest readings available as of Wednesday, December 23, 2026, before the US market open. Sources are listed at the end of each section.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="toc-title" style="color:var(--gold);">Sections</div>
+      <ul class="toc">
+        <li><a href="#quick-read"><span class="dot"></span>The Quick Read</a></li>
+        <li><a href="#week-opens"><span class="dot"></span>How Wednesday Opens</a></li>
+        <li><a href="#stocks"><span class="dot"></span>Stock Market</a></li>
+        <li><a href="#rates"><span class="dot"></span>Interest Rates</a></li>
+        <li><a href="#savings"><span class="dot"></span>Savings &amp; CD Rates</a></li>
+        <li><a href="#energy"><span class="dot"></span>Energy &amp; Gas Prices</a></li>
+        <li><a href="#commodities"><span class="dot"></span>Commodities</a></li>
+        <li><a href="#crops"><span class="dot"></span>Crop Weather</a></li>
+        <li><a href="#realestate"><span class="dot"></span>Real Estate</a></li>
+        <li><a href="#household"><span class="dot"></span>Household Finance</a></li>
+        <li><a href="#crypto"><span class="dot"></span>Crypto</a></li>
+        <li><a href="#world"><span class="dot"></span>Around the World</a></li>
+        <li><a href="#events"><span class="dot"></span>The Week Ahead</a></li>
+      </ul>
+      <div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--line);">
+        <div class="toc-title" style="color:var(--gold);">Archive</div>
+        <ul class="toc">
+          <li><a href="market_pulse_december22_2026.html">December 22, 2026</a></li>
+          <li><a href="market_pulse_december21_2026.html">December 21, 2026</a></li>
+          <li><a href="market_pulse_december20_2026.html">December 20, 2026</a></li>
+          <li><a href="market_pulse_december19_2026.html">December 19, 2026</a></li>
+          <li><a href="market_pulse_december18_2026.html">December 18, 2026</a></li>
+          <li><a href="market_pulse_december17_2026.html">December 17, 2026</a></li>
+          
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;">
+    <div class="subscribe">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>The latest market data, analysis, and member resources, delivered weekly.</p>
+      <div class="subscribe-form" id="subscribe-form">
+        <input type="email" id="subscribe-email" placeholder="Email address" required>
+        <button type="button" id="subscribe-btn">Subscribe</button>
+      </div>
+      <div id="subscribe-msg" style="display:none;font-family:'Work Sans',sans-serif;font-size:14px;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="thank-you-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-icon">T</div>
+      <h3>Thank You for Signing Up</h3>
+      <p>We're looking forward to being a friend for you in this space.</p>
+      <div class="signoff">Totem Founders</div>
+    </div>
+  </div>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="fm">The Totem <b>Challenge</b> &amp; Market <b>Pulse</b></div>
+      <div class="legal">A publication of Totem LC Group. This material is provided for informational purposes only and does not constitute legal, tax, lending, securities, investment, or financial advice.<br><a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">totemlcg.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('subscribe-btn').addEventListener('click', function(){
+      var email = document.getElementById('subscribe-email').value.trim();
+      var msg = document.getElementById('subscribe-msg');
+      var btn = this;
+      if(!email || email.indexOf('@') === -1){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Please enter a valid email address.';return;}
+      btn.textContent='Sending...';btn.disabled=true;
+      fetch('https://script.google.com/macros/s/AKfycbxK45S5f1ersHGXZ24ihfnILuo7Os_Ylv9XPudPpjhN-n9Y5sohhHgSLKvy_UR-PVoD/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email})}).then(function(){document.getElementById('subscribe-email').value='';btn.textContent='Subscribed';document.getElementById('thank-you-modal').classList.add('active');}).catch(function(){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Something went wrong. Please try again.';btn.textContent='Subscribe';btn.disabled=false;});
+    });
+    document.getElementById('modal-close').addEventListener('click',function(){document.getElementById('thank-you-modal').classList.remove('active');});
+    document.getElementById('thank-you-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('active');});
+    document.querySelectorAll('h2.section-title[id]').forEach(function(el){
+      var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var dot=document.querySelector('.toc a[href="#'+el.id+'"] .dot');if(dot){dot.style.opacity='0';dot.style.transform='scale(0)';}}});},{rootMargin:'-20% 0px -60% 0px'});
+      obs.observe(el);
+    });
+  </script>
+</body>
+</html>
