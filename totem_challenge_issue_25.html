@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Overnight Rally: $100,000 Tracking Copper Was About $96,492 on December 30. Then Came a Tariff. - The Totem Challenge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,800;1,400;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#032165; --blue:#1a3a8f; --gold:#b8860b; --gold-bright:#fcb900;
+    --ink:#16181d; --body:#26292f; --muted:#6b7280; --faint:#9aa0a8;
+    --line:#e4e6ea; --paper:#ffffff; --wash:#f7f8fa;
+    --read:700px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;}
+  body{
+    background:var(--paper); color:var(--body);
+    font-family:'Spectral',Georgia,'Times New Roman',serif;
+    font-size:20px; line-height:1.72;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .sans{font-family:'Work Sans',Arial,Helvetica,sans-serif;}
+  .top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100;background:var(--paper);}
+  .nameplate{max-width:1100px;margin:0 auto;padding:14px 24px 10px;text-align:center;height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .nameplate .wordmark{font-family:'Spectral',serif;font-weight:800;font-size:38px;letter-spacing:-0.01em;color:var(--ink);line-height:1;}
+  .nameplate .wordmark b{color:var(--navy);}
+  .nameplate .tagline{font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.34em;text-transform:uppercase;color:var(--muted);margin-top:7px;}
+  .nav{border-top:1px solid var(--line);}
+  .nav ul{max-width:1100px;margin:0 auto;padding:0 24px;list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:26px;}
+  .nav li a{display:block;padding:10px 0;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;}
+  .nav li a:hover{color:var(--navy);border-bottom-color:var(--gold);}
+  .nav li a.live{color:var(--navy);border-bottom-color:var(--navy);}
+  .page-layout{max-width:1000px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:var(--read) 1fr;gap:40px;align-items:start;}
+  .sidebar{position:sticky;top:120px;padding-top:42px;}
+  .toc-title{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .toc{list-style:none;padding:0;margin:0;}
+  .toc li{margin-bottom:6px;}
+  .toc li a{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--muted);text-decoration:none;line-height:1.4;display:block;padding:3px 0;border-left:2px solid transparent;padding-left:10px;transition:color 0.15s, border-color 0.15s;}
+  .toc li a:hover{color:var(--navy);border-left-color:var(--gold);}
+  .toc li a .unread-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3478F6;margin-right:6px;vertical-align:middle;transition:opacity 0.3s, transform 0.3s;}
+  .toc li a .unread-dot.read{opacity:0;transform:scale(0);}
+  .wrap{max-width:var(--read);margin:0 auto;padding:0 24px;}
+  .article-head{padding:42px 0 0;}
+  .kicker{font-family:'Work Sans',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--navy);margin-bottom:18px;}
+  .kicker .dot{color:var(--gold);margin:0 8px;}
+  h1.headline{font-family:'Spectral',serif;font-weight:800;font-size:48px;line-height:1.08;letter-spacing:-0.015em;color:var(--ink);margin-bottom:20px;}
+  .dek{font-family:'Spectral',serif;font-weight:400;font-size:23px;line-height:1.5;color:#3b4048;margin-bottom:28px;}
+  .metarow{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:30px;font-family:'Work Sans',sans-serif;font-size:13px;color:var(--muted);}
+  .metarow .stamp-time{color:var(--ink);font-weight:500;}
+  .metarow .sp{flex:1;}
+  .metarow .share a{color:var(--muted);text-decoration:none;font-weight:600;letter-spacing:0.04em;margin-left:14px;}
+  .metarow .share a:hover{color:var(--navy);}
+  figure.hero{margin:0 0 14px;}
+  .hero-art{position:relative;width:100%;aspect-ratio:16/9;border-radius:2px;overflow:hidden;background:radial-gradient(120% 140% at 78% 18%, rgba(252,185,0,0.16), rgba(252,185,0,0) 46%),radial-gradient(120% 120% at 12% 95%, rgba(52,96,197,0.40), rgba(52,96,197,0) 55%),linear-gradient(160deg,#04204f 0%,#032165 46%,#01102f 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:7% 8%;}
+  .hero-art .over{font-family:'Work Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.28em;text-transform:uppercase;color:rgba(255,255,255,0.62);margin-bottom:14px;}
+  .hero-art .big{font-family:'Spectral',serif;font-weight:800;font-size:clamp(40px,8vw,88px);line-height:0.95;color:#fff;letter-spacing:-0.02em;}
+  .hero-art .big em{font-style:normal;color:var(--gold-bright);}
+  .hero-art .sub{font-family:'Work Sans',sans-serif;font-size:clamp(12px,2.4vw,16px);font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.82);margin-top:18px;}
+  .hero-art .rule{width:54px;height:3px;background:var(--gold-bright);margin:22px 0 0;}
+  figure.hero figcaption{font-family:'Work Sans',sans-serif;font-size:12.5px;color:var(--faint);line-height:1.5;padding:9px 2px 0;}
+  figure.hero figcaption .credit{text-transform:uppercase;letter-spacing:0.08em;color:#b7bcc4;}
+  .body{padding:30px 0 8px;}
+  .body p{margin:0 0 24px;color:var(--body);}
+  .body p.lead-first::first-letter{float:left;font-family:'Spectral',serif;font-weight:800;color:var(--navy);font-size:74px;line-height:0.74;padding:8px 12px 0 0;}
+  .lead-word{font-weight:700;color:var(--ink);}
+  h2.sub{font-family:'Spectral',serif;font-weight:700;font-size:29px;line-height:1.2;letter-spacing:-0.01em;color:var(--ink);margin:40px 0 16px;}
+  .body a{color:var(--navy);text-decoration:underline;text-underline-offset:2px;}
+  blockquote.pull{margin:36px 0;padding:6px 0 6px 26px;border-left:4px solid var(--gold);font-family:'Spectral',serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.32;color:var(--navy);}
+  figure.data{margin:34px 0;border:1px solid var(--line);background:var(--wash);}
+  figure.data .grid{display:flex;}
+  figure.data .cell{flex:1;text-align:center;padding:30px 16px;border-right:1px solid var(--line);}
+  figure.data .cell:last-child{border-right:0;}
+  figure.data .grid + .grid{border-top:1px solid var(--line);}
+  figure.data .num{font-family:'Spectral',serif;font-weight:800;font-size:40px;line-height:1;color:var(--navy);}
+  figure.data .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-top:10px;}
+  figure.data figcaption{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--faint);padding:11px 16px;border-top:1px solid var(--line);line-height:1.5;}
+  .scorecard-fig{margin:34px 0;border:1px solid var(--line);}
+  .scorecard-fig .sf-head{background:linear-gradient(160deg,#04204f 0%,#032165 60%,#01102f 100%);color:#fff;text-align:center;padding:24px 20px;}
+  .scorecard-fig .sf-title{font-family:'Spectral',serif;font-weight:800;font-size:26px;line-height:1.15;}
+  .scorecard-fig .sf-title em{font-style:normal;color:var(--gold-bright);}
+  .scorecard-fig .sf-sub{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.72);margin-top:7px;}
+  .scorecard-fig .sf-cols{display:grid;grid-template-columns:0.95fr 1.45fr 1.45fr 0.55fr;}
+  .scorecard-fig .sf-cell{padding:14px 16px;border-top:1px solid var(--line);font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.55;color:var(--body);}
+  .scorecard-fig .sf-cell.rowlab{font-weight:700;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);background:var(--wash);}
+  .scorecard-fig .sf-cell.colhead{font-weight:700;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;text-align:center;background:var(--wash);}
+  .scorecard-fig .sf-cell.colhead.re{color:var(--muted);}
+  .scorecard-fig .sf-cell.colhead.totem{color:var(--navy);box-shadow:inset 0 -2px 0 var(--gold);}
+  .scorecard-fig .sf-cell.colhead.score{color:var(--muted);}
+  .scorecard-fig .sf-cell.scoreval{text-align:center;font-weight:700;font-size:14px;color:var(--navy);display:flex;align-items:center;justify-content:center;}
+  .scorecard-fig .sf-total{grid-column:1 / -1;border-top:1px solid var(--line);background:rgba(3,33,101,0.04);padding:20px 16px;text-align:center;font-family:'Work Sans',sans-serif;font-size:14px;color:var(--body);}
+  .scorecard-fig .sf-total strong{color:var(--ink);}
+  .scorecard-fig .mark{display:inline-block;font-weight:700;margin-right:7px;font-size:14px;}
+  .scorecard-fig .mark.no{color:var(--muted);}
+  .scorecard-fig .mark.yes{color:var(--gold);}
+  .scorecard-fig .sf-note{font-family:'Work Sans',sans-serif;font-size:12px;color:var(--faint);padding:11px 16px;border-top:1px solid var(--line);line-height:1.5;font-style:italic;}
+  .cta-row{margin:30px 0 8px;}
+  a.cta{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-family:'Work Sans',sans-serif;font-weight:600;font-size:14px;letter-spacing:0.05em;text-transform:uppercase;padding:15px 32px;border-radius:2px;}
+  a.cta:hover{background:#04204f;}
+  .fineprint{font-family:'Work Sans',sans-serif;font-size:13px;color:var(--muted);font-style:italic;margin-top:12px;}
+  .closing-block{margin:40px 0;padding:32px 28px;border-left:4px solid var(--gold);background:var(--wash);}
+  .closing-block p{font-family:'Spectral',serif;font-style:italic;font-weight:500;font-size:22px;line-height:1.45;color:var(--navy);margin:0 0 16px;}
+  .closing-block p:last-child{margin-bottom:0;}
+  .bullet-list{margin:0 0 24px 24px;padding:0;}
+  .bullet-list li{margin-bottom:10px;font-family:'Spectral',serif;font-size:20px;line-height:1.72;color:var(--body);}
+  ol.step-list{margin:0 0 24px 28px;padding:0;}
+  ol.step-list li{margin-bottom:12px;font-family:'Spectral',serif;font-size:20px;line-height:1.65;color:var(--body);}
+  .disclaimer{border-top:1px solid var(--line);margin-top:34px;padding-top:24px;font-family:'Work Sans',sans-serif;font-size:12.5px;line-height:1.65;color:var(--muted);}
+  footer.site{border-top:1px solid var(--line);margin-top:48px;background:var(--wash);}
+  footer.site .inner{max-width:1100px;margin:0 auto;padding:30px 24px;text-align:center;font-family:'Work Sans',sans-serif;}
+  footer.site .fm{font-family:'Spectral',serif;font-weight:800;font-size:20px;color:var(--ink);}
+  footer.site .fm b{color:var(--navy);}
+  footer.site .fl{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-top:8px;}
+  .subscribe{text-align:center;padding:44px 0 36px;border-top:1px solid var(--line);margin-top:24px;}
+  .subscribe h2{font-family:'Spectral',serif;font-size:26px;font-weight:800;color:var(--ink);margin-bottom:6px;}
+  .subscribe p{font-family:'Work Sans',sans-serif;font-size:14px;color:var(--muted);margin-bottom:20px;max-width:440px;margin-left:auto;margin-right:auto;}
+  .subscribe-form{display:flex;gap:0;justify-content:center;max-width:400px;margin:0 auto;}
+  .subscribe-form input{flex:1;padding:12px 16px;border:1px solid var(--line);border-right:none;border-radius:2px 0 0 2px;font-family:'Work Sans',sans-serif;font-size:14px;outline:none;color:var(--ink);}
+  .subscribe-form input:focus{border-color:var(--navy);}
+  .subscribe-form button{padding:12px 24px;background:var(--navy);color:#fff;border:none;border-radius:0 2px 2px 0;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer;}
+  .subscribe-form button:hover{background:#04204f;}
+  @media (max-width:860px){
+    .page-layout{grid-template-columns:1fr;max-width:var(--read);}
+    .sidebar{display:none;}
+    body{font-size:18px;}
+    h1.headline{font-size:34px;}
+    .dek{font-size:20px;}
+    h2.sub{font-size:24px;}
+    blockquote.pull{font-size:24px;}
+    figure.data .grid{flex-direction:column;}
+    figure.data .cell{border-right:0;border-bottom:1px solid var(--line);}
+    figure.data .cell:last-child{border-bottom:0;}
+    .nameplate .wordmark{font-size:24px;}
+    .hero-art{aspect-ratio:4/3;padding:10% 8%;}
+    .hero-art .over{font-size:11px;letter-spacing:0.22em;}
+    .hero-art .big{font-size:48px;}
+    .hero-art .sub{font-size:13px;letter-spacing:0.06em;}
+    .scorecard-fig .sf-cols{grid-template-columns:1fr;}
+    .scorecard-fig .sf-cell.colhead:first-child{display:none;}
+    .scorecard-fig .sf-cell.colhead.score{display:none;}
+    .scorecard-fig .sf-cell.scoreval::before{content:"Score (MYGAs / Totem):";font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);margin-right:8px;}
+    .scorecard-fig .sf-title{font-size:21px;}
+    .closing-block p{font-size:19px;}
+  }
+
+  /* v2 draft additions */
+  .kicker .readtime{color:var(--gold);}
+  .readtime-pill{display:inline-block;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--navy);background:#fff7e0;border:1px solid #f0d78a;border-radius:999px;padding:5px 12px;margin:-4px 0 18px;}
+  .jj-confirm{display:inline-block;font-family:'Work Sans',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:0.06em;color:#7a5600;background:#fff1c2;border:1px solid #f0d78a;border-radius:3px;padding:1px 6px;vertical-align:middle;}
+  .totem-callout{margin:34px 0;background:linear-gradient(135deg,#032165 0%,#0b2a5b 60%,#1a3a8f 100%);border-radius:12px;border-top:6px solid var(--gold-bright);padding:30px 32px 26px;color:#fff;box-shadow:0 10px 30px rgba(3,33,101,0.18);}
+  .totem-callout .tc-label{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:12px;}
+  .totem-callout .tc-head{font-family:'Spectral',serif;font-weight:800;font-size:clamp(25px,3vw,32px);line-height:1.18;color:#fff;margin:0 0 20px;}
+  .totem-callout .tc-head em{font-style:normal;color:var(--gold-bright);}
+  .totem-callout .tc-figs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 20px;}
+  .totem-callout .tc-fig{background:rgba(255,255,255,0.08);border:1px solid rgba(252,185,0,0.35);border-radius:8px;padding:12px 12px 10px;}
+  .totem-callout .tc-fig .n{font-family:'Spectral',serif;font-weight:800;font-size:26px;color:var(--gold-bright);line-height:1;}
+  .totem-callout .tc-fig .l{font-family:'Work Sans',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:0.04em;color:#dfe6f5;margin-top:6px;line-height:1.35;}
+  .totem-callout .tc-nogate{font-family:'Work Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-bright);margin:0 0 12px;}
+  .totem-callout p.tc-body{font-size:16.5px;line-height:1.6;color:#eef2fa;margin:0 0 14px;}
+  .totem-callout p.tc-fine{font-family:'Work Sans',sans-serif;font-size:11.5px;line-height:1.5;color:#b9c4dc;margin:0;border-top:1px solid rgba(255,255,255,0.15);padding-top:12px;}
+  .totem-callout .jj-confirm{color:#16181d;background:var(--gold-bright);border-color:var(--gold-bright);}
+  @media (max-width:640px){.totem-callout{padding:24px 20px;}.totem-callout .tc-figs{grid-template-columns:1fr;}}
+  figure.chart,figure.slot{margin:34px 0;}
+  figure.chart img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);}
+  figure.slot .frame{border-radius:10px;overflow:hidden;}
+  figure.slot .frame img{display:block;width:100%;height:auto;border-radius:10px;}
+  figure.slot .frame .ph{display:none;}
+  figure.slot .frame.missing{background:#f3f5f9;border:1.5px dashed #c3ccdc;}
+  figure.slot .frame.missing .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:300px;padding:24px;font-family:'Work Sans',sans-serif;color:var(--muted);}
+  figure.slot .ph .k{font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  figure.slot .ph .t{font-family:'Spectral',serif;font-size:24px;font-weight:800;color:var(--navy);margin-bottom:8px;}
+  figure.slot .ph code{font-size:12px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:2px 6px;}
+  figure.chart figcaption,figure.slot figcaption{font-family:'Work Sans',sans-serif;font-size:13px;line-height:1.5;color:var(--body);margin-top:10px;}
+  figure.chart figcaption .src,figure.slot figcaption .src{display:block;font-size:11.5px;color:var(--muted);margin-top:4px;}
+
+  /* Issue 18 fixes: tight gap under hero, styled side-by-side table */
+  .body > h2.sub:first-child{margin-top:4px !important;padding-top:0 !important;}
+  .body{padding-top:0 !important;}
+  .metarow{margin-bottom:22px !important;}
+  .sbs{margin:22px 0 10px;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 2px 10px rgba(11,29,58,0.06);}
+  .sbs table{width:100%;border-collapse:collapse;font-family:'Work Sans',sans-serif;font-size:15px;line-height:1.45;table-layout:fixed;}
+  .sbs thead th{background:var(--navy);color:#fff;font-weight:700;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;padding:14px 16px;text-align:left;}
+  .sbs thead th.tot{background:#0b1d3a;color:var(--gold-bright);border-left:3px solid var(--gold);}
+  .sbs thead th:first-child{width:28%;}
+  .sbs tbody td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top;color:var(--body);}
+  .sbs tbody tr:nth-child(even) td{background:#f6f8fb;}
+  .sbs tbody td:first-child{font-weight:700;color:var(--ink);}
+  .sbs tbody td.tot{background:#fff9ea !important;border-left:3px solid var(--gold);color:var(--ink);font-weight:600;}
+  .sbs-note{font-family:'Work Sans',sans-serif;font-size:12.5px !important;line-height:1.55 !important;color:var(--muted) !important;margin:8px 0 30px !important;}
+  @media (max-width:640px){.sbs table{font-size:13.5px}.sbs thead th,.sbs tbody td{padding:10px 10px}}
+
+  /* Issue 19: blue question callout */
+  .blue-callout{margin:36px 0;padding:22px 26px 20px;background:#e8eef9;border-left:4px solid var(--navy);border-radius:2px;}
+  .blue-callout p{margin:0 !important;color:var(--ink);font-size:19px;line-height:1.55;}
+
+</style>
+<style>
+/* PDF-matched visuals (Muse designed PDF, Dec 4 2026) */
+.pdf-strip{margin:30px 0 34px;border:0;border-top:1.5px solid #0f2340;border-bottom:1.5px solid #0f2340;background:#fff;}
+.pdf-strip .cell{padding:26px 6px 24px;border-right:1px solid #e3e0d8;}
+figure.data.pdf-strip .num{font-family:'Spectral',serif;font-weight:800;font-size:22px;color:#0f2340;white-space:nowrap;}
+.pdf-strip .cell{min-width:0;}
+.pdf-strip .lbl{overflow-wrap:normal;}
+.pdf-strip .lbl{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.2em;color:#8a94a3;margin-top:12px;}
+figure.pdf-chart{margin:30px 0 34px;border:0;background:#fff;}
+figure.pdf-chart img{display:block;width:100%;height:auto;}
+figure.pdf-chart figcaption{font-family:'Work Sans',sans-serif;font-size:12.5px;color:#5f6b7a;padding:12px 4px 0;line-height:1.55;border:0;}
+.totem-panel{margin:34px 0;background:#f4f1ea;padding:30px 36px 26px;}
+.totem-panel .tp-label{font-family:'Work Sans',sans-serif;font-size:14px;font-weight:700;color:#0f2340;margin:0 0 12px;}
+.totem-panel .tp-head{font-family:'Spectral',serif;font-size:19px;line-height:1.5;color:#1c2733;margin:0 0 18px;}
+.totem-panel .tp-head em{font-style:italic;color:#1c2733;}
+.totem-panel .tp-fig{margin:0 0 16px;}
+.totem-panel .tp-fig .n{font-family:'Spectral',serif;font-weight:800;font-size:30px;line-height:1.05;color:#0f2340;}
+.totem-panel .tp-fig .l{font-family:'Work Sans',sans-serif;font-size:14px;color:#2b3644;margin-top:4px;line-height:1.45;}
+.totem-panel .tp-nogate{font-family:'Work Sans',sans-serif;font-size:14px;color:#1c2733;margin:4px 0 14px;}
+.totem-panel p.tp-body{font-family:'Spectral',serif;font-size:16.5px;line-height:1.6;color:#1c2733;margin:0 0 14px;}
+.totem-panel p.tp-fine{font-family:'Work Sans',sans-serif;font-size:12px;line-height:1.55;color:#6b7684;margin:0;}
+@media (max-width:860px){.pdf-strip .grid{flex-direction:row;flex-wrap:wrap;}.pdf-strip .cell{flex:1 1 30%;border-bottom:1px solid #e3e0d8;}}
+@media (max-width:640px){.totem-panel{padding:24px 20px;}.pdf-strip .cell{flex:1 1 45%;}}
+
+/* PDF scorecard: stacked bordered cards + cream verdict */
+.pdf-sc{margin:8px 0 34px;}
+.pdf-sc .psc-sub{font-family:'Work Sans',sans-serif;font-size:13.5px;color:#6b7684;margin:0 0 18px;line-height:1.5;}
+.pdf-sc .psc-cards{display:flex;flex-direction:column;gap:0;}
+.pdf-sc .psc-card{border:1px solid #d8dde3;border-bottom:0;background:#fff;padding:16px 18px 16px 18px;}
+.pdf-sc .psc-card:last-child{border-bottom:1px solid #d8dde3;}
+.pdf-sc .psc-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:4px;}
+.pdf-sc .psc-lab{font-family:'Work Sans',sans-serif;font-weight:700;font-size:17px;color:#0f2340;}
+.pdf-sc .psc-score{font-family:'Spectral',serif;font-weight:800;font-size:21px;color:#0f2340;white-space:nowrap;}
+.pdf-sc p.psc-line{font-family:'Work Sans',sans-serif;font-size:15px;line-height:1.5;color:#1c2733;margin:2px 0 0;}
+.pdf-sc .psc-verdict{margin-top:22px;background:#f4f1ea;padding:22px 24px 22px;}
+.pdf-sc p.psc-tot{font-family:'Work Sans',sans-serif;font-weight:700;font-size:16px;color:#0f2340;margin:0 0 10px;}
+.pdf-sc p.psc-vtext{font-family:'Work Sans',sans-serif;font-size:15px;line-height:1.55;color:#2b3644;margin:0;}
+/* PDF side-by-side table: cream header, light grid */
+.sbs table{border-collapse:collapse;border:1px solid #e3e0d8;}
+.sbs thead th{background:#f4f1ea !important;color:#0f2340 !important;font-family:'Spectral',serif !important;font-weight:800 !important;font-size:17px !important;letter-spacing:0 !important;text-transform:none !important;border:1px solid #e3e0d8;padding:16px !important;}
+.sbs thead th.tot{border-left:1px solid #e3e0d8 !important;}
+.sbs tbody td{border:1px solid #e3e0d8 !important;background:#fff !important;font-weight:400 !important;padding:13px 16px !important;}
+.sbs tbody td:first-child{font-weight:700 !important;color:#0f2340;}
+.sbs tbody tr:nth-child(even) td{background:#fff !important;}
+.sbs{border-radius:0 !important;box-shadow:none !important;border:0 !important;}
+.sbs tbody td.tot{background:#fff !important;border-left:1px solid #e3e0d8 !important;color:#1c2733 !important;font-weight:400 !important;}
+.sbs tbody td{font-family:'Work Sans',sans-serif;color:#2b3644;}
+@media (max-width:640px){.pdf-sc .psc-lab{font-size:16px;}.pdf-sc .psc-score{font-size:19px;}}
+
+/* JJ Dec 4: center Call/Email buttons on phone; same width, stacked */
+.cta-row.cta-contact{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;}
+.cta-row.cta-contact a.cta{margin-left:0;}
+@media (max-width:640px){
+  .cta-row.cta-contact{flex-direction:column;align-items:center;}
+  .cta-row.cta-contact a.cta{display:block;width:100%;max-width:100%;text-align:center;box-sizing:border-box;overflow-wrap:anywhere;}
+}
+</style>
+</head>
+
+<body>
+<!-- Totem Challenge Issue No. 25 - January 1, 2027 -->
+<div style="background:#b8860b;color:#fff;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-align:center;padding:8px 12px;">Issue No. 25 - January 1, 2027</div>
+
+  <header class="top">
+    <div class="nameplate">
+      <div class="wordmark">The Totem <b>Challenge</b></div>
+      <div class="tagline">Funding Execution, Not Expectation</div>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="market_pulse_december31_2026.html">Market Pulse</a></li>
+        <li><a href="#" class="live">The Challenge</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<div class="page-layout">
+<article>
+<aside class="member-letter" id="letter" style="margin:28px 0 34px;padding:26px 30px;background:#f7f8fa;border-left:4px solid var(--gold);border-radius:2px;">
+<div style="font-family:'Work Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--navy);margin-bottom:12px;">A Note to Members &middot; Friday, January 1, 2027</div>
+<p style="margin:0 0 12px;">Dear Members,</p>
+<p style="margin:0 0 12px;">Happy New Year. Thank you for spending 2026 with us. The old year had one last surprise: copper, on track for its first losing year since 2022, jumped overnight after the United States announced a new tariff that starts today.</p>
+<p style="margin:0 0 12px;">A new year is a good time to ask what your money depends on. We put the same $100,000 on both sides, copper and a Totem transaction, and run both through the same six-question scorecard. Read it this weekend, and call the desk if you want to talk your 2027 plans through.</p>
+<p style="margin:0;font-family:'Spectral',serif;font-style:italic;color:var(--muted);">Your friend in the markets,<br/><strong style="font-style:normal;color:var(--ink);">Totem LC Group</strong></p>
+</aside>
+<div class="article-head">
+<div class="kicker">Copper <span class="dot">&bull;</span> Issue No. 25 <span class="dot">&bull;</span> January 1, 2027 <span class="dot">&bull;</span> <span class="readtime">10-15 minute read</span></div>
+<h1 class="headline">The Overnight Rally: $100,000 Tracking Copper Was About $96,492 on December 30. Then Came a Tariff.</h1>
+<p class="dek">On Wednesday, December 30, copper closed 2026's second-to-last session heading for its first losing year since 2022. Overnight, a new 15% US tariff sent COMEX copper up nearly 19% at its high, according to 24/7 Wall St. The headline called it a flip of copper's whole year. We challenge the one word doing all the work in that story: flipped.</p>
+</div>
+<div>
+<figure class="hero">
+  <div class="hero-art">
+    <div class="over">The Totem Challenge - Issue No. 25</div>
+    <div class="big">The Overnight <em>Rally</em></div>
+    <div class="sub">Copper &middot; COMEX Futures &middot; Tariffs &middot; The Metal That Changed Its Year in One Night</div>
+    <div class="rule"></div>
+  </div>
+  <figcaption>One metal, one September high, one December slide, and one overnight jump. We take the market's own numbers at face value, set the same $100,000 next to a Totem transaction, and run both through the same six questions we always ask. <span class="credit">| Illustration: Totem LC Group</span></figcaption>
+</figure>
+<div class="metarow sans">
+  <span>10-15 minute read</span>
+  <span class="sp"></span>
+  <span class="share">
+    <a href="mailto:?subject=The%20Totem%20Challenge%20-%20Issue%2025&amp;body=The%20Overnight%20Rally%20-%20Totem%20Challenge%20Issue%2025">Share</a>
+  </span>
+</div>
+</div>
+<div class="body">
+<h2 class="sub" id="who">What the Overnight Rally Means for Your Money</h2>
+<p>The worry shows up every January. You review last year, pick out the market that finished strong, and wonder whether you are already late. Miss the start and you feel foolish. Jump in after the jump and you worry you bought the top. Copper handed everyone both worries before New Year's Day even arrived.</p>
+<p>On the night of Wednesday, December 30, 2026, the White House announced a 15% tariff on imported refined copper and copper alloys, starting at 12:01 AM ET today, Friday, January 1, 2027. The rate is set to rise to 30% on January 1, 2028. 24/7 Wall St. put it plainly this past Thursday morning: <a href="https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/">"Trump's Tariff Flipped Copper's Whole Year in One Night."</a> COMEX copper reached an overnight high of $6.4965 a pound, nearly 19% above its prior settlement of about $5.48.</p>
+<p>That is a big move. It is also a move that depends on a policy decision. You call that a head start on 2027? Let the Totem Challenge speak for itself.</p>
+<figure class="chart pdf-chart"><img src="images/totem_challenge_issue_25/chart-copper-100000-2026.png" alt="What $100,000 tracking COMEX copper from the December 31, 2025 close was worth during 2026: about $120,844 at the September 9 high close, about $92,762 at the December 16 low close, and about $96,492 at the December 30 close"/><figcaption>What $100,000 tracking copper from the December 31, 2025 close of $5.63 a pound was worth, using daily COMEX copper futures closing prices from Yahoo Finance through Wednesday, December 30, 2026 ($5.4325), before the tariff announcement. The chart axis starts at $85,000 to show the movement; the dashed line is the starting $100,000. Illustrative price change only, before leverage, margin, rolling costs, storage and fees. Dollar values are our arithmetic. Chart: Totem LC Group.</figcaption></figure>
+<aside class="blue-callout">
+  <p>$100,000 tracking copper from the December 31, 2025 close of $5.63 was worth about $96,492 at Wednesday, December 30's close of $5.4325. Every $100,000 of a Totem transaction targets $5,000, and the buyer usually pays within 90 to 100 days. Every Totem transaction is insured. Which one starts 2027 with its terms already written down?</p>
+</aside>
+<h2 class="sub" id="facts">The Facts First</h2>
+<p><strong>Copper spent most of 2026 climbing.</strong> COMEX copper closed 2025 at $5.63 a pound. For nearly two years, the prospect of tariffs had drawn refined copper into the United States, Reuters reported on December 31, leaving supplies tight in China and keeping prices high for most of the year. On September 9, 2026, copper closed at $6.8035, its highest close of 2026 in Yahoo Finance's daily data. 24/7 Wall St. reported a record intraday peak of $6.89 that same day.</p>
+<p><strong>Then the autumn took the gain back.</strong> From that September high, copper slid through the fourth quarter. It closed at $5.2225 on December 16, its lowest close of the period, about 23% below the September high close. The Financial Times reported that traders had been trying to second-guess tariff policy and worrying about spending on AI data centers. By Wednesday, December 30, copper closed at $5.4325, down 3.5% for the year.</p>
+<p><strong>One night reversed the scoreboard.</strong> At about 1:10 AM ET on Thursday, December 31, the most active COMEX contract was quoted near $6.29, up 14.8%, according to 24/7 Wall St. The same metal moved less outside the United States. Reuters reported London copper surged as much as 9%, then pared its gain to less than 2%. The tariff applies to metal entering the US, which makes copper already sitting in American warehouses more valuable. Early Thursday, COMEX copper was trading roughly 7% above London, compared with a gap of under $100 a metric ton before the news.</p>
+<p><strong>Copper futures have flipped on tariffs before.</strong> When the United States announced its July 30, 2025 copper order and left refined copper out of it, COMEX copper fell 22% that day, 24/7 Wall St. recalled. The current rates can also be paused or changed for countries that reach a trade agreement by January 1, 2028.</p>
+<p><strong>Supply has not disappeared.</strong> COMEX inventories topped 800,000 tons. The International Copper Study Group expects a global surplus of 368,000 tons in 2027, up from 104,000 tons in 2026, as reported by 24/7 Wall St.</p>
+<p>Now put the same $100,000 on it. From the December 31, 2025 close, $100,000 tracking copper was worth about $120,844 at the September 9 high close and about $92,762 at the December 16 low close. At Wednesday's close it was about $96,492, or $3,508 below where it started. Had the same calculation been stopped at Thursday's overnight quote of about $6.29, it would have shown about $111,723. That last figure is a snapshot from the middle of the night. The price kept moving afterward.</p>
+<p>Now put Totem on that same $100,000, as a unit of comparison, not as an entry ticket. The minimum commitment is $200,000, so every Totem figure in this issue is per $100,000 of a transaction. At the 5% target return per transaction, every $100,000 of a Totem transaction targets $5,000, and the buyer usually pays within 90 to 100 days. That $5,000 is a target, not a fixed amount.</p>
+<figure class="chart pdf-chart"><img src="images/totem_challenge_issue_25/chart-copper-vs-totem-100000.png" alt="Bar chart on the same $100,000: copper $100,000 at the December 31, 2025 close, about $120,844 at the September 9, 2026 high close, about $96,492 at the December 30, 2026 close, and a Totem transaction at $105,000, the $100,000 plus the $5,000 target per transaction"/><figcaption>The same $100,000. Rust bars show copper, using COMEX copper futures closing prices from Yahoo Finance: December 31, 2025 $5.63; September 9, 2026 $6.8035; December 30, 2026 $5.4325. The navy bar shows $100,000 plus Totem's $5,000 target per transaction, a target, not a fixed amount, usually paid within 90 to 100 days. Copper is shown over a year and Totem per transaction, so this is not an annual comparison. Totem figures are per $100,000 of a transaction; the minimum commitment is $200,000. Insurance is subject to carrier terms, policy exclusions, and the claims process. Chart: Totem LC Group.</figcaption></figure>
+<aside class="blue-callout" style="background:#fbf6e9;border-left-color:var(--gold);">
+  <p><strong>The same $100,000.</strong> Scale it to the same $200,000, Totem's minimum commitment, and the arithmetic stays the same. $200,000 tracking copper from the 2025 close was worth about $192,984 on December 30, 2026. $200,000 in a Totem transaction targets $10,000 per transaction, and the buyer usually pays within 90 to 100 days. Same dollars in, on both sides.</p>
+</aside>
+<h2 class="sub" id="agree">What Copper Gets Right</h2>
+<p><strong>The demand is real.</strong> Copper is essential to manufacturing, technology and electrification. Reuters described it as key for electrification, and the tightness in China shows what happens when supply lands in the wrong place. This is not a story about a useless asset.</p>
+<p><strong>The tariff has a real mechanical effect.</strong> A tax on imported metal raises the value of metal already in the country. Craig Lang, a principal analyst at CRU, said the 2028 rate is likely to keep encouraging refined copper flows to the US in 2027. Traders who moved metal into the US early had a reason, and Thursday's price rewarded them.</p>
+<p><strong>Copper owners who sold in September did very well.</strong> Anyone who bought at the 2025 close and sold at the September 9 high close would have seen about a 20.8% price gain. A Totem transaction targets 5% per transaction and no more. Copper has no ceiling written into it.</p>
+<p><strong>Copper is easier to enter and easier to leave.</strong> You can get copper exposure through exchange-traded products with a small amount of money and sell on any trading day. Totem requires a minimum commitment of $200,000, and money stays in a transaction until it settles.</p>
+<p>If tariffs stay in place and spread, and if US demand keeps pulling metal into American warehouses, the US copper premium can last. That is the regime where copper wins this argument. Give the metal its due.</p>
+<h2 class="sub" id="table">Side by Side</h2>
+<p>Put the two next to each other, on the same $100,000. The question for 2027 is what each one asks you to get right.</p>
+<div class="sbs">
+<table>
+<thead><tr><th></th><th>Copper, from the 2025 close</th><th class="tot">Totem</th></tr></thead>
+<tbody>
+<tr><td>What you hold</td><td>Exposure to a commodity price, directly or through futures</td><td class="tot">Participation in one purchase order transaction</td></tr>
+<tr><td>What has to happen</td><td>The next buyer has to pay more than you did</td><td class="tot">A buyer pays for goods it already ordered, under a legally binding purchase order from a Fortune 500 company</td></tr>
+<tr><td>Return</td><td>Whatever the market pays when you sell; copper itself pays nothing while you hold it</td><td class="tot">The 5% target return per transaction</td></tr>
+<tr><td>On $100,000</td><td>About $96,492 at the December 30, 2026 close, price only, before the tariff news</td><td class="tot">$5,000 target per transaction, on every $100,000 of a transaction</td></tr>
+<tr><td>Time frame</td><td>Futures contracts expire and must be closed or replaced</td><td class="tot">Usually 90 to 100 days</td></tr>
+<tr><td>Getting out</td><td>Any trading day, at that day's price, less trading costs</td><td class="tot">Not until the transaction settles</td></tr>
+<tr><td>Upside</td><td>No cap</td><td class="tot">The 5% target return per transaction</td></tr>
+<tr><td>What stands behind your dollar</td><td>The next buyer, and the tariff policy behind the US premium</td><td class="tot">Every transaction is insured. Insurance is subject to carrier terms, policy exclusions, and the claims process.</td></tr>
+<tr><td>Minimum</td><td>Small amounts through exchange-traded products</td><td class="tot">$200,000</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sbs-note">The 5% is a target, not a fixed amount. If the buyer does not pay, the fee used to pay members may not be collected. Totem figures are per $100,000 of a transaction. The minimum commitment is $200,000. Copper prices are COMEX copper futures closes from Yahoo Finance, price only.</p>
+<h2 class="sub" id="leaks">Where We Challenge: The Overnight Rally</h2>
+<p>Our singular point of divergence is the word in the headline. Copper's price flipped overnight. The conditions underneath that price did not all flip with it. The gap has three leaks.</p>
+<p><strong>First, the premium rests on policy.</strong> The difference between New York and London opened because of a tariff. The same tariff can be paused or changed under future trade agreements. In July 2025, a decision to spare refined copper knocked 22% off COMEX copper in a day. What one announcement creates, another announcement can remove.</p>
+<p><strong>Second, holding copper costs money.</strong> Copper pays you nothing while you wait. The United States Copper Index Fund, an exchange-traded product that holds copper futures, charges 0.97% a year, and replacing expiring contracts can cost more, according to 24/7 Wall St. Totem charges members no fees on transactions, deposits, or withdrawals.</p>
+<p><strong>Third, more copper is coming.</strong> US imports of refined copper and alloys reached 1.79 million tons from January through October 2026, already more than the 1.64 million tons brought in during all of 2025. Add a projected global surplus of 368,000 tons in 2027, and the new year starts with plenty of metal looking for buyers.</p>
+<blockquote class="pull">You cannot insure a tariff decision. You can insure a purchase order.</blockquote>
+<p>Who carried the cost before last week? Anybody who followed copper higher into September. From $120,844 on September 9 to $96,492 on December 30, the same $100,000 gave up about $24,352 in value. Anyone buying after Thursday's jump starts at a higher price and takes on the next move, whatever direction it goes.</p>
+<p>The deeper difference is the starting point. A copper trade begins with a view about prices, tariffs and demand. Totem begins after the sale has already happened. A buyer has placed a legally binding purchase order for goods. The goods are delivered, and the buyer pays, usually within 90 to 100 days. Members see the 5% target return per transaction before they choose, and members choose each transaction.</p>
+<p>Keep the dollars lined up as you compare. Copper's figures here run across nearly a full year. Totem's figure is for one transaction. What a member earns over a full year depends on how long each transaction takes and how quickly money is redeployed, so we do not stretch the 5% into an annual number.</p>
+<h2 class="sub" id="challenge">The Exposure Question</h2>
+<p>Go back to the January question. You want the new year to start with your money working, and you do not want to spend the year checking headlines to see what a policy change did to it overnight. Copper can reward the person who calls the next move. It also makes that person responsible for the call.</p>
+<p>A Totem member faces a different question, and it deserves the same plain treatment. The return depends on a buyer paying for goods it already ordered. Every Totem transaction is insured. Totem has engineered out as many failure points as possible and insured the remaining uncertainty, and insurance is subject to carrier terms, policy exclusions, and the claims process. Before you choose, you can read the documents for that transaction.</p>
+<div class="totem-panel">
+<div class="tp-label">The Totem side of the same question</div>
+<p class="tp-head">A Totem transaction does not wait on the next tariff announcement. <em>The buyer has already signed the order.</em></p>
+<figure class="data pdf-strip" style="margin:18px 0 22px;"><div class="grid"><div class="cell"><div class="num">4,800+</div><div class="lbl">Purchase orders</div></div><div class="cell"><div class="num">5%</div><div class="lbl">Target per transaction</div></div><div class="cell"><div class="num">90-100</div><div class="lbl">Days, usually</div></div><div class="cell"><div class="num">Insured</div><div class="lbl">Every transaction</div></div><div class="cell"><div class="num">0</div><div class="lbl">Late payments</div></div></div></figure>
+<p class="tp-nogate">No margin calls. No waiting on the next tariff headline. No hoping the next buyer bids higher.</p>
+<p class="tp-body">This is commerce, not speculation. The Totem Platform&trade; connects the order, the vendor, and the member directly. The return on a Totem transaction comes from the vendor, which pays Totem a transaction fee on the capital deployed. Behind it is a legally binding purchase order from a Fortune 500 company for goods already sold, and the buyer pays, usually within 90 to 100 days. Members choose each transaction. Transactions have run since January 2023. The Totem Platform&trade;. Boring by design.</p>
+<p class="tp-fine">The 5% is a target, not a fixed amount. It is not contractual, fixed, or promised. Insurance is subject to carrier terms, policy exclusions, and the claims process. Funds in a transaction are not available until that transaction settles. Totem figures are per $100,000 of a transaction. The minimum commitment is $200,000. Zero late payments is according to Totem's records. Historical performance does not guarantee future outcomes.</p>
+</div>
+<h2 class="sub" id="scorecard">The Totem Scorecard</h2>
+<p>We score every issue the same way: six rounds, zero to five points each, thirty points possible. Each score reads copper first, then Totem. This week copper wins two rounds outright: upside, and access with a daily exit. Totem wins protection of principal, what the dollar earned, knowing the terms before you commit, and track record.</p>
+<figure class="pdf-sc">
+<p class="psc-sub">Issue No. 25 &middot; Copper from the 2025 close vs. Totem, on $100,000</p>
+<div class="psc-cards">
+<div class="psc-card">
+<div class="psc-top"><span class="psc-lab">1. Protection of Principal</span><span class="psc-score">0 / 5</span></div>
+<p class="psc-line">Copper: None. $100,000 tracking copper from the 2025 close was about $96,492 at the December 30 close, after ranging from about $120,844 to about $92,762</p>
+<p class="psc-line">Totem: Every transaction is insured. Insurance is subject to carrier terms, policy exclusions, and the claims process.</p>
+</div>
+<div class="psc-card">
+<div class="psc-top"><span class="psc-lab">2. What the Dollar Earned</span><span class="psc-score">2 / 4</span></div>
+<p class="psc-line">Copper: Down about $3,508 from the 2025 close to December 30; about $11,723 above the start at the overnight December 31 quote of about $6.29; copper pays nothing while held</p>
+<p class="psc-line">Totem: The 5% target return per transaction; $5,000 target on every $100,000 of a transaction, a target, not a fixed amount</p>
+</div>
+<div class="psc-card">
+<div class="psc-top"><span class="psc-lab">3. Known Before You Commit</span><span class="psc-score">1 / 4</span></div>
+<p class="psc-line">Copper: Depends on tariff policy, inventories and demand; the new rates can be paused or changed for countries that reach a trade agreement</p>
+<p class="psc-line">Totem: The 5% target return per transaction, shown before you choose</p>
+</div>
+<div class="psc-card">
+<div class="psc-top"><span class="psc-lab">4. Upside</span><span class="psc-score">5 / 2</span></div>
+<p class="psc-line">Copper: No cap; $100,000 at the 2025 close was about $120,844 at the September 9, 2026 high close</p>
+<p class="psc-line">Totem: The 5% target return per transaction</p>
+</div>
+<div class="psc-card">
+<div class="psc-top"><span class="psc-lab">5. Accessibility and Exit</span><span class="psc-score">5 / 2</span></div>
+<p class="psc-line">Copper: Small amounts through exchange-traded products; sell on any trading day</p>
+<p class="psc-line">Totem: The minimum commitment is $200,000; no exit until settlement</p>
+</div>
+<div class="psc-card">
+<div class="psc-top"><span class="psc-lab">6. Track Record</span><span class="psc-score">2 / 3</span></div>
+<p class="psc-line">Copper: A metal industry has depended on for generations; in July 2025 COMEX copper fell 22% in a day when refined copper was left out of a tariff order</p>
+<p class="psc-line">Totem: 4,800+ purchase orders; transactions since January 2023; according to Totem's records, no late payments and no insurance claims submitted. Historical performance does not guarantee future outcomes.</p>
+</div>
+</div>
+<div class="psc-verdict">
+<p class="psc-tot"><strong><span style="color:#b5523a;">Copper Score:</span></strong> 15 out of 30 &middot; <strong><span style="color:#032165;">Totem Score:</span></strong> 20 out of 30</p>
+<p class="psc-vtext">Verdict: Totem 20, Copper 15. Copper was ahead at Thursday's overnight quote, and we gave it credit for that move in the second round; Totem still takes that round on the last full close before the new tariff. Copper wins upside and access outright, because an honest scorecard has to be worth reading. Both sides of the scorecard use the same $100,000.</p>
+</div>
+</figure>
+<div class="cta-row">
+<a class="cta" href="https://api.leadconnectorhq.com/widget/bookings/totem-lc-group-intro-call" target="_blank" rel="noopener noreferrer">Book a 30-minute intro call with Totem</a>
+</div>
+<h2 class="sub" id="verify">Verification Available</h2>
+<p>Do not take our word for any of this. Every number about copper in this issue comes from 24/7 Wall St., Reuters, the Financial Times and Yahoo Finance price history, and the sources are listed below. Every number about Totem should be just as checkable.</p>
+<p>Members can see all documents for each transaction on the platform, including the purchase order, the insurance policy, and the transaction's sources and uses. Don't forget to ask us about the insurance on these transactions. You might find it a refreshing change.</p>
+<p>The overnight copper rally is a sharp example of a price that reads like a new beginning until you ask what moved it. Copper is useful. The tariff is real. But heading into 2027, you do not have to predict the next policy decision to put your money into commerce. Match your capital to the structure, with eyes open on the trade-offs. We fund what has already been sold. And we protect the capital behind it.</p>
+<p>To learn about private membership, call or email the desk.</p>
+<div class="cta-row cta-contact">
+<a class="cta" href="tel:+12089960435">Call (208) 996-0435</a>
+<a class="cta" href="mailto:partnerships@totemlcg.com">Email partnerships@totemlcg.com</a>
+</div>
+<div class="reach-out" style="margin:30px 0 8px;font-size:inherit;line-height:1.7;color:var(--ink);">
+<p style="margin:0 0 14px;">If you have any questions about this issue, or anything else, feel free to contact us at any time:</p>
+<p style="margin:0 0 18px;">Thank you.</p>
+<div class="signature" style="border-left:3px solid var(--gold);padding:4px 0 4px 16px;line-height:1.6;">
+<div style="font-family:'Spectral',serif;font-weight:700;font-size:20px;"><a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">Totem LCG Group</a></div>
+<div>Website: <a href="https://totemlcg.com" style="color:var(--gold);font-weight:700;text-decoration:none;">totemlcg.com</a></div>
+</div>
+</div>
+<div class="appendix" style="margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-family:'Work Sans',sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);">
+<h2 id="sources" style="font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;">Appendix: Source Material</h2>
+<ul style="font-size:12.5px;color:var(--muted);padding-left:18px;margin:0 0 14px;overflow-wrap:anywhere;word-break:break-word;">
+<li>24/7 Wall St., "Trump's Tariff Flipped Copper's Whole Year in One Night," by Omor Ibne Ehsan, <a href="https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/">December 31, 2026</a> - timing and rates of the tariff; overnight high of $6.4965 from a prior settlement of about $5.48; 1:10 AM ET quote near $6.29; first losing year since 2022; July 2025 order and the 22% one-day drop; conditions for pausing or changing rates; US premium over London; Craig Lang statement; COMEX inventories; US import figures; International Copper Study Group surplus projections; September 9 intraday peak; United States Copper Index Fund costs.</li>
+<li>Reuters via ZAWYA, "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran," by Marc Jones and Ankur Banerjee, <a href="https://www.zawya.com/en/capital-markets/oil-and-copper-jump-as-trump-imposes-new-tariffs-and-speculation-grows-over-iran-3393954">December 31, 2026</a> - London copper up as much as 9%, later less than 2%; tariff expectations drew refined copper into the US for nearly two years; copper's importance to electrification and tight supply in China.</li>
+<li>Financial Times, "Copper surges after Trump imposes new tariff," <a href="https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b">December 31, 2026</a> - traders second-guessing tariff policy and concerns about spending on AI data centers (read via the Financial Times search listing).</li>
+<li>Yahoo Finance, COMEX copper futures (HG=F) <a href="https://finance.yahoo.com/quote/HG%3DF/history/">daily price history</a>, retrieved December 31, 2026 - closing prices used for the charts and the $100,000 arithmetic: December 31, 2025 $5.63; September 9, 2026 $6.8035; December 16, 2026 $5.2225; December 30, 2026 $5.4325.</li>
+<li>Totem LC Group, Prospective Member FAQ - return, timing, fees, access to funds, document access, minimum commitment.</li>
+<li>Totem Desk Handbook, section 5, items 1 to 10 - the 5% target return per transaction; the buyer pays, usually within 90 to 100 days; legally binding purchase order from a Fortune 500 company; transactions since January 2023; no member fees; track record line.</li>
+<li>Totem LC Group, JJ Gilmore direction, December 2, 2026 - 4,800+ purchase orders; every transaction insured.</li>
+</ul>
+</div>
+<div class="disclaimer">
+<p>For discussion purposes only. Totem figures from Totem LC Group records.</p>
+<p>Illustrative arithmetic: $100,000 x 6.8035 / 5.63 = $120,844; $100,000 x 5.2225 / 5.63 = $92,762; $100,000 x 5.4325 / 5.63 = $96,492; $100,000 - $96,492 = $3,508; 5.4325 / 5.63 - 1 = -3.5%; 6.8035 / 5.63 - 1 = 20.8%; 5.2225 / 6.8035 - 1 = -23.2%; $120,844 - $96,492 = $24,352; $100,000 x 6.29 / 5.63 = $111,723; $111,723 - $100,000 = $11,723; $100,000 x 5% = $5,000 target; $200,000 x 5.4325 / 5.63 = $192,984; $200,000 x 5% = $10,000 target. Copper values are price only, before leverage, margin, rolling costs, storage and fees. Totem figures are per $100,000 of a transaction. The minimum commitment is $200,000. These are past readings, not forecasts of ours, and the 5% is a target, not a fixed amount. Mentions of copper are not recommendations to buy or sell anything.</p>
+<p>This material is provided for informational purposes only and does not constitute legal, tax, securities, lending, investment, or financial advice. Participation in commercial transactions involves risk, including possible loss of capital. Historical performance does not guarantee future outcomes. Insurance arrangements are subject to carrier terms, policy exclusions, claims processes, and carrier performance and do not guarantee transaction performance or repayment. Totem LC Group, LLC is a Wyoming limited liability company.</p>
+<p>This guide is for information only and is not an offer to sell or a solicitation of an offer to buy any security. The Private Placement Memorandum and Offering Documents govern.</p>
+</div>
+</article>
+
+<aside class="sidebar">
+<div class="toc-title">Sections</div>
+<ul class="toc">
+<li><a href="#letter"><span class="unread-dot" data-section="letter"></span>A Note to Members</a></li>
+<li><a href="#who"><span class="unread-dot" data-section="who"></span>What It Means for You</a></li>
+<li><a href="#facts"><span class="unread-dot" data-section="facts"></span>The Facts First</a></li>
+<li><a href="#agree"><span class="unread-dot" data-section="agree"></span>What Copper Gets Right</a></li>
+<li><a href="#table"><span class="unread-dot" data-section="table"></span>Side by Side</a></li>
+<li><a href="#leaks"><span class="unread-dot" data-section="leaks"></span>Where We Challenge</a></li>
+<li><a href="#challenge"><span class="unread-dot" data-section="challenge"></span>The Exposure Question</a></li>
+<li><a href="#scorecard"><span class="unread-dot" data-section="scorecard"></span>The Totem Scorecard</a></li>
+<li><a href="#verify"><span class="unread-dot" data-section="verify"></span>Verification Available</a></li>
+<li><a href="#sources"><span class="unread-dot" data-section="sources"></span>Source Material</a></li>
+</ul>
+<div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--line);">
+<div class="toc-title" style="color:var(--gold);">Archive</div>
+<ul class="toc">
+<li><a href="#">Issue 25 - January 1, 2027</a></li>
+<li><a href="totem_challenge_issue_23.html">Issue 23 - December 18, 2026</a></li>
+<li><a href="totem_challenge_issue_22.html">Issue 22 - December 11, 2026</a></li>
+<li><a href="totem_challenge_issue_21.html">Issue 21 - December 4, 2026</a></li>
+<li><a href="totem_challenge_issue_20.html">Issue 20 - November 27, 2026</a></li>
+<li><a href="totem_challenge_issue_19.html">Issue 19 - November 20, 2026</a></li>
+<li><a href="totem_challenge_issue_18.html">Issue 18 - November 13, 2026</a></li>
+<li><a href="totem_challenge_issue_17.html">Issue 17 - November 6, 2026</a></li>
+<li><a href="totem_challenge_issue_16.html">Issue 16 - October 30, 2026</a></li>
+<li><a href="totem_challenge_issue_15.html">Issue 15 - October 23, 2026</a></li>
+<li><a href="totem_challenge_issue_14.html">Issue 14 - October 16, 2026</a></li>
+<li><a href="totem_challenge_issue_13.html">Issue 13 - October 9, 2026</a></li>
+<li><a href="totem_challenge_issue_12.html">Issue 12 - October 2, 2026</a></li>
+<li><a href="totem_challenge_issue_11.html">Issue 11 - August 14, 2026</a></li>
+<li><a href="totem_challenge_issue_10.html">Issue 10 - August 7, 2026</a></li>
+<li><a href="totem_challenge_issue_09.html">Issue 09 - July 31, 2026</a></li>
+<li><a href="totem_challenge_issue_08.html">Issue 08 - July 26, 2026</a></li>
+<li><a href="totem_challenge_issue_07.html">Issue 07 - July 10, 2026</a></li>
+<li><a href="totem_challenge_issue_06.html">Issue 06 - July 3, 2026</a></li>
+<li><a href="totem_challenge_issue_05.html">Issue 05 - June 26, 2026</a></li>
+<li><a href="totem_challenge_issue_03.html">Issue 03 - June 20, 2026</a></li>
+<li><a href="totem_challenge_issue_02.html">Issue 02 - June 13, 2026</a></li>
+<li><a href="totem_challenge_issue_01_forbes_june5.html">Issue 01 - June 6, 2026</a></li>
+</ul>
+</div>
+</aside>
+</div>
+
+<footer class="site">
+    <div class="inner">
+      <div class="fm">The Totem <b>Challenge</b></div>
+      <div class="fl">Totem LC Group &bull; <a href="https://totemlcg.com" style="color:var(--gold);text-decoration:none;">totemlcg.com</a></div>
+    </div>
+  </footer>
+
+<div id="thank-you-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:999;align-items:center;justify-content:center;">
+  <div style="background:#fff;border-radius:4px;padding:48px 40px;max-width:440px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.18);position:relative;">
+    <button id="modal-close" style="position:absolute;top:14px;right:18px;background:none;border:none;font-size:22px;color:#6b7280;cursor:pointer;font-family:'Work Sans',sans-serif;">&times;</button>
+    <div style="width:56px;height:56px;border-radius:50%;background:#032165;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Spectral',serif;font-weight:800;font-size:26px;color:#fcb900;">T</div>
+    <h3 style="font-family:'Spectral',serif;font-weight:800;font-size:22px;color:#16181d;margin-bottom:12px;">Thank You for Signing Up</h3>
+    <p style="font-family:'Spectral',serif;font-size:16px;line-height:1.6;color:#26292f;margin-bottom:8px;">We're looking forward to being a friend for you in this space.</p>
+    <div style="font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#032165;margin-top:20px;">Totem Founders</div>
+  </div>
+</div>
+
+<script>
+  (document.getElementById('subscribe-btn-bottom')||{addEventListener:function(){}}).addEventListener('click', function(){
+    var email = document.getElementById('subscribe-email-bottom').value.trim();
+    var msg = document.getElementById('subscribe-msg-bottom');
+    var btn = this;
+    if(!email || email.indexOf('@') === -1){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Please enter a valid email address.';return;}
+    btn.textContent='Sending...';btn.disabled=true;
+    fetch('https://script.google.com/macros/s/AKfycbxK45S5f1ersHGXZ24ihfnILuo7Os_Ylv9XPudPpjhN-n9Y5sohhHgSLKvy_UR-PVoD/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email})}).then(function(){document.getElementById('subscribe-email-bottom').value='';btn.textContent='Subscribed';document.getElementById('thank-you-modal').style.display='flex';}).catch(function(){msg.style.display='block';msg.style.color='#9b2c2c';msg.textContent='Something went wrong. Please try again.';btn.textContent='Subscribe';btn.disabled=false;});
+  });
+  (function(){
+    var dots=document.querySelectorAll('.unread-dot[data-section]');
+    var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){var id=entry.target.id;var dot=document.querySelector('.unread-dot[data-section="'+id+'"]');if(dot)dot.classList.add('read');}});},{rootMargin:'-20% 0px -60% 0px'});
+    dots.forEach(function(dot){var section=document.getElementById(dot.getAttribute('data-section'));if(section)observer.observe(section);});
+  })();
+  (document.getElementById('modal-close')||{addEventListener:function(){}}).addEventListener('click',function(){document.getElementById('thank-you-modal').style.display='none';});
+  (document.getElementById('thank-you-modal')||{addEventListener:function(){}}).addEventListener('click',function(e){if(e.target===this)this.style.display='none';});
+</script>
+</body>
+</html>
