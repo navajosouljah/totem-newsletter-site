@@ -1,0 +1,20 @@
+# Deploy allow-list for both Vercel sites: live (totem-challenge-preview) and
+# editorial (totem-editorial-review).
+#
+# Everything in the repo root is ignored unless a "!" line below allows it, so
+# internal files (CLAUDE.md, docs/, scripts/, scratchpad/, .herenow/, any new
+# .md/.py/.sh/.mjs/.json/.docx) are never uploaded or served.
+#
+# The same rule cuts the other way: a new kind of site file (a stylesheet, a
+# favicon, a fonts/ folder, vercel.json) returns 404 on both sites until it is
+# allowed here. New pages (*.html) and new files under images/ need no change.
+#
+# Syntax: https://vercel.com/docs/deployments/vercel-ignore ("Allowlist").
+# "/*" ignores every entry in the root; each "!" line allows one back.
+# Write directory names with no trailing slash ("!/images", not "!/images/"):
+# Vercel CLI tests a directory by its bare name, which "!/images/" does not match.
+
+/*
+!/*.html
+!/images
+!/logo.png
